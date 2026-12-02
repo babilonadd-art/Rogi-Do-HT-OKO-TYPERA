@@ -1,4 +1,4 @@
-name: Test dostępu do źródeł wyników
+name: Test dostępu do źródeł wyników — diagnostyka rozszerzona
 
 on:
   push:
