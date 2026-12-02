@@ -98,13 +98,22 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
     for (home, away, league, line, odds, kickoff), y in zip(rows, match_rows):
         team_style = {"stroke_width": 2, "stroke_fill": (0, 0, 0)}
 
-        # League name: centered in the original green banner, above the teams.
+        # League name in the pill-shaped strip from the user's reference poster.
         league_text = league.upper()
-        center(draw, scaled((170, y-55, 535, y-20)), league_text,
-               fit(draw, league_text, 545, 38, 22), (255, 245, 35),
+        pill = scaled((170, y-58, 535, y-20))
+        draw.rounded_rectangle(pill, radius=scaled((18,))[0],
+                               fill=(3, 12, 4), outline=(125, 255, 0),
+                               width=scaled((4,))[0])
+        center(draw, scaled((190, y-55, 515, y-22)), league_text,
+               fit(draw, league_text, 485, 34, 18), (255, 255, 255),
                stroke_width=2, stroke_fill=(0, 0, 0))
 
-        # One horizontal row: home team, kickoff time, away team.
+        # Home | kickoff | away on one horizontal line, matching the reference.
+        draw.rectangle(scaled((298, y-3, 402, y+32)), fill=(2, 8, 3))
+        for separator_x in (300, 400):
+            draw.line((round(separator_x*SCALE), round((y-3)*SCALE),
+                       round(separator_x*SCALE), round((y+32)*SCALE)),
+                      fill=(125, 255, 0), width=scaled((3,))[0])
         center(draw, scaled((28, y-3, 300, y+32)), home,
                fit(draw, home, 408, 40, 22), (255, 255, 255), **team_style)
         kickoff_text = kickoff.strftime("%H:%M")
