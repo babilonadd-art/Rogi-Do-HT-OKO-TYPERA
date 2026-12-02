@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Nightly collector: append confirmed FT corner results to the repo-local CSV."""
 from datetime import datetime
+from pathlib import Path
+import sys
 from zoneinfo import ZoneInfo
 
+# A script launched from scripts/ has that folder as sys.path[0]; add repo root.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import Main
 from corner_database import merge_history
 
