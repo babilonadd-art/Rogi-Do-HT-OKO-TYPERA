@@ -103,7 +103,7 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
         # League/date row: lift the text away from the lower green frame so
         # the league name remains fully visible in the template's original field.
         details = f"{league}  •  {kickoff.strftime('%d.%m')}"
-        center(draw, scaled((18, y+42, 235, y+69)), details,
+        center(draw, scaled((18, y+49, 235, y+76)), details,
                fit(draw, details, 320, 23, 12), (255, 255, 255),
                stroke_width=2, stroke_fill=(0, 0, 0))
         kickoff_text = kickoff.strftime("%H:%M")
