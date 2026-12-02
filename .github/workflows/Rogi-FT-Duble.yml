@@ -39,6 +39,8 @@ concurrency:
 
 jobs:
   scan:
+    # Commits marked history-db-only update the data layer without publishing picks.
+    if: ${{ !contains(github.event.head_commit.message || '', '[history-db-only]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
