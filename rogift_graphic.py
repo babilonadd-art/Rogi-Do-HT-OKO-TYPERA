@@ -77,7 +77,7 @@ def draw_league_flag(draw, league, x, y):
     else:
         for i, color in enumerate(colors):
             draw.rectangle((x1, y1 + i * (y2-y1)//3, x2, y1 + (i+1) * (y2-y1)//3), fill=color)
-    draw.rectangle((x1, y1, x2, y2), outline=(0, 0, 0), width=scaled((1,))[0]
+    draw.rectangle((x1, y1, x2, y2), outline=(0, 0, 0), width=scaled((1,))[0])
 
 def calculate_coupon_totals(leg_odds, stake):
     if len(leg_odds) != 2:
