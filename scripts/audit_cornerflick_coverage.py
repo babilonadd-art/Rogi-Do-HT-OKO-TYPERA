@@ -14,10 +14,10 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 
-import cornerflick_source as cf
-
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+
+import cornerflick_source as cf
 OUT = ROOT / "data" / "cornerflick_coverage.json"
 SAMPLE_PER_LEAGUE = 3
 INDEX_WORKERS = 4
