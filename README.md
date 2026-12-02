@@ -32,7 +32,8 @@ Aktywny moduł `RogiFTDuble.py` publikuje wyłącznie przedmeczowe duble na rzut
 
 ## Źródła i ograniczenia
 - Lista meczów, rynek FT Over i kurs są pobierane z publicznej oferty Superbet. Filtr piłki nożnej korzysta z identyfikatora sportu 5.
-- Wynik rożnych do rozliczenia jest sprawdzany w Cornerflick, a awaryjnie w Open Matchday.
+- Wynik rożnych do rozliczenia jest sprawdzany w Cornerflick (publiczne pliki JSON), a awaryjnie w Open Matchday (publiczne pliki CSV). SofaScore został usunięty ze ścieżki rozliczania; gdy oba źródła nie mają potwierdzonego wyniku, kupon pozostaje PENDING — bot nie zgaduje liczby rożnych.
+- AiScore i NowGoal nie są jeszcze aktywnymi źródłami w kodzie: nie wdrażam nieudokumentowanego endpointu ani scrapingu bez testu rzeczywistych danych. Obecny zestaw Cornerflick + Open Matchday już omija SofaScore i nie wymaga klucza API.
 - FootyBets został na razie sprawdzony diagnostycznie, ale nie jest aktywnym źródłem produkcyjnym: test nie potwierdził jeszcze stabilnego, jednoznacznego odczytu wszystkich pól potrzebnych do bezpiecznego wysyłania dubli.
 - Publiczna dostępność strony nie oznacza automatycznie zgody na masowe pobieranie i dalsze publikowanie jej prognoz.
 
