@@ -669,6 +669,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-22,conference-league,Monaco,SC Freiburg,6,11,17,Cornerflick
 2026-10-22,conference-league,Pafos,Riga,10,4,14,Cornerflick
 2026-10-22,conference-league,Saburtalo,Mjallby AIF,2,7,9,Cornerflick
+2026-10-22,copa-libertadores,Palmeiras,Fluminense,2,4,6,Cornerflick
 2026-10-22,europa-league,Ararat-Armenia,AZ Alkmaar,5,6,11,Cornerflick
 2026-10-22,europa-league,Beşiktaş,Crystal Palace,1,3,4,Cornerflick
 2026-10-22,europa-league,Bournemouth,AC Milan,6,4,10,Cornerflick
@@ -953,4 +954,53 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-23,premier-league,Brentford,Everton,6,3,9,Cornerflick
 2026-11-24,brasileirao,Santos,Gremio,9,2,11,Cornerflick
 2026-11-24,champions-league,Arsenal,Borussia Dortmund,6,5,11,Cornerflick
+2026-11-25,champions-league,Atletico Madrid,Viking,6,1,7,Cornerflick
+2026-11-25,champions-league,Club Brugge KV,Liverpool,8,4,12,Cornerflick
+2026-11-25,champions-league,Shakhtar Donetsk,Fenerbahçe,3,5,8,Cornerflick
 2026-11-25,champions-league,Sporting CP,Manchester United,3,2,5,Cornerflick
+2026-11-26,conference-league,Borac Banja Luka,Atalanta,4,6,10,Cornerflick
+2026-11-26,conference-league,CSKA Sofia,Trabzonspor,4,1,5,Cornerflick
+2026-11-26,conference-league,Inter Club d'Escaldes,FC Copenhagen,1,5,6,Cornerflick
+2026-11-26,europa-league,OFI,Anderlecht,3,7,10,Cornerflick
+2026-11-26,europa-league,Sunderland,Jagiellonia,8,3,11,Cornerflick
+2026-11-26,europa-league,Torreense,Celtic,3,7,10,Cornerflick
+2026-11-28,copa-libertadores,Palmeiras,Estudiantes L.P.,2,5,7,Cornerflick
+2026-11-28,mls,FC Cincinnati,Nashville SC,4,9,13,Cornerflick
+2026-11-28,saudi-pro-league,Al-Ahli Jeddah,Al Taawon,10,4,14,Cornerflick
+2026-11-28,saudi-pro-league,Al-Ettifaq,Al-Hilal Saudi FC,4,4,8,Cornerflick
+2026-11-28,saudi-pro-league,Al-Hazm,Al-Nassr,7,8,15,Cornerflick
+2026-11-29,brasileirao,Atletico-MG,Vasco DA Gama,10,4,14,Cornerflick
+2026-11-29,brasileirao,Corinthians,Gremio,4,2,6,Cornerflick
+2026-11-29,brasileirao,Mirassol,Atletico Paranaense,3,4,7,Cornerflick
+2026-11-29,bundesliga,1899 Hoffenheim,FC Augsburg,8,7,15,Cornerflick
+2026-11-29,bundesliga,Borussia Dortmund,Bayer Leverkusen,2,5,7,Cornerflick
+2026-11-29,bundesliga,SC Freiburg,RB Leipzig,4,4,8,Cornerflick
+2026-11-29,eredivisie,Feyenoord,Ajax,8,2,10,Cornerflick
+2026-11-29,eredivisie,NEC Nijmegen,Twente,4,4,8,Cornerflick
+2026-11-29,eredivisie,PEC Zwolle,AZ Alkmaar,2,11,13,Cornerflick
+2026-11-29,la-liga,Celta Vigo,Villarreal,3,2,5,Cornerflick
+2026-11-29,la-liga,Real Sociedad,Sevilla,2,3,5,Cornerflick
+2026-11-29,liga-profesional-argentina,Boca Juniors,Gimnasia L.P.,7,5,12,Cornerflick
+2026-11-29,liga-profesional-argentina,Instituto Cordoba,River Plate,1,4,5,Cornerflick
+2026-11-29,liga-profesional-argentina,Rosario Central,Barracas Central,5,3,8,Cornerflick
+2026-11-29,ligue-1,Auxerre,Marseille,7,7,14,Cornerflick
+2026-11-29,ligue-1,Lyon,Monaco,1,3,4,Cornerflick
+2026-11-29,ligue-1,Toulouse,Rennes,2,10,12,Cornerflick
+2026-11-29,mls,Los Angeles FC,St. Louis City,3,9,12,Cornerflick
+2026-11-29,mls,Portland Timbers,FC Dallas,4,6,10,Cornerflick
+2026-11-29,premier-league,Arsenal,Manchester City,6,3,9,Cornerflick
+2026-11-29,premier-league,Sunderland,Tottenham,1,6,7,Cornerflick
+2026-11-29,primeira-liga,FC Porto,Sporting CP,2,4,6,Cornerflick
+2026-11-29,serie-a,Como,Juventus,11,3,14,Cornerflick
+2026-11-29,super-lig,Fenerbahçe,Erzurumspor FK,11,0,11,Cornerflick
+2026-11-30,la-liga,Espanyol,Getafe,4,2,6,Cornerflick
+2026-11-30,primeira-liga,Benfica,Famalicao,9,3,12,Cornerflick
+2026-11-30,primeira-liga,Casa Pia,SC Braga,2,12,14,Cornerflick
+2026-11-30,serie-a,Cagliari,AC Milan,2,7,9,Cornerflick
+2026-11-30,serie-a,Lecce,Atalanta,10,2,12,Cornerflick
+2026-11-30,super-lig,Beşiktaş,Galatasaray,3,1,4,Cornerflick
+2026-11-30,super-lig,Göztepe,Trabzonspor,10,5,15,Cornerflick
+2026-12-01,afc-champions-league,Beijing Guoan,Ratchaburi,10,1,11,Cornerflick
+2026-12-01,afc-champions-league,Buriram United,Kyoto Sanga,3,6,9,Cornerflick
+2026-12-01,afc-champions-league,Johor Darul Takzim FC,Daejeon Citizen,9,3,12,Cornerflick
+2026-12-01,premier-league,Coventry,Ipswich,4,7,11,Cornerflick

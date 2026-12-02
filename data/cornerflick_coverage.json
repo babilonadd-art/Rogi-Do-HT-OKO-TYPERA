@@ -1,0 +1,722 @@
+{
+  "generated_utc": "2026-12-02T04:54:11.122429+00:00",
+  "source": "Cornerflick",
+  "source_license": "CC BY 4.0",
+  "method": "Wszystkie indeksy sezonów; do 3 najnowszych zakończonych meczów na ligę; kontrola danych JSON meczu i statystyki corners home/away.",
+  "sample_per_league": 3,
+  "summary": {
+    "competitions_in_catalog": 19,
+    "season_indexes_loaded": 19,
+    "leagues_with_finished_matches": 17,
+    "leagues_with_corner_stats_in_sample": 17,
+    "sampled_matches": 51,
+    "sampled_matches_with_corner_stats": 51,
+    "corner_stats_sample_rate_percent": 100.0
+  },
+  "leagues": [
+    {
+      "slug": "premier-league",
+      "name": "Premier League England",
+      "index_ok": true,
+      "matches_in_index": 121,
+      "finished_matches_in_index": 121,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-12-01",
+          "home": "Coventry",
+          "away": "Ipswich",
+          "home_corners": 4,
+          "away_corners": 7,
+          "url": "https://cornerflick.com/football/premier-league/matches/coventry-vs-ipswich-premier-league-2026-12-01"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Arsenal",
+          "away": "Manchester City",
+          "home_corners": 6,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/premier-league/matches/arsenal-vs-manchester-city-premier-league-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Sunderland",
+          "away": "Tottenham",
+          "home_corners": 1,
+          "away_corners": 6,
+          "url": "https://cornerflick.com/football/premier-league/matches/sunderland-vs-tottenham-premier-league-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "la-liga",
+      "name": "La Liga Spain",
+      "index_ok": true,
+      "matches_in_index": 139,
+      "finished_matches_in_index": 139,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Espanyol",
+          "away": "Getafe",
+          "home_corners": 4,
+          "away_corners": 2,
+          "url": "https://cornerflick.com/football/la-liga/matches/espanyol-vs-getafe-la-liga-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Real Sociedad",
+          "away": "Sevilla",
+          "home_corners": 2,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/la-liga/matches/real-sociedad-vs-sevilla-la-liga-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Celta Vigo",
+          "away": "Villarreal",
+          "home_corners": 3,
+          "away_corners": 2,
+          "url": "https://cornerflick.com/football/la-liga/matches/celta-vigo-vs-villarreal-la-liga-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "serie-a",
+      "name": "Serie A Italy",
+      "index_ok": true,
+      "matches_in_index": 130,
+      "finished_matches_in_index": 130,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Lecce",
+          "away": "Atalanta",
+          "home_corners": 10,
+          "away_corners": 2,
+          "url": "https://cornerflick.com/football/serie-a/matches/lecce-vs-atalanta-serie-a-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Cagliari",
+          "away": "AC Milan",
+          "home_corners": 2,
+          "away_corners": 7,
+          "url": "https://cornerflick.com/football/serie-a/matches/cagliari-vs-ac-milan-serie-a-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Como",
+          "away": "Juventus",
+          "home_corners": 11,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/serie-a/matches/como-vs-juventus-serie-a-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "bundesliga",
+      "name": "Bundesliga Germany",
+      "index_ok": true,
+      "matches_in_index": 99,
+      "finished_matches_in_index": 99,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Borussia Dortmund",
+          "away": "Bayer Leverkusen",
+          "home_corners": 2,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/bundesliga/matches/borussia-dortmund-vs-bayer-leverkusen-bundesliga-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "1899 Hoffenheim",
+          "away": "FC Augsburg",
+          "home_corners": 8,
+          "away_corners": 7,
+          "url": "https://cornerflick.com/football/bundesliga/matches/1899-hoffenheim-vs-fc-augsburg-bundesliga-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "SC Freiburg",
+          "away": "RB Leipzig",
+          "home_corners": 4,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/bundesliga/matches/sc-freiburg-vs-rb-leipzig-bundesliga-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "ligue-1",
+      "name": "Ligue 1 France",
+      "index_ok": true,
+      "matches_in_index": 108,
+      "finished_matches_in_index": 108,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Toulouse",
+          "away": "Rennes",
+          "home_corners": 2,
+          "away_corners": 10,
+          "url": "https://cornerflick.com/football/ligue-1/matches/toulouse-vs-rennes-ligue-1-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Lyon",
+          "away": "Monaco",
+          "home_corners": 1,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/ligue-1/matches/lyon-vs-monaco-ligue-1-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Auxerre",
+          "away": "Marseille",
+          "home_corners": 7,
+          "away_corners": 7,
+          "url": "https://cornerflick.com/football/ligue-1/matches/auxerre-vs-marseille-ligue-1-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "champions-league",
+      "name": "Champions League Europe",
+      "index_ok": true,
+      "matches_in_index": 180,
+      "finished_matches_in_index": 180,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-25",
+          "home": "Club Brugge KV",
+          "away": "Liverpool",
+          "home_corners": 8,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/champions-league/matches/club-brugge-kv-vs-liverpool-champions-league-2026-11-25"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-25",
+          "home": "Shakhtar Donetsk",
+          "away": "Fenerbahçe",
+          "home_corners": 3,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/champions-league/matches/shakhtar-donetsk-vs-fenerbahce-champions-league-2026-11-25"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-25",
+          "home": "Atletico Madrid",
+          "away": "Viking",
+          "home_corners": 6,
+          "away_corners": 1,
+          "url": "https://cornerflick.com/football/champions-league/matches/atletico-madrid-vs-viking-champions-league-2026-11-25"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "europa-league",
+      "name": "Europa League Europe",
+      "index_ok": true,
+      "matches_in_index": 170,
+      "finished_matches_in_index": 170,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-26",
+          "home": "Torreense",
+          "away": "Celtic",
+          "home_corners": 3,
+          "away_corners": 7,
+          "url": "https://cornerflick.com/football/europa-league/matches/torreense-vs-celtic-europa-league-2026-11-26"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-26",
+          "home": "Sunderland",
+          "away": "Jagiellonia",
+          "home_corners": 8,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/europa-league/matches/sunderland-vs-jagiellonia-europa-league-2026-11-26"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-26",
+          "home": "OFI",
+          "away": "Anderlecht",
+          "home_corners": 3,
+          "away_corners": 7,
+          "url": "https://cornerflick.com/football/europa-league/matches/ofi-vs-anderlecht-europa-league-2026-11-26"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "conference-league",
+      "name": "Conference League Europe",
+      "index_ok": true,
+      "matches_in_index": 330,
+      "finished_matches_in_index": 330,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-26",
+          "home": "Inter Club d'Escaldes",
+          "away": "FC Copenhagen",
+          "home_corners": 1,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/conference-league/matches/inter-club-descaldes-vs-fc-copenhagen-conference-league-2026-11-26"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-26",
+          "home": "Borac Banja Luka",
+          "away": "Atalanta",
+          "home_corners": 4,
+          "away_corners": 6,
+          "url": "https://cornerflick.com/football/conference-league/matches/borac-banja-luka-vs-atalanta-conference-league-2026-11-26"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-26",
+          "home": "CSKA Sofia",
+          "away": "Trabzonspor",
+          "home_corners": 4,
+          "away_corners": 1,
+          "url": "https://cornerflick.com/football/conference-league/matches/cska-sofia-vs-trabzonspor-conference-league-2026-11-26"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "eredivisie",
+      "name": "Eredivisie Netherlands",
+      "index_ok": true,
+      "matches_in_index": 126,
+      "finished_matches_in_index": 126,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "PEC Zwolle",
+          "away": "AZ Alkmaar",
+          "home_corners": 2,
+          "away_corners": 11,
+          "url": "https://cornerflick.com/football/eredivisie/matches/pec-zwolle-vs-az-alkmaar-eredivisie-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Feyenoord",
+          "away": "Ajax",
+          "home_corners": 8,
+          "away_corners": 2,
+          "url": "https://cornerflick.com/football/eredivisie/matches/feyenoord-vs-ajax-eredivisie-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "NEC Nijmegen",
+          "away": "Twente",
+          "home_corners": 4,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/eredivisie/matches/nec-nijmegen-vs-twente-eredivisie-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "super-lig",
+      "name": "Süper Lig Türkiye",
+      "index_ok": true,
+      "matches_in_index": 117,
+      "finished_matches_in_index": 117,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Beşiktaş",
+          "away": "Galatasaray",
+          "home_corners": 3,
+          "away_corners": 1,
+          "url": "https://cornerflick.com/football/super-lig/matches/besiktas-vs-galatasaray-super-lig-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Göztepe",
+          "away": "Trabzonspor",
+          "home_corners": 10,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/super-lig/matches/goztepe-vs-trabzonspor-super-lig-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Fenerbahçe",
+          "away": "Erzurumspor FK",
+          "home_corners": 11,
+          "away_corners": 0,
+          "url": "https://cornerflick.com/football/super-lig/matches/fenerbahce-vs-erzurumspor-fk-super-lig-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "saudi-pro-league",
+      "name": "Saudi Pro League Saudi Arabia",
+      "index_ok": true,
+      "matches_in_index": 114,
+      "finished_matches_in_index": 114,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-28",
+          "home": "Al-Ahli Jeddah",
+          "away": "Al Taawon",
+          "home_corners": 10,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/saudi-pro-league/matches/al-ahli-jeddah-vs-al-taawon-saudi-pro-league-2026-11-28"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-28",
+          "home": "Al-Hazm",
+          "away": "Al-Nassr",
+          "home_corners": 7,
+          "away_corners": 8,
+          "url": "https://cornerflick.com/football/saudi-pro-league/matches/al-hazm-vs-al-nassr-saudi-pro-league-2026-11-28"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-28",
+          "home": "Al-Ettifaq",
+          "away": "Al-Hilal Saudi FC",
+          "home_corners": 4,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/saudi-pro-league/matches/al-ettifaq-vs-al-hilal-saudi-fc-saudi-pro-league-2026-11-28"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "j1-league",
+      "name": "J1 League Japan",
+      "index_ok": true,
+      "matches_in_index": 0,
+      "finished_matches_in_index": 0,
+      "sample_size": 0,
+      "sample_results": [],
+      "sample_with_corners": 0,
+      "corner_stats_found": false,
+      "sample_errors": 0
+    },
+    {
+      "slug": "afc-champions-league",
+      "name": "AFC Champions League Asia",
+      "index_ok": true,
+      "matches_in_index": 89,
+      "finished_matches_in_index": 89,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-12-01",
+          "home": "Buriram United",
+          "away": "Kyoto Sanga",
+          "home_corners": 3,
+          "away_corners": 6,
+          "url": "https://cornerflick.com/football/afc-champions-league/matches/buriram-united-vs-kyoto-sanga-afc-champions-league-2026-12-01"
+        },
+        {
+          "ok": true,
+          "date": "2026-12-01",
+          "home": "Johor Darul Takzim FC",
+          "away": "Daejeon Citizen",
+          "home_corners": 9,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/afc-champions-league/matches/johor-darul-takzim-fc-vs-daejeon-citizen-afc-champions-league-2026-12-01"
+        },
+        {
+          "ok": true,
+          "date": "2026-12-01",
+          "home": "Beijing Guoan",
+          "away": "Ratchaburi",
+          "home_corners": 10,
+          "away_corners": 1,
+          "url": "https://cornerflick.com/football/afc-champions-league/matches/beijing-guoan-vs-ratchaburi-afc-champions-league-2026-12-01"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "africa-cup-of-nations",
+      "name": "Africa Cup of Nations Africa",
+      "index_ok": true,
+      "matches_in_index": 0,
+      "finished_matches_in_index": 0,
+      "sample_size": 0,
+      "sample_results": [],
+      "sample_with_corners": 0,
+      "corner_stats_found": false,
+      "sample_errors": 0
+    },
+    {
+      "slug": "copa-libertadores",
+      "name": "Copa Libertadores South America",
+      "index_ok": true,
+      "matches_in_index": 29,
+      "finished_matches_in_index": 29,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-28",
+          "home": "Palmeiras",
+          "away": "Estudiantes L.P.",
+          "home_corners": 2,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/copa-libertadores/matches/palmeiras-vs-estudiantes-lp-copa-libertadores-2026-11-28"
+        },
+        {
+          "ok": true,
+          "date": "2026-10-23",
+          "home": "Flamengo",
+          "away": "Estudiantes L.P.",
+          "home_corners": 6,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/copa-libertadores/matches/flamengo-vs-estudiantes-lp-copa-libertadores-2026-10-23"
+        },
+        {
+          "ok": true,
+          "date": "2026-10-22",
+          "home": "Palmeiras",
+          "away": "Fluminense",
+          "home_corners": 2,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/copa-libertadores/matches/palmeiras-vs-fluminense-copa-libertadores-2026-10-22"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "brasileirao",
+      "name": "Brasileirão Brazil",
+      "index_ok": true,
+      "matches_in_index": 193,
+      "finished_matches_in_index": 193,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Atletico-MG",
+          "away": "Vasco DA Gama",
+          "home_corners": 10,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/brasileirao/matches/atletico-mg-vs-vasco-da-gama-brasileirao-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Mirassol",
+          "away": "Atletico Paranaense",
+          "home_corners": 3,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/brasileirao/matches/mirassol-vs-atletico-paranaense-brasileirao-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Corinthians",
+          "away": "Gremio",
+          "home_corners": 4,
+          "away_corners": 2,
+          "url": "https://cornerflick.com/football/brasileirao/matches/corinthians-vs-gremio-brasileirao-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "mls",
+      "name": "MLS USA",
+      "index_ok": true,
+      "matches_in_index": 310,
+      "finished_matches_in_index": 310,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Portland Timbers",
+          "away": "FC Dallas",
+          "home_corners": 4,
+          "away_corners": 6,
+          "url": "https://cornerflick.com/football/mls/matches/portland-timbers-vs-fc-dallas-mls-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Los Angeles FC",
+          "away": "St. Louis City",
+          "home_corners": 3,
+          "away_corners": 9,
+          "url": "https://cornerflick.com/football/mls/matches/los-angeles-fc-vs-st-louis-city-mls-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-28",
+          "home": "FC Cincinnati",
+          "away": "Nashville SC",
+          "home_corners": 4,
+          "away_corners": 9,
+          "url": "https://cornerflick.com/football/mls/matches/fc-cincinnati-vs-nashville-sc-mls-2026-11-28"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "primeira-liga",
+      "name": "Primeira Liga Portugal",
+      "index_ok": true,
+      "matches_in_index": 107,
+      "finished_matches_in_index": 107,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Benfica",
+          "away": "Famalicao",
+          "home_corners": 9,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/primeira-liga/matches/benfica-vs-famalicao-primeira-liga-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-30",
+          "home": "Casa Pia",
+          "away": "SC Braga",
+          "home_corners": 2,
+          "away_corners": 12,
+          "url": "https://cornerflick.com/football/primeira-liga/matches/casa-pia-vs-sc-braga-primeira-liga-2026-11-30"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "FC Porto",
+          "away": "Sporting CP",
+          "home_corners": 2,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/primeira-liga/matches/fc-porto-vs-sporting-cp-primeira-liga-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    },
+    {
+      "slug": "liga-profesional-argentina",
+      "name": "Liga Profesional",
+      "index_ok": true,
+      "matches_in_index": 252,
+      "finished_matches_in_index": 252,
+      "sample_size": 3,
+      "sample_results": [
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Boca Juniors",
+          "away": "Gimnasia L.P.",
+          "home_corners": 7,
+          "away_corners": 5,
+          "url": "https://cornerflick.com/football/liga-profesional-argentina/matches/boca-juniors-vs-gimnasia-lp-liga-profesional-argentina-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Rosario Central",
+          "away": "Barracas Central",
+          "home_corners": 5,
+          "away_corners": 3,
+          "url": "https://cornerflick.com/football/liga-profesional-argentina/matches/rosario-central-vs-barracas-central-liga-profesional-argentina-2026-11-29"
+        },
+        {
+          "ok": true,
+          "date": "2026-11-29",
+          "home": "Instituto Cordoba",
+          "away": "River Plate",
+          "home_corners": 1,
+          "away_corners": 4,
+          "url": "https://cornerflick.com/football/liga-profesional-argentina/matches/instituto-cordoba-vs-river-plate-liga-profesional-argentina-2026-11-29"
+        }
+      ],
+      "sample_with_corners": 3,
+      "corner_stats_found": true,
+      "sample_errors": 0
+    }
+  ]
+}
