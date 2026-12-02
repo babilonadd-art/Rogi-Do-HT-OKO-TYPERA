@@ -17,6 +17,8 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-06,,Bohemians,FC Midtjylland,3,8,11,Cornerflick
 2026-08-06,,Debreceni VSC,FC Copenhagen,7,4,11,Cornerflick
 2026-08-06,,FC Noah,FC Sion,1,2,3,Cornerflick
+2026-08-06,,FK Zalgiris Vilnius,HNK Hajduk Split,2,5,7,Cornerflick
+2026-08-06,,HNK Rijeka,Ilves,9,1,10,Cornerflick
 2026-08-06,,Jagiellonia,Rangers,1,5,6,Cornerflick
 2026-08-06,,KuPS,Universitatea Craiova,6,2,8,Cornerflick
 2026-08-06,conference-league,Ajax,Shelbourne,14,0,14,Cornerflick
@@ -26,9 +28,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-06,conference-league,FC Lugano,NSI Runavik,15,3,18,Cornerflick
 2026-08-06,conference-league,FK Jablonec,Rīgas FS,2,6,8,Cornerflick
 2026-08-06,conference-league,FK Partizan,FK Tobol Kostanay,6,4,10,Cornerflick
-2026-08-06,conference-league,FK Zalgiris Vilnius,HNK Hajduk Split,2,5,7,Cornerflick
 2026-08-06,conference-league,HJK Helsinki,Motherwell,4,3,7,Cornerflick
-2026-08-06,conference-league,HNK Rijeka,Ilves,9,1,10,Cornerflick
 2026-08-06,conference-league,Hapoel Tel Aviv,GKS Katowice,3,2,5,Cornerflick
 2026-08-06,conference-league,Hibernian,Shkendija,4,3,7,Cornerflick
 2026-08-06,conference-league,IFK Goteborg,Gent,2,3,5,Cornerflick
@@ -95,11 +95,11 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-10,,Santa Clara,Nacional,4,4,8,Cornerflick
 2026-08-10,liga-profesional-argentina,Banfield,Belgrano Cordoba,4,1,5,Cornerflick
 2026-08-11,,Apollon Limassol,Brann,9,1,10,Cornerflick
+2026-08-11,,Kauno Žalgiris,Dinamo Zagreb,8,1,9,Cornerflick
 2026-08-11,champions-league,Bodo/Glimt,Union St. Gilloise,9,1,10,Cornerflick
 2026-08-11,champions-league,Celje,Ararat-Armenia,12,9,21,Cornerflick
 2026-08-11,champions-league,FK Crvena Zvezda,Hapoel Beer Sheva,3,3,6,Cornerflick
 2026-08-11,champions-league,Kairat Almaty,Levski Sofia,9,4,13,Cornerflick
-2026-08-11,champions-league,Kauno Žalgiris,Dinamo Zagreb,8,1,9,Cornerflick
 2026-08-11,champions-league,Lyon,Sparta Praha,7,1,8,Cornerflick
 2026-08-11,champions-league,NEC Nijmegen,Olympiakos Piraeus,3,4,7,Cornerflick
 2026-08-11,champions-league,Sabah FA,Aarhus,7,4,11,Cornerflick
@@ -120,6 +120,8 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-13,,Austria Vienna,Beitar Jerusalem,2,7,9,Cornerflick
 2026-08-13,,FC Midtjylland,Bohemians,6,3,9,Cornerflick
 2026-08-13,,FC Sion,FC Noah,7,3,10,Cornerflick
+2026-08-13,,HNK Hajduk Split,FK Zalgiris Vilnius,7,5,12,Cornerflick
+2026-08-13,,Ilves,HNK Rijeka,4,1,5,Cornerflick
 2026-08-13,conference-league,Dinamo Minsk,SC Braga,3,4,7,Cornerflick
 2026-08-13,conference-league,Dinamo Tirana,Auda,0,1,1,Cornerflick
 2026-08-13,conference-league,Drita,Tre Fiori,3,0,3,Cornerflick
@@ -131,9 +133,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-13,conference-league,Flora Tallinn,Inter Club d'Escaldes,7,1,8,Cornerflick
 2026-08-13,conference-league,Gent,IFK Goteborg,6,3,9,Cornerflick
 2026-08-13,conference-league,Gyori ETO FC,Riga,2,11,13,Cornerflick
-2026-08-13,conference-league,HNK Hajduk Split,FK Zalgiris Vilnius,7,5,12,Cornerflick
 2026-08-13,conference-league,Hammarby FF,Raków Częstochowa,8,2,10,Cornerflick
-2026-08-13,conference-league,Ilves,HNK Rijeka,4,1,5,Cornerflick
 2026-08-13,conference-league,ML Vitebsk,Borac Banja Luka,4,4,8,Cornerflick
 2026-08-13,conference-league,Motherwell,HJK Helsinki,3,7,10,Cornerflick
 2026-08-13,conference-league,NSI Runavik,FC Lugano,4,3,7,Cornerflick
@@ -212,7 +212,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-17,mls,Seattle Sounders,Vancouver Whitecaps,0,8,8,Cornerflick
 2026-08-17,primeira-liga,Casa Pia,Benfica,1,3,4,Cornerflick
 2026-08-17,super-lig,Samsunspor,Göztepe,4,8,12,Cornerflick
-2026-08-18,champions-league,Dinamo Zagreb,Viking,8,3,11,Cornerflick
+2026-08-18,,Dinamo Zagreb,Viking,8,3,11,Cornerflick
 2026-08-18,champions-league,Fenerbahçe,Lyon,3,0,3,Cornerflick
 2026-08-18,champions-league,Levski Sofia,AEK Athens FC,1,2,3,Cornerflick
 2026-08-18,copa-libertadores,Independ. Rivadavia,Fluminense,2,3,5,Cornerflick
@@ -236,6 +236,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-20,,FC Sion,Ajax,2,5,7,Cornerflick
 2026-08-20,,FK Crvena Zvezda,Plzen,0,1,1,Cornerflick
 2026-08-20,,Getafe,FK Partizan,1,2,3,Cornerflick
+2026-08-20,,HNK Hajduk Split,Raków Częstochowa,7,5,12,Cornerflick
 2026-08-20,,Motherwell,SC Freiburg,2,5,7,Cornerflick
 2026-08-20,,Rangers,FK Jablonec,2,2,4,Cornerflick
 2026-08-20,,Rayo Vallecano,Deportivo Alavés,9,7,16,fixturedl
@@ -245,7 +246,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-20,conference-league,FC Lugano,Maccabi Tel Aviv,0,1,1,Cornerflick
 2026-08-20,conference-league,Gent,Hibernian,1,1,2,Cornerflick
 2026-08-20,conference-league,Gornik Zabrze,Monaco,6,3,9,Cornerflick
-2026-08-20,conference-league,HNK Hajduk Split,Raków Częstochowa,7,5,12,Cornerflick
 2026-08-20,conference-league,Heart Of Midlothian,Rapid Vienna,4,1,5,Cornerflick
 2026-08-20,conference-league,KI Klaksvik,Riga,7,5,12,Cornerflick
 2026-08-20,conference-league,PAOK,Brann,3,1,4,Cornerflick
@@ -285,6 +285,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-22,,Athletic Club,Sevilla,1,1,2,Cornerflick
 2026-08-22,,Le Mans,Stade Brestois 29,0,4,4,Cornerflick
 2026-08-22,,RCD Espanyol de Barcelona,Real Madrid,0,8,8,fixturedl
+2026-08-22,,Udinese,Como,1,5,6,Cornerflick
 2026-08-22,,Valencia,Celta Vigo,1,2,3,Cornerflick
 2026-08-22,,Valencia CF,Celta,1,2,3,fixturedl
 2026-08-22,brasileirao,Fluminense,Remo,4,0,4,Cornerflick
@@ -310,7 +311,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-22,serie-a,Genoa,Napoli,4,3,7,Cornerflick
 2026-08-22,serie-a,Inter,Monza,2,1,3,Cornerflick
 2026-08-22,serie-a,Parma,Cagliari,1,1,2,Cornerflick
-2026-08-22,serie-a,Udinese,Como,1,5,6,Cornerflick
 2026-08-22,super-lig,Fenerbahçe,Konyaspor,5,3,8,Cornerflick
 2026-08-22,super-lig,Rizespor,Samsunspor,7,1,8,Cornerflick
 2026-08-22,super-lig,Çorum FK,Kasımpaşa,3,0,3,Cornerflick
@@ -376,10 +376,10 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-25,saudi-pro-league,Al Shabab,Al Riyadh,7,4,11,Cornerflick
 2026-08-25,saudi-pro-league,Al-Ettifaq,Al-Nassr,2,6,8,Cornerflick
 2026-08-26,,Independiente del Valle,Deportes Tolima,3,2,5,Cornerflick
+2026-08-26,,Viking,Dinamo Zagreb,3,5,8,Cornerflick
 2026-08-26,champions-league,AEK Athens FC,Levski Sofia,6,3,9,Cornerflick
 2026-08-26,champions-league,Celje,Slovan Bratislava,5,8,13,Cornerflick
 2026-08-26,champions-league,Lyon,Fenerbahçe,5,7,12,Cornerflick
-2026-08-26,champions-league,Viking,Dinamo Zagreb,3,5,8,Cornerflick
 2026-08-26,conference-league,Rapid Vienna,Heart Of Midlothian,13,6,19,Cornerflick
 2026-08-26,la-liga,Real Madrid,Real Sociedad,4,7,11,Cornerflick
 2026-08-26,saudi-pro-league,Al Diriyah,Al Kholood,7,1,8,Cornerflick
@@ -394,6 +394,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-27,,FK Partizan,Getafe,4,7,11,Cornerflick
 2026-08-27,,HNK Rijeka,FC Midtjylland,2,7,9,Cornerflick
 2026-08-27,,Hapoel Tel Aviv,Atalanta,7,6,13,Cornerflick
+2026-08-27,,Raków Częstochowa,HNK Hajduk Split,5,4,9,Cornerflick
 2026-08-27,,SC Freiburg,Motherwell,5,1,6,Cornerflick
 2026-08-27,conference-league,Austria Vienna,SC Braga,2,5,7,Cornerflick
 2026-08-27,conference-league,Borac Banja Luka,Vikingur Reykjavik,2,4,6,Cornerflick
@@ -409,7 +410,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-27,conference-league,Monaco,Gornik Zabrze,4,2,6,Cornerflick
 2026-08-27,conference-league,Pafos,Dinamo Tirana,5,2,7,Cornerflick
 2026-08-27,conference-league,Qarabag,Twente,0,9,9,Cornerflick
-2026-08-27,conference-league,Raków Częstochowa,HNK Hajduk Split,5,4,9,Cornerflick
 2026-08-27,conference-league,Riga,KI Klaksvik,8,0,8,Cornerflick
 2026-08-27,europa-league,Anderlecht,Kairat Almaty,7,3,10,Cornerflick
 2026-08-27,europa-league,Ferencvarosi TC,Trabzonspor,9,4,13,Cornerflick
@@ -486,6 +486,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-30,,Independiente,Gimnasia M.,0,1,1,Cornerflick
 2026-08-30,,Mirassol,Palmeiras,3,4,7,Cornerflick
 2026-08-30,,Nacional,Estrela,4,3,7,Cornerflick
+2026-08-30,,Napoli,Como,2,7,9,Cornerflick
 2026-08-30,,RC Deportivo,Valencia CF,5,5,10,fixturedl
 2026-08-30,,Real Madrid,Malaga,8,5,13,Cornerflick
 2026-08-30,,Rennes,Le Mans,8,6,14,Cornerflick
@@ -527,7 +528,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-08-30,saudi-pro-league,Al-Qadisiyah FC,Al-Faisaly FC,4,2,6,Cornerflick
 2026-08-30,serie-a,Cagliari,Inter,8,6,14,Cornerflick
 2026-08-30,serie-a,Lazio,Genoa,4,2,6,Cornerflick
-2026-08-30,serie-a,Napoli,Como,2,7,9,Cornerflick
 2026-08-30,super-lig,Başakşehir,Kasımpaşa,5,3,8,Cornerflick
 2026-08-30,super-lig,Samsunspor,Fenerbahçe,1,6,7,Cornerflick
 2026-08-31,,Atalanta,Bologna,1,2,3,Cornerflick
@@ -554,6 +554,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-03,saudi-pro-league,Al-Fayha,Al Kholood,3,7,10,Cornerflick
 2026-09-03,saudi-pro-league,NEOM,Al Khaleej Saihat,4,2,6,Cornerflick
 2026-09-04,,Abha,Al-Ettifaq,1,8,9,Cornerflick
+2026-09-04,,Genoa,Como,5,4,9,Cornerflick
 2026-09-04,bundesliga,VfB Stuttgart,1. FC Köln,10,8,18,Cornerflick
 2026-09-04,eredivisie,Sparta Rotterdam,PEC Zwolle,15,4,19,Cornerflick
 2026-09-04,la-liga,Real Betis,Real Madrid,6,10,16,Cornerflick
@@ -567,7 +568,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-04,primeira-liga,FC Porto,Moreirense,9,1,10,Cornerflick
 2026-09-04,saudi-pro-league,Al Shabab,Al-Hilal Saudi FC,4,14,18,Cornerflick
 2026-09-04,saudi-pro-league,Al-Ahli Jeddah,Al Riyadh,4,3,7,Cornerflick
-2026-09-04,serie-a,Genoa,Como,5,4,9,Cornerflick
 2026-09-04,super-lig,Başakşehir,Galatasaray,6,5,11,Cornerflick
 2026-09-05,,AS Roma,Atalanta,14,1,15,Cornerflick
 2026-09-05,,Al Taawon,Al-Fateh,10,6,16,Cornerflick
@@ -710,8 +710,8 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-09,primeira-liga,Moreirense,Benfica,3,7,10,Cornerflick
 2026-09-09,saudi-pro-league,Al Kholood,Al Shabab,6,5,11,Cornerflick
 2026-09-09,saudi-pro-league,Al-Fateh,Al Diriyah,5,4,9,Cornerflick
+2026-09-10,,Como,RB Leipzig,1,5,6,Cornerflick
 2026-09-10,champions-league,Bayern München,Bodo/Glimt,6,3,9,Cornerflick
-2026-09-10,champions-league,Como,RB Leipzig,1,5,6,Cornerflick
 2026-09-10,champions-league,Fenerbahçe,AS Roma,1,3,4,Cornerflick
 2026-09-10,champions-league,Manchester United,Sabah FA,7,2,9,Cornerflick
 2026-09-10,champions-league,PSV Eindhoven,Shakhtar Donetsk,3,3,6,Cornerflick
@@ -842,6 +842,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-13,super-lig,Amed,Başakşehir,2,3,5,Cornerflick
 2026-09-13,super-lig,Galatasaray,Kocaelispor,16,3,19,Cornerflick
 2026-09-13,super-lig,Gençlerbirliği S.K.,Kasımpaşa,8,8,16,Cornerflick
+2026-09-14,,Como,Parma,11,4,15,Cornerflick
 2026-09-14,brasileirao,Bahia,Remo,7,6,13,Cornerflick
 2026-09-14,la-liga,Villarreal,Real Betis,7,4,11,Cornerflick
 2026-09-14,liga-profesional-argentina,Banfield,Barracas Central,1,5,6,Cornerflick
@@ -852,7 +853,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-14,primeira-liga,Moreirense,Maritimo,3,5,8,Cornerflick
 2026-09-14,primeira-liga,Rio Ave,Estrela,4,5,9,Cornerflick
 2026-09-14,primeira-liga,SC Braga,Estoril,4,2,6,Cornerflick
-2026-09-14,serie-a,Como,Parma,11,4,15,Cornerflick
 2026-09-14,serie-a,Inter,Udinese,10,1,11,Cornerflick
 2026-09-14,serie-a,Torino,AS Roma,1,8,9,Cornerflick
 2026-09-15,,Alaves,Valencia,2,5,7,Cornerflick
@@ -876,6 +876,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-16,,Barcelona,Racing Santander,18,0,18,Cornerflick
 2026-09-16,,Deportivo La Coruna,Sevilla,4,4,8,Cornerflick
 2026-09-16,,FC Barcelona,R. Racing Club,18,0,18,fixturedl
+2026-09-16,,Hapoel Beer Sheva,Dinamo Zagreb,6,2,8,Cornerflick
 2026-09-16,,Omonia Nicosia,Celta Vigo,3,9,12,Cornerflick
 2026-09-16,,RC Deportivo,Sevilla FC,4,4,8,fixturedl
 2026-09-16,afc-champions-league,Jeonbuk Motors,Kashiwa Reysol,0,6,6,Cornerflick
@@ -884,7 +885,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-16,europa-league,Anderlecht,Lyon,6,4,10,Cornerflick
 2026-09-16,europa-league,Ararat-Armenia,Sparta Praha,2,13,15,Cornerflick
 2026-09-16,europa-league,Bayer Leverkusen,Celje,6,2,8,Cornerflick
-2026-09-16,europa-league,Hapoel Beer Sheva,Dinamo Zagreb,6,2,8,Cornerflick
 2026-09-16,europa-league,Olympiakos Piraeus,Jagiellonia,13,0,13,Cornerflick
 2026-09-16,europa-league,Sturm Graz,Rennes,5,4,9,Cornerflick
 2026-09-16,europa-league,Sunderland,AZ Alkmaar,11,5,16,Cornerflick
@@ -965,6 +965,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-20,,Atletico Madrid,Real Madrid,3,1,4,Cornerflick
 2026-09-20,,Atlético de Madrid,Real Madrid,3,1,4,fixturedl
 2026-09-20,,Deportivo La Coruna,Real Betis,11,5,16,Cornerflick
+2026-09-20,,Frosinone,Como,7,8,15,Cornerflick
 2026-09-20,,Getafe,Malaga,5,9,14,Cornerflick
 2026-09-20,,Gremio,Palmeiras,2,9,11,Cornerflick
 2026-09-20,,Juventus,Atalanta,4,5,9,Cornerflick
@@ -1011,7 +1012,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-09-20,primeira-liga,Santa Clara,SC Braga,5,6,11,Cornerflick
 2026-09-20,serie-a,AC Milan,Lecce,2,3,5,Cornerflick
 2026-09-20,serie-a,Fiorentina,Napoli,4,5,9,Cornerflick
-2026-09-20,serie-a,Frosinone,Como,7,8,15,Cornerflick
 2026-09-20,serie-a,Parma,Genoa,2,5,7,Cornerflick
 2026-09-20,super-lig,Amed,Beşiktaş,1,9,10,Cornerflick
 2026-09-20,super-lig,Erzurumspor FK,Samsunspor,3,5,8,Cornerflick
@@ -1131,6 +1131,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-10,super-lig,Rizespor,Fenerbahçe,2,5,7,Cornerflick
 2026-10-10,super-lig,Samsunspor,Trabzonspor,5,4,9,Cornerflick
 2026-10-11,,Al Shabab,Al Taawon,1,4,5,Cornerflick
+2026-10-11,,Como,AS Roma,6,2,8,Cornerflick
 2026-10-11,,Elche,Celta Vigo,5,2,7,Cornerflick
 2026-10-11,,Elche CF,Celta,5,2,7,fixturedl
 2026-10-11,,Palmeiras,Corinthians,7,3,10,Cornerflick
@@ -1173,7 +1174,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-11,primeira-liga,Benfica,Guimaraes,11,6,17,Cornerflick
 2026-10-11,saudi-pro-league,Al-Fayha,Al Riyadh,5,9,14,Cornerflick
 2026-10-11,serie-a,Cagliari,Juventus,1,9,10,Cornerflick
-2026-10-11,serie-a,Como,AS Roma,6,2,8,Cornerflick
 2026-10-11,serie-a,Lazio,Monza,7,6,13,Cornerflick
 2026-10-11,serie-a,Lecce,Bologna,10,3,13,Cornerflick
 2026-10-11,serie-a,Sassuolo,AC Milan,3,5,8,Cornerflick
@@ -1216,12 +1216,12 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-13,champions-league,Sabah FA,Slavia Praha,3,6,9,Cornerflick
 2026-10-13,champions-league,Viking,Bayern München,4,15,19,Cornerflick
 2026-10-13,champions-league,Villarreal,Napoli,4,4,8,Cornerflick
+2026-10-14,,Feyenoord,Como,5,1,6,Cornerflick
 2026-10-14,afc-champions-league,Kashiwa Reysol,Port FC,4,3,7,Cornerflick
 2026-10-14,afc-champions-league,Vissel Kobe,Jeonbuk Motors,3,6,9,Cornerflick
 2026-10-14,champions-league,AS Roma,Real Madrid,5,9,14,Cornerflick
 2026-10-14,champions-league,Aston Villa,Fenerbahçe,9,7,16,Cornerflick
 2026-10-14,champions-league,Bodo/Glimt,Borussia Dortmund,4,9,13,Cornerflick
-2026-10-14,champions-league,Feyenoord,Como,5,1,6,Cornerflick
 2026-10-14,champions-league,Lask Linz,Liverpool,3,11,14,Cornerflick
 2026-10-14,champions-league,Manchester City,Paris Saint Germain,11,2,13,Cornerflick
 2026-10-14,champions-league,Real Betis,FC Porto,5,1,6,Cornerflick
@@ -1236,10 +1236,12 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-14,mls,Toronto FC,Orlando City SC,5,5,10,Cornerflick
 2026-10-15,,Atalanta,Pafos,4,2,6,Cornerflick
 2026-10-15,,Celta Vigo,Juventus,2,7,9,Cornerflick
+2026-10-15,,Dinamo Zagreb,Anderlecht,6,2,8,Cornerflick
 2026-10-15,,Egnatia Rrogozhinë,FC Midtjylland,2,6,8,Cornerflick
 2026-10-15,,FC Copenhagen,SC Braga,3,3,6,Cornerflick
 2026-10-15,,Ferencvarosi TC,Plzen,7,3,10,Cornerflick
 2026-10-15,,Fluminense,Palmeiras,6,0,6,Cornerflick
+2026-10-15,,HNK Hajduk Split,Ajax,4,5,9,Cornerflick
 2026-10-15,,SC Freiburg,FK Jablonec,5,1,6,Cornerflick
 2026-10-15,,Universitatea Craiova,Getafe,4,4,8,Cornerflick
 2026-10-15,conference-league,Brann,Lincoln Red Imps FC,15,0,15,Cornerflick
@@ -1247,7 +1249,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-15,conference-league,CSKA Sofia,Monaco,10,1,11,Cornerflick
 2026-10-15,conference-league,FC Lugano,FK Crvena Zvezda,4,2,6,Cornerflick
 2026-10-15,conference-league,Gent,Aarhus,11,2,13,Cornerflick
-2026-10-15,conference-league,HNK Hajduk Split,Ajax,4,5,9,Cornerflick
 2026-10-15,conference-league,Heart Of Midlothian,FC Nordsjaelland,6,6,12,Cornerflick
 2026-10-15,conference-league,KuPS,Trabzonspor,7,6,13,Cornerflick
 2026-10-15,conference-league,Mjallby AIF,Inter Club d'Escaldes,6,2,8,Cornerflick
@@ -1260,7 +1261,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-15,europa-league,Benfica,Celtic,8,6,14,Cornerflick
 2026-10-15,europa-league,Bournemouth,Sturm Graz,7,3,10,Cornerflick
 2026-10-15,europa-league,Celje,Omonia Nicosia,3,6,9,Cornerflick
-2026-10-15,europa-league,Dinamo Zagreb,Anderlecht,6,2,8,Cornerflick
 2026-10-15,europa-league,Jagiellonia,Ararat-Armenia,2,3,5,Cornerflick
 2026-10-15,europa-league,Lech Poznan,Bayer Leverkusen,4,5,9,Cornerflick
 2026-10-15,europa-league,Lyon,Crystal Palace,5,3,8,Cornerflick
@@ -1346,6 +1346,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-18,,CA Osasuna,R. Racing Club,7,4,11,fixturedl
 2026-10-18,,Celta,Deportivo Alavés,0,4,4,fixturedl
 2026-10-18,,Celta Vigo,Alaves,0,5,5,Cornerflick
+2026-10-18,,Fiorentina,Como,11,5,16,Cornerflick
 2026-10-18,,Malaga,Real Sociedad,4,5,9,Cornerflick
 2026-10-18,,Osasuna,Racing Santander,6,4,10,Cornerflick
 2026-10-18,,Racing Club,Independiente,8,4,12,Cornerflick
@@ -1381,7 +1382,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-18,premier-league,Leeds,Manchester United,2,3,5,Cornerflick
 2026-10-18,premier-league,Nottingham Forest,Arsenal,8,6,14,Cornerflick
 2026-10-18,saudi-pro-league,Al-Fateh,Al Khaleej Saihat,7,10,17,Cornerflick
-2026-10-18,serie-a,Fiorentina,Como,11,5,16,Cornerflick
 2026-10-18,serie-a,Juventus,Lazio,5,7,12,Cornerflick
 2026-10-18,serie-a,Udinese,Lecce,1,4,5,Cornerflick
 2026-10-18,super-lig,Başakşehir,Gaziantep FK,4,5,9,Cornerflick
@@ -1413,11 +1413,11 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-20,saudi-pro-league,Al Diriyah,Al Riyadh,2,9,11,Cornerflick
 2026-10-20,saudi-pro-league,Al-Ettifaq,Al-Ittihad FC,2,7,9,Cornerflick
 2026-10-20,saudi-pro-league,Al-Nassr,NEOM,3,1,4,Cornerflick
+2026-10-21,,Como,Manchester United,1,4,5,Cornerflick
 2026-10-21,,Levante UD,Athletic Club,3,9,12,fixturedl
 2026-10-21,champions-league,Aston Villa,Viking,8,6,14,Cornerflick
 2026-10-21,champions-league,Bayern München,Arsenal,3,5,8,Cornerflick
 2026-10-21,champions-league,Club Brugge KV,Lens,1,5,6,Cornerflick
-2026-10-21,champions-league,Como,Manchester United,1,4,5,Cornerflick
 2026-10-21,champions-league,Inter,Shakhtar Donetsk,5,4,9,Cornerflick
 2026-10-21,champions-league,Lille,Galatasaray,3,3,6,Cornerflick
 2026-10-21,champions-league,Real Betis,Feyenoord,4,4,8,Cornerflick
@@ -1427,7 +1427,9 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-21,mls,FC Cincinnati,DC United,7,9,16,Cornerflick
 2026-10-22,,Ajax,Atalanta,8,9,17,Cornerflick
 2026-10-22,,Celtic,Celta Vigo,2,6,8,Cornerflick
+2026-10-22,,Dinamo Zagreb,NEC Nijmegen,5,2,7,Cornerflick
 2026-10-22,,FC Midtjylland,St. Truiden,6,5,11,Cornerflick
+2026-10-22,,FC Thun,HNK Hajduk Split,2,3,5,Cornerflick
 2026-10-22,,FK Crvena Zvezda,FC Copenhagen,3,6,9,Cornerflick
 2026-10-22,,Getafe,FC Lugano,12,2,14,Cornerflick
 2026-10-22,,Inter Club d'Escaldes,Universitatea Craiova,3,5,8,Cornerflick
@@ -1437,7 +1439,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-22,conference-league,Aarhus,Egnatia Rrogozhinë,5,3,8,Cornerflick
 2026-10-22,conference-league,Borac Banja Luka,KuPS,10,1,11,Cornerflick
 2026-10-22,conference-league,FC Nordsjaelland,CSKA Sofia,5,2,7,Cornerflick
-2026-10-22,conference-league,FC Thun,HNK Hajduk Split,2,3,5,Cornerflick
 2026-10-22,conference-league,FK Jablonec,Brighton,2,6,8,Cornerflick
 2026-10-22,conference-league,Kairat Almaty,Panathinaikos,4,3,7,Cornerflick
 2026-10-22,conference-league,Kauno Žalgiris,Brann,1,4,5,Cornerflick
@@ -1451,7 +1452,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-22,europa-league,Beşiktaş,Crystal Palace,1,3,4,Cornerflick
 2026-10-22,europa-league,Bournemouth,AC Milan,6,4,10,Cornerflick
 2026-10-22,europa-league,Celje,Red Bull Salzburg,2,3,5,Cornerflick
-2026-10-22,europa-league,Dinamo Zagreb,NEC Nijmegen,5,2,7,Cornerflick
 2026-10-22,europa-league,Ferencvarosi TC,Torreense,7,4,11,Cornerflick
 2026-10-22,europa-league,Jagiellonia,Anderlecht,4,4,8,Cornerflick
 2026-10-22,europa-league,Juventus,Rennes,7,5,12,Cornerflick
@@ -1484,6 +1484,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-24,,Al Riyadh,Al Taawon,2,10,12,Cornerflick
 2026-10-24,,Atletico Madrid,Deportivo La Coruna,3,3,6,Cornerflick
 2026-10-24,,Atlético de Madrid,RC Deportivo,3,4,7,fixturedl
+2026-10-24,,Como,Sassuolo,6,4,10,Cornerflick
 2026-10-24,,NEOM,Abha,5,4,9,Cornerflick
 2026-10-24,,Palmeiras,RB Bragantino,10,9,19,Cornerflick
 2026-10-24,,R. Racing Club,RCD Espanyol de Barcelona,9,4,13,fixturedl
@@ -1525,7 +1526,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-24,primeira-liga,GIL Vicente,FC Porto,3,8,11,Cornerflick
 2026-10-24,saudi-pro-league,Al Kholood,Al-Ettifaq,5,2,7,Cornerflick
 2026-10-24,serie-a,Cagliari,Bologna,1,6,7,Cornerflick
-2026-10-24,serie-a,Como,Sassuolo,6,4,10,Cornerflick
 2026-10-24,serie-a,Lazio,Parma,8,3,11,Cornerflick
 2026-10-24,serie-a,Napoli,AS Roma,2,11,13,Cornerflick
 2026-10-24,super-lig,Eyüpspor,Kasımpaşa,5,5,10,Cornerflick
@@ -1597,6 +1597,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-26,super-lig,Galatasaray,Fenerbahçe,9,4,13,Cornerflick
 2026-10-26,super-lig,Rizespor,Trabzonspor,2,4,6,Cornerflick
 2026-10-27,,Abha,Al-Faisaly FC,11,4,15,Cornerflick
+2026-10-27,,Torino,Como,5,6,11,Cornerflick
 2026-10-27,afc-champions-league,Al Shamal,Al-Hilal Saudi FC,4,1,5,Cornerflick
 2026-10-27,afc-champions-league,Beijing Guoan,Jeonbuk Motors,5,7,12,Cornerflick
 2026-10-27,afc-champions-league,Daejeon Citizen,Vissel Kobe,7,2,9,Cornerflick
@@ -1609,7 +1610,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-27,liga-profesional-argentina,Instituto Cordoba,Deportivo Riestra,13,1,14,Cornerflick
 2026-10-27,serie-a,AS Roma,Cagliari,7,8,15,Cornerflick
 2026-10-27,serie-a,Sassuolo,Lazio,2,1,3,Cornerflick
-2026-10-27,serie-a,Torino,Como,5,6,11,Cornerflick
 2026-10-28,,Santos,Palmeiras,1,3,4,Cornerflick
 2026-10-28,afc-champions-league,Gamba Osaka,Buriram United,11,2,13,Cornerflick
 2026-10-28,afc-champions-league,Kashima,Pohang Steelers,4,3,7,Cornerflick
@@ -1709,6 +1709,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-10-31,super-lig,Fenerbahçe,Göztepe,4,7,11,Cornerflick
 2026-10-31,super-lig,Kocaelispor,Rizespor,7,4,11,Cornerflick
 2026-11-01,,Arouca,Nacional,8,2,10,Cornerflick
+2026-11-01,,Como,Venezia,8,1,9,Cornerflick
 2026-11-01,,Elche,Valencia,7,2,9,Cornerflick
 2026-11-01,,Getafe,Sevilla,2,2,4,Cornerflick
 2026-11-01,,Lyon,Angers,4,3,7,Cornerflick
@@ -1737,7 +1738,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-01,primeira-liga,Academico Viseu,Rio Ave,5,6,11,Cornerflick
 2026-11-01,primeira-liga,Maritimo,Santa Clara,5,2,7,Cornerflick
 2026-11-01,primeira-liga,SC Braga,Famalicao,7,1,8,Cornerflick
-2026-11-01,serie-a,Como,Venezia,8,1,9,Cornerflick
 2026-11-01,serie-a,Frosinone,Torino,7,7,14,Cornerflick
 2026-11-01,serie-a,Juventus,Napoli,13,4,17,Cornerflick
 2026-11-01,serie-a,Lazio,Cagliari,2,2,4,Cornerflick
@@ -1788,6 +1788,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-03,liga-profesional-argentina,Atletico Tucuman,Argentinos JRS,6,3,9,Cornerflick
 2026-11-03,liga-profesional-argentina,Independ. Rivadavia,Banfield,6,4,10,Cornerflick
 2026-11-04,,Internacional,Coritiba,15,2,17,Cornerflick
+2026-11-04,,Lens,Como,5,5,10,Cornerflick
 2026-11-04,afc-champions-league,Buriram United,Kashima,2,11,13,Cornerflick
 2026-11-04,afc-champions-league,Pohang Steelers,Gamba Osaka,1,4,5,Cornerflick
 2026-11-04,brasileirao,Atletico Paranaense,Vasco DA Gama,6,0,6,Cornerflick
@@ -1796,7 +1797,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-04,champions-league,Borussia Dortmund,Real Betis,2,5,7,Cornerflick
 2026-11-04,champions-league,FC Porto,Napoli,6,5,11,Cornerflick
 2026-11-04,champions-league,Fenerbahçe,Liverpool,4,12,16,Cornerflick
-2026-11-04,champions-league,Lens,Como,5,5,10,Cornerflick
 2026-11-04,champions-league,PSV Eindhoven,Club Brugge KV,8,5,13,Cornerflick
 2026-11-04,champions-league,RB Leipzig,Manchester City,5,3,8,Cornerflick
 2026-11-04,champions-league,Slavia Praha,Arsenal,4,2,6,Cornerflick
@@ -1808,7 +1808,9 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-05,,FC Midtjylland,Ajax,1,8,9,Cornerflick
 2026-11-05,,Getafe,Brighton,5,5,10,Cornerflick
 2026-11-05,,Lillestrom,Plzen,3,6,9,Cornerflick
+2026-11-05,,Lincoln Red Imps FC,HNK Hajduk Split,0,7,7,Cornerflick
 2026-11-05,,Palmeiras,Remo,4,3,7,Cornerflick
+2026-11-05,,Sunderland,Dinamo Zagreb,5,3,8,Cornerflick
 2026-11-05,,Trabzonspor,SC Freiburg,3,4,7,Cornerflick
 2026-11-05,,Universitatea Craiova,Egnatia Rrogozhinë,3,6,9,Cornerflick
 2026-11-05,brasileirao,Botafogo,Atletico-MG,4,4,8,Cornerflick
@@ -1818,7 +1820,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-05,conference-league,FC Thun,Heart Of Midlothian,4,4,8,Cornerflick
 2026-11-05,conference-league,FK Crvena Zvezda,Inter Club d'Escaldes,6,3,9,Cornerflick
 2026-11-05,conference-league,KuPS,Gent,2,6,8,Cornerflick
-2026-11-05,conference-league,Lincoln Red Imps FC,HNK Hajduk Split,0,7,7,Cornerflick
 2026-11-05,conference-league,Mjallby AIF,Borac Banja Luka,4,6,10,Cornerflick
 2026-11-05,conference-league,Monaco,FC Nordsjaelland,3,3,6,Cornerflick
 2026-11-05,conference-league,Panathinaikos,CSKA Sofia,10,4,14,Cornerflick
@@ -1838,7 +1839,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-05,europa-league,Real Sociedad,Lyon,5,6,11,Cornerflick
 2026-11-05,europa-league,Sparta Praha,Bournemouth,3,10,13,Cornerflick
 2026-11-05,europa-league,Sturm Graz,Celje,12,2,14,Cornerflick
-2026-11-05,europa-league,Sunderland,Dinamo Zagreb,5,3,8,Cornerflick
 2026-11-05,europa-league,Torreense,Ararat-Armenia,4,6,10,Cornerflick
 2026-11-05,liga-profesional-argentina,Aldosivi,River Plate,1,8,9,Cornerflick
 2026-11-05,liga-profesional-argentina,Gimnasia L.P.,Belgrano Cordoba,2,7,9,Cornerflick
@@ -1909,6 +1909,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-08,,Atlético de Madrid,FC Barcelona,4,2,6,fixturedl
 2026-11-08,,Celta,Levante UD,6,1,7,fixturedl
 2026-11-08,,Celta Vigo,Levante,6,1,7,Cornerflick
+2026-11-08,,Inter,Como,4,2,6,Cornerflick
 2026-11-08,,Le Mans,Monaco,7,7,14,Cornerflick
 2026-11-08,,Monza,Atalanta,7,2,9,Cornerflick
 2026-11-08,,Nacional,Academico Viseu,6,4,10,Cornerflick
@@ -1947,7 +1948,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-08,primeira-liga,Santa Clara,GIL Vicente,1,9,10,Cornerflick
 2026-11-08,serie-a,Fiorentina,Juventus,5,12,17,Cornerflick
 2026-11-08,serie-a,Genoa,AC Milan,3,0,3,Cornerflick
-2026-11-08,serie-a,Inter,Como,4,2,6,Cornerflick
 2026-11-08,serie-a,Napoli,Lazio,6,6,12,Cornerflick
 2026-11-08,super-lig,Beşiktaş,Gençlerbirliği S.K.,4,1,5,Cornerflick
 2026-11-08,super-lig,Rizespor,Erzurumspor FK,8,2,10,Cornerflick
@@ -1974,6 +1974,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-21,,Alaves,Deportivo La Coruna,8,2,10,Cornerflick
 2026-11-21,,Argentinos JRS,Independiente,7,5,12,Cornerflick
 2026-11-21,,Bahia,Coritiba,8,9,17,Cornerflick
+2026-11-21,,Como,Cagliari,3,3,6,Cornerflick
 2026-11-21,,Deportivo Alavés,RC Deportivo,8,2,10,fixturedl
 2026-11-21,,Palmeiras,Flamengo,2,10,12,Cornerflick
 2026-11-21,,Rayo Vallecano,Valencia,8,5,13,Cornerflick
@@ -2007,7 +2008,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-21,premier-league,Manchester City,Fulham,8,6,14,Cornerflick
 2026-11-21,premier-league,Newcastle,Arsenal,6,3,9,Cornerflick
 2026-11-21,premier-league,Tottenham,Ipswich,8,6,14,Cornerflick
-2026-11-21,serie-a,Como,Cagliari,3,3,6,Cornerflick
 2026-11-21,serie-a,Lazio,Lecce,9,3,12,Cornerflick
 2026-11-21,serie-a,Napoli,Torino,8,5,13,Cornerflick
 2026-11-21,serie-a,Parma,AS Roma,3,8,11,Cornerflick
@@ -2067,6 +2067,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-23,serie-a,Monza,Fiorentina,3,7,10,Cornerflick
 2026-11-23,super-lig,Başakşehir,Çorum FK,3,1,4,Cornerflick
 2026-11-24,,Chapecoense-sc,Palmeiras,5,10,15,Cornerflick
+2026-11-24,,Como,AEK Athens FC,1,1,2,Cornerflick
 2026-11-24,afc-champions-league,Al-Nassr,Al Sadd,5,4,9,Cornerflick
 2026-11-24,afc-champions-league,Công An Nhân Dân,Vissel Kobe,5,2,7,Cornerflick
 2026-11-24,afc-champions-league,Daejeon Citizen,Beijing Guoan,2,1,3,Cornerflick
@@ -2078,7 +2079,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-24,brasileirao,Santos,Gremio,9,2,11,Cornerflick
 2026-11-24,champions-league,Arsenal,Borussia Dortmund,6,5,11,Cornerflick
 2026-11-24,champions-league,Bodo/Glimt,Lask Linz,4,0,4,Cornerflick
-2026-11-24,champions-league,Como,AEK Athens FC,1,1,2,Cornerflick
 2026-11-24,champions-league,Feyenoord,FC Porto,8,4,12,Cornerflick
 2026-11-24,champions-league,Galatasaray,Aston Villa,5,1,6,Cornerflick
 2026-11-24,champions-league,Manchester City,Napoli,8,2,10,Cornerflick
@@ -2103,6 +2103,8 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-26,,Borac Banja Luka,Atalanta,4,6,10,Cornerflick
 2026-11-26,,Brighton,Universitatea Craiova,9,0,9,Cornerflick
 2026-11-26,,Celta Vigo,Bournemouth,6,5,11,Cornerflick
+2026-11-26,,Dinamo Zagreb,Bayer Leverkusen,6,6,12,Cornerflick
+2026-11-26,,HNK Hajduk Split,St. Truiden,6,2,8,Cornerflick
 2026-11-26,,Inter Club d'Escaldes,FC Copenhagen,1,5,6,Cornerflick
 2026-11-26,,Pafos,FC Midtjylland,5,5,10,Cornerflick
 2026-11-26,,Plzen,Benfica,4,10,14,Cornerflick
@@ -2116,7 +2118,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-26,conference-league,FC Nordsjaelland,Panathinaikos,5,3,8,Cornerflick
 2026-11-26,conference-league,FK Jablonec,FC Lugano,6,3,9,Cornerflick
 2026-11-26,conference-league,Gent,FK Crvena Zvezda,3,10,13,Cornerflick
-2026-11-26,conference-league,HNK Hajduk Split,St. Truiden,6,2,8,Cornerflick
 2026-11-26,conference-league,Heart Of Midlothian,Monaco,4,7,11,Cornerflick
 2026-11-26,conference-league,Kairat Almaty,Mjallby AIF,3,5,8,Cornerflick
 2026-11-26,conference-league,Kauno Žalgiris,Riga,4,3,7,Cornerflick
@@ -2124,7 +2125,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-26,europa-league,1899 Hoffenheim,Sturm Graz,10,4,14,Cornerflick
 2026-11-26,europa-league,Beşiktaş,Hapoel Beer Sheva,11,4,15,Cornerflick
 2026-11-26,europa-league,Crystal Palace,Real Sociedad,2,7,9,Cornerflick
-2026-11-26,europa-league,Dinamo Zagreb,Bayer Leverkusen,6,6,12,Cornerflick
 2026-11-26,europa-league,Ferencvarosi TC,Celje,6,2,8,Cornerflick
 2026-11-26,europa-league,Juventus,Omonia Nicosia,5,3,8,Cornerflick
 2026-11-26,europa-league,Lyon,Lillestrom,9,6,15,Cornerflick
@@ -2198,6 +2198,7 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-28,super-lig,Samsunspor,Gençlerbirliği S.K.,5,1,6,Cornerflick
 2026-11-29,,Celta,Villarreal CF,3,2,5,fixturedl
 2026-11-29,,Celta Vigo,Villarreal,3,2,5,Cornerflick
+2026-11-29,,Como,Juventus,11,3,14,Cornerflick
 2026-11-29,,Coritiba,Flamengo,2,5,7,Cornerflick
 2026-11-29,,Deportivo La Coruna,Barcelona,4,8,12,Cornerflick
 2026-11-29,,RC Deportivo,FC Barcelona,4,8,12,fixturedl
@@ -2235,7 +2236,6 @@ date,league,home,away,home_corners,away_corners,total_corners,source
 2026-11-29,primeira-liga,FC Porto,Sporting CP,2,4,6,Cornerflick
 2026-11-29,primeira-liga,GIL Vicente,Estoril,3,6,9,Cornerflick
 2026-11-29,serie-a,AS Roma,Monza,3,4,7,Cornerflick
-2026-11-29,serie-a,Como,Juventus,11,3,14,Cornerflick
 2026-11-29,serie-a,Sassuolo,Napoli,1,10,11,Cornerflick
 2026-11-29,serie-a,Udinese,Fiorentina,3,4,7,Cornerflick
 2026-11-29,super-lig,Eyüpspor,Başakşehir,5,7,12,Cornerflick
