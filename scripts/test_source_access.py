@@ -89,6 +89,11 @@ def check_nowgoal():
             "corner statistics rows:",
             len(re.findall(r"Corner Kicks", body, re.I)),
         )
+        for label in ("Corner Kicks", "Total Corners", "Corner"):
+            positions = [m.start() for m in re.finditer(label, body, re.I)]
+            for pos in positions[:3]:
+                fragment = re.sub(r"\\s+", " ", body[max(0, pos-300):pos+700])
+                print(f"  HTML around {label!r}: {fragment[:1000]}")
     except Exception as exc:
         print(f"NowGoal ERROR: {type(exc).__name__}: {exc}")
 
