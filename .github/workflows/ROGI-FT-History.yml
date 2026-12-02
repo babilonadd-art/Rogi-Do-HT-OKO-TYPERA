@@ -37,6 +37,10 @@ jobs:
         run: pip install -r requirements.txt
       - name: Test lokalnej bazy danych
         run: python tests/test_rogi_ft_corner_database.py
+      - name: Kontrola składni i testy ROGI FT
+        run: |
+          python -m py_compile Main.py RogiFTDuble.py rogift_graphic.py
+          python -m unittest discover -s tests -p "test_rogi_ft_*.py"
       - name: Zbierz potwierdzone wyniki FT i rożne
         run: python scripts/collect_corner_history.py
       - name: Zapisz lokalną bazę w repozytorium
