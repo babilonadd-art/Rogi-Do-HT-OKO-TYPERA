@@ -92,44 +92,29 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
 
     for index, (home, away, league, line, odds, kickoff) in enumerate(rows):
         y = 300 + index * 90
-        # Give team names their own high-contrast panel and independent
-        # widths. A single combined fixture string could shrink too far or
-        # blend into the bright original artwork.
-        panel = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        panel_draw = ImageDraw.Draw(panel)
-        # Full-width fixture strip: team names get the entire poster width
-        # and are not squeezed into the left half beside the market/odds.
-        panel_draw.rounded_rectangle(
-            scaled((12, y+1, 700, y+48)), radius=12,
-            fill=(0, 0, 0, 225), outline=(190, 255, 0, 255), width=3
-        )
-        im = Image.alpha_composite(im.convert("RGBA"), panel).convert("RGB")
-        draw = ImageDraw.Draw(im)
-        center(draw, scaled((22, y+3, 450, y+46)), home,
-               fit(draw, home, 640, 32, 18), (255, 255, 255),
-               stroke_width=4, stroke_fill=(0, 0, 0))
-        center(draw, scaled((450, y+3, 510, y+46)), "VS",
-               fit(draw, "VS", 75, 22, 18), (190, 255, 0),
-               stroke_width=3, stroke_fill=(0, 0, 0))
-        center(draw, scaled((510, y+3, 690, y+46)), away,
-               fit(draw, away, 640, 32, 18), (255, 255, 255),
-               stroke_width=4, stroke_fill=(0, 0, 0))
-        # A separate high-contrast information strip below the team names.
+        # Write only inside the template's original text fields.
+        # No panels, borders, background fills, or extra decoration.
+        team_style = {"stroke_width": 2, "stroke_fill": (0, 0, 0)}
+        center(draw, scaled((18, y+2, 355, y+25)), home,
+               fit(draw, home, 495, 25, 15), (255, 255, 255), **team_style)
+        center(draw, scaled((18, y+24, 355, y+48)), away,
+               fit(draw, away, 495, 25, 15), (255, 255, 255), **team_style)
+
+        # League/date and kickoff stay inside the original details line.
         details = f"{league}  •  {kickoff.strftime('%d.%m')}"
-        center(draw, scaled((18, y+49, 255, y+80)), details,
-               fit(draw, details, 350, 16, 10), (255, 255, 255),
+        center(draw, scaled((18, y+49, 235, y+76)), details,
+               fit(draw, details, 320, 15, 10), (225, 235, 225),
                stroke_width=2, stroke_fill=(0, 0, 0))
-        kickoff_text = kickoff.strftime('%H:%M')
-        center(draw, scaled((260, y+48, 350, y+81)), kickoff_text,
-               fit(draw, kickoff_text, 135, 29, 22), (255, 230, 0),
-               stroke_width=3, stroke_fill=(0, 0, 0))
+        kickoff_text = kickoff.strftime("%H:%M")
+        center(draw, scaled((235, y+49, 355, y+76)), kickoff_text,
+               fit(draw, kickoff_text, 180, 22, 17), (255, 230, 0),
+               stroke_width=2, stroke_fill=(0, 0, 0))
+
         line_text = f"OVER {line:.1f} ROGÓW"
-        center(draw, scaled((365, y+49, 535, y+80)), line_text,
-               fit(draw, line_text, 255, 20, 14), (255, 255, 255),
-               stroke_width=3, stroke_fill=(0, 0, 0))
-        center(draw, scaled((540, y+47, 700, y+82)), f"{odds:.2f}",
-               fit(draw, f"{odds:.2f}", 235, 36, 24), (255, 230, 0),
-               stroke_width=3, stroke_fill=(0, 0, 0))
+        center(draw, scaled((365, y+8, 530, y+72)), line_text,
+               fit(draw, line_text, 240, 20, 13), (255, 255, 255))
+        center(draw, scaled((535, y+3, 700, y+76)), f"{odds:.2f}",
+               fit(draw, f"{odds:.2f}", 235, 43, 26), (0, 0, 0))
 
     combined, payout = calculate_coupon_totals([rows[0][4], rows[1][4]], stake)
     center(draw, scaled((235, 505, 425, 558)), f"{combined:.2f}",
