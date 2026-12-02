@@ -6,6 +6,7 @@ on:
     paths:
       - "corner_database.py"
       - "scripts/collect_corner_history.py"
+      - "tests/test_rogi_ft_corner_database.py"
       - ".github/workflows/ROGI-FT-History.yml"
   schedule:
     # 20:30 zimą / 21:30 latem czasu polskiego
