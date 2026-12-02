@@ -42,6 +42,43 @@ def scaled(bounds):
     return tuple(round(v * SCALE) for v in bounds)
 
 
+def draw_league_flag(draw, league, x, y):
+    name = str(league).casefold()
+    flags = {
+        "spain": ("la liga", "segunda", "primera division"),
+        "argentina": ("liga profesional", "primera nacional", "primera b"),
+        "england": ("premier league", "championship", "league one", "league two"),
+        "italy": ("serie a", "serie b", "coppa italia"),
+        "germany": ("bundesliga", "2. bundesliga"),
+        "france": ("ligue 1", "ligue 2"),
+        "netherlands": ("eredivisie", "eerste divisie"),
+        "brazil": ("brasileirao", "serie a brazil", "serie b brazil"),
+        "colombia": ("primera a", "primera b", "liga betplay"),
+    }
+    palettes = {
+        "spain": [(190, 25, 35), (255, 205, 0), (190, 25, 35)],
+        "argentina": [(120, 205, 240), (255, 255, 255), (120, 205, 240)],
+        "england": [(245, 245, 245), (195, 25, 35), (245, 245, 245)],
+        "italy": [(0, 145, 75), (255, 255, 255), (205, 35, 45)],
+        "germany": [(0, 0, 0), (210, 25, 35), (255, 205, 0)],
+        "france": [(20, 65, 160), (255, 255, 255), (220, 35, 45)],
+        "netherlands": [(190, 25, 35), (255, 255, 255), (25, 55, 145)],
+        "brazil": [(0, 145, 70), (255, 215, 0), (0, 145, 70)],
+        "colombia": [(255, 210, 0), (20, 65, 160), (195, 25, 35)],
+    }
+    country = next((key for key, aliases in flags.items() if any(alias in name for alias in aliases)), None)
+    if country is None:
+        return
+    x1, y1, x2, y2 = scaled((x, y, x + 27, y + 17))
+    colors = palettes[country]
+    if country in ("italy", "france"):
+        for i, color in enumerate(colors):
+            draw.rectangle((x1 + i * (x2-x1)//3, y1, x1 + (i+1) * (x2-x1)//3, y2), fill=color)
+    else:
+        for i, color in enumerate(colors):
+            draw.rectangle((x1, y1 + i * (y2-y1)//3, x2, y1 + (i+1) * (y2-y1)//3), fill=color)
+    draw.rectangle((x1, y1, x2, y2), outline=(0, 0, 0), width=scaled((1,))[0]
+
 def calculate_coupon_totals(leg_odds, stake):
     if len(leg_odds) != 2:
         raise ValueError("Dubel musi zawierać dokładnie dwa kursy")
@@ -104,8 +141,9 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
         draw.rounded_rectangle(pill, radius=scaled((18,))[0],
                                fill=(3, 12, 4), outline=(125, 255, 0),
                                width=scaled((4,))[0])
-        center(draw, scaled((190, y-55, 515, y-22)), league_text,
-               fit(draw, league_text, 485, 34, 18), (255, 255, 255),
+        draw_league_flag(draw, league, 287, y-49)
+        center(draw, scaled((310, y-55, 515, y-22)), league_text,
+               fit(draw, league_text, 300, 34, 18), (255, 255, 255),
                stroke_width=2, stroke_fill=(0, 0, 0))
 
         # Home | kickoff | away on one horizontal line, matching the reference.
