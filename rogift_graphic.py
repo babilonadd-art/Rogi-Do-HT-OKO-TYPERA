@@ -13,7 +13,8 @@ SOURCE_TEMPLATE = Path(__file__).resolve().parent / "rogi_ft_template_new.png"
 
 
 def font(size):
-    for path in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    for path in ("/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf",
+                 "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
                  "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"):
         try:
             return ImageFont.truetype(path, size)
@@ -144,7 +145,7 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
         matchup = f"{home}  vs  {away}"
         center(
             draw, scaled((25, row_top + 34, 350, row_top + 73)),
-            matchup, fit(draw, matchup, 485, 32, 15),
+            matchup, fit(draw, matchup, 485, 38, 22),
             (255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0),
         )
 
