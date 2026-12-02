@@ -95,9 +95,16 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
         fixture = f"{home} – {away}"
         center(draw, scaled((18, y+4, 355, y+49)), fixture,
                fit(draw, fixture, 495, 27, 15), (248, 248, 248))
-        details = f"{league}  •  {kickoff.strftime('%d.%m %H:%M')}"
-        center(draw, scaled((18, y+49, 355, y+76)), details,
-               fit(draw, details, 495, 16, 10), (225, 235, 225))
+        # League/date and kickoff are deliberately separated: long league names
+        # must never shrink or push the match time out of view.
+        details = f"{league}  •  {kickoff.strftime('%d.%m')}"
+        center(draw, scaled((18, y+49, 225, y+80)), details,
+               fit(draw, details, 310, 16, 10), (245, 245, 245),
+               stroke_width=2, stroke_fill=(0, 0, 0))
+        kickoff_text = kickoff.strftime('%H:%M')
+        center(draw, scaled((225, y+45, 355, y+82)), kickoff_text,
+               fit(draw, kickoff_text, 185, 31, 24), (255, 230, 0),
+               stroke_width=3, stroke_fill=(0, 0, 0))
         line_text = f"OVER {line:.1f} ROGÓW"
         center(draw, scaled((365, y+8, 530, y+72)), line_text,
                fit(draw, line_text, 240, 20, 13), (255, 255, 255))
