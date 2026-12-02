@@ -1,5 +1,7 @@
 """Small, durable local store for confirmed full-time corner results.
 
+Schema v1: one row per completed fixture with confirmed home/away corner counts.
+
 The collector imports only rows that contain both sides' final corner counts.
 No predictions or inferred totals are ever written to this file.
 """
