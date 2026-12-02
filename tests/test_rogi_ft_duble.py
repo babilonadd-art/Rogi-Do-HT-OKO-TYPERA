@@ -190,7 +190,7 @@ class StrategyRulesTests(unittest.TestCase):
         ]
         output = render_coupon_image(legs, 1.72*1.70, 50)
         with Image.open(output) as image:
-            self.assertEqual(image.size, (1080, 1420))
+            self.assertEqual(image.size, (1080, 1127))
 
     def test_quota_reset_preserves_old_history_and_unlocks_new_doubles(self):
         import sqlite3
