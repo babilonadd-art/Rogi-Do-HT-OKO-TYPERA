@@ -96,7 +96,7 @@ class StrategyRulesTests(unittest.TestCase):
         ])
         db.close.assert_called_once()
 
-    def test_settlement_does_not_use_sofascore_fallback(self):
+    def test_settlement_uses_only_public_corner_sources(self):
         from datetime import datetime, timedelta
         with patch("RogiFTDuble.DB", ":memory:"):
             db = rogi.db_open()
@@ -122,12 +122,10 @@ class StrategyRulesTests(unittest.TestCase):
             with (
                 patch("RogiFTDuble.source.cornerflick_ft_corner_total", return_value=None) as cornerflick,
                 patch("RogiFTDuble.source.matchday_ft_corner_total", return_value=None) as matchday,
-                patch("RogiFTDuble.source.sofascore_ft_corner_total") as sofascore,
             ):
                 rogi.settle_doubles(db, now)
             self.assertEqual(cornerflick.call_count, 2)
             self.assertEqual(matchday.call_count, 2)
-            sofascore.assert_not_called()
             self.assertEqual(
                 db.execute("SELECT status FROM ft_doubles WHERE coupon_id='settlement-test'").fetchone()[0],
                 "PENDING",
