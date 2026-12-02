@@ -93,7 +93,7 @@ jobs:
           if [ -f rogift_duble.db ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add rogift_duble.db ft_sent_event_ids.json
+            git add rogift_duble.db ft_sent_event_ids.json data/historia.csv
             git diff --cached --quiet || git commit -m "Persist FT corner doubles"
             git pull --rebase --autostash origin main
             git push
