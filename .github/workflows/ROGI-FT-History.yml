@@ -6,6 +6,7 @@ on:
     paths:
       - "corner_database.py"
       - "scripts/collect_corner_history.py"
+      - "scripts/audit_cornerflick_coverage.py"
       - "tests/test_rogi_ft_corner_database.py"
       - ".github/workflows/ROGI-FT-History.yml"
   schedule:
@@ -23,7 +24,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Pobierz repozytorium
         uses: actions/checkout@v4
@@ -41,15 +42,17 @@ jobs:
         run: |
           python -m py_compile Main.py RogiFTDuble.py rogift_graphic.py
           python -m unittest discover -s tests -p "test_rogi_ft_*.py"
+      - name: Audyt wszystkich indeksów Cornerflick i próbki statystyk FT
+        run: python scripts/audit_cornerflick_coverage.py
       - name: Zbierz potwierdzone wyniki FT i rożne
         run: python scripts/collect_corner_history.py
       - name: Zapisz lokalną bazę w repozytorium
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/historia.csv
+          git add data/historia.csv data/cornerflick_coverage.json
           if git diff --cached --quiet; then
-            echo "Brak nowych lub poprawionych rekordów — baza bez zmian."
+            echo "Brak zmian w historii i raporcie audytu."
             exit 0
           fi
           git commit -m "Update local FT corner history [skip ci]"
