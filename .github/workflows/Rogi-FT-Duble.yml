@@ -6,6 +6,8 @@ on:
     paths:
       - "Main.py"
       - "RogiFTDuble.py"
+      - "rogift_graphic.py"
+      - "rogi_ft_template_new.png"
       - "cornerflick_source.py"
       - "team_league_resolver.py"
       - "tests/test_rogi_ft_*.py"
@@ -54,33 +56,23 @@ jobs:
           python-version: "3.12"
       - name: Instalacja zależności
         run: pip install -r requirements.txt
-      - name: Sprawdź oryginalny wycinek byka
+      - name: Sprawdź pełny oryginalny szablon grafiki
         run: |
           python - <<'PY'
           from PIL import Image
           from pathlib import Path
-          source_path = Path("rogi_ft_bull.jpg")
+          source_path = Path("rogi_ft_template_new.png")
           if not source_path.is_file():
-              raise SystemExit("Brak oryginalnego wycinka byka z grafiki użytkownika.")
+              raise SystemExit("Brak pełnego oryginalnego szablonu ROGI FT.")
           with Image.open(source_path) as source:
-              if source.format != "JPEG" or source.width < 100 or source.height < 60:
-                  raise SystemExit(f"Nieprawidłowy plik byka: {source.format} {source.size}")
-          print("Oryginalny wycinek byka użytkownika jest dostępny.")
+              if source.format != "PNG" or source.width < 700 or source.height < 700:
+                  raise SystemExit(f"Nieprawidłowy szablon: {source.format} {source.size}")
+          print("Pełny oryginalny szablon ROGI FT jest dostępny.")
           PY
       - name: Kontrola składni i testów
         run: |
           python -m py_compile Main.py RogiFTDuble.py rogift_graphic.py
           python -m unittest discover -s tests -p "test_rogi_ft_*.py"
-      - name: Usuń stary plakat z bieżącej wersji repo
-        run: |
-          git rm -f "Neonowy plakat typsterski Rogi do HT.png" rogi_ft_template_new.png || true
-          git add rogi_ft_bull.jpg
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+users.noreply.github.com"
-            git commit -m "Keep only user's original bull crop for FT graphics"
-            git push origin HEAD:main
-          fi
       - name: Wyszukiwanie i publikacja nowych dubli FT
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
