@@ -1,4 +1,4 @@
-"""Clean FT doubles list. The legacy poster is used only to crop the original bull."""
+"""Render FT doubles on the user's complete original green/black poster template."""
 from io import BytesIO
 from pathlib import Path
 from datetime import datetime, timezone
@@ -7,11 +7,9 @@ from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont
 
 TZ = ZoneInfo("Europe/Warsaw")
-W, H = 1080, 1420
-SOURCE_ART = Path(__file__).resolve().parent / "rogi_ft_bull.jpg"
-BG, PANEL = (5, 15, 10), (9, 29, 17)
-GREEN, LIME = (133, 255, 0), (190, 255, 0)
-WHITE, MUTED = (247, 250, 246), (190, 207, 193)
+W, H = 1080, 1127
+SCALE = 1.5
+SOURCE_TEMPLATE = Path(__file__).resolve().parent / "rogi_ft_template_new.png"
 
 
 def font(size):
@@ -24,7 +22,7 @@ def font(size):
     return ImageFont.load_default()
 
 
-def fit(draw, value, max_width, high=34, low=16):
+def fit(draw, value, max_width, high=34, low=12):
     for size in range(high, low - 1, -1):
         selected = font(size)
         if draw.textbbox((0, 0), str(value), font=selected)[2] <= max_width:
@@ -40,6 +38,10 @@ def center(draw, bounds, value, selected_font, color, **options):
               str(value), font=selected_font, fill=color, **options)
 
 
+def scaled(bounds):
+    return tuple(round(v * SCALE) for v in bounds)
+
+
 def calculate_coupon_totals(leg_odds, stake):
     if len(leg_odds) != 2:
         raise ValueError("Dubel musi zawierać dokładnie dwa kursy")
@@ -51,10 +53,10 @@ def calculate_coupon_totals(leg_odds, stake):
 
 
 def _bull_artwork():
-    # Exact bull crop extracted from the user's supplied reference image.
-    if not SOURCE_ART.is_file():
-        raise FileNotFoundError(f"Brak oryginalnego byka użytkownika: {SOURCE_ART}")
-    with Image.open(SOURCE_ART) as source:
+    """Backward-compatible name; returns the FULL user poster, not a bull crop."""
+    if not SOURCE_TEMPLATE.is_file():
+        raise FileNotFoundError(f"Brak pełnego oryginalnego szablonu użytkownika: {SOURCE_TEMPLATE}")
+    with Image.open(SOURCE_TEMPLATE) as source:
         return source.convert("RGB").copy()
 
 
@@ -83,43 +85,32 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
     if abs(rows[0][4] * rows[1][4] - total_odds) > .02:
         raise ValueError("Kurs łączny nie zgadza się z kursami obu meczów")
 
-    im = Image.new("RGB", (W, H), BG)
+    # Preserve the complete original artwork: bull, crown, stadium, green frame,
+    # football, bottom slogan and all decorative elements remain untouched.
+    im = _bull_artwork().resize((W, H), Image.Resampling.LANCZOS)
     draw = ImageDraw.Draw(im)
-    draw.rounded_rectangle((12, 12, W-12, H-12), radius=38, outline=GREEN, width=5)
-    bull = _bull_artwork()
-    bull.thumbnail((390, 242), Image.Resampling.LANCZOS)
-    im.paste(bull, ((W-bull.width)//2, 24))
-    draw = ImageDraw.Draw(im)
-    center(draw, (40, 245, W-40, 325), "ROGI FT DUBLE", font(64), GREEN,
-           stroke_width=2, stroke_fill=(0,0,0))
-    section_title = f"DUBEL {coupon_no}" + (" • NOCNE TYPY" if night else "")
-    center(draw, (40, 325, W-40, 378), section_title,
-           fit(draw, section_title, 980, 34, 22), WHITE)
 
-    for index, (home, away, league, line, odds, kickoff) in enumerate(rows, 1):
-        y = 390 + (index-1)*440
-        draw.rounded_rectangle((38,y,W-38,y+390), radius=30, fill=PANEL, outline=GREEN, width=4)
-        draw.rounded_rectangle((58,y+18,W-58,y+78), radius=18,
-                               fill=(24,57,28), outline=GREEN, width=2)
-        center(draw, (70,y+18,W-70,y+78), f"MECZ {index}", font(34), LIME)
+    for index, (home, away, league, line, odds, kickoff) in enumerate(rows):
+        y = 300 + index * 90
         fixture = f"{home} – {away}"
-        center(draw, (70,y+95,W-70,y+158), fixture, fit(draw,fixture,920,43,24), WHITE)
-        center(draw, (70,y+166,W-70,y+213), league, fit(draw,league,900,29,18), MUTED)
-        date_line = kickoff.strftime("%d.%m.%Y • %H:%M")
-        center(draw, (70,y+218,W-70,y+266), f"ROZPOCZĘCIE: {date_line}", font(27), WHITE)
-        draw.rounded_rectangle((70,y+286,W-70,y+366), radius=18,
-                               fill=(21,43,19), outline=GREEN, width=3)
-        draw.text((98,y+306), f"OVER {line:.1f} ROGÓW FT", font=font(31), fill=GREEN)
-        odds_text = f"{odds:.2f}"
-        odds_box = draw.textbbox((0,0), odds_text, font=font(43))
-        draw.text((W-98-(odds_box[2]-odds_box[0]),y+298), odds_text, font=font(43), fill=LIME)
+        center(draw, scaled((18, y+4, 355, y+49)), fixture,
+               fit(draw, fixture, 495, 27, 15), (248, 248, 248))
+        details = f"{league}  •  {kickoff.strftime('%d.%m %H:%M')}"
+        center(draw, scaled((18, y+49, 355, y+76)), details,
+               fit(draw, details, 495, 16, 10), (225, 235, 225))
+        line_text = f"OVER {line:.1f} ROGÓW"
+        center(draw, scaled((365, y+8, 530, y+72)), line_text,
+               fit(draw, line_text, 240, 20, 13), (255, 255, 255))
+        center(draw, scaled((535, y+3, 700, y+76)), f"{odds:.2f}",
+               fit(draw, f"{odds:.2f}", 235, 43, 26), (0, 0, 0))
 
-    combined, payout = calculate_coupon_totals([rows[0][4],rows[1][4]], stake)
-    draw.rounded_rectangle((90,1260,W-90,1365), radius=30, fill=(0,0,0), outline=GREEN, width=4)
-    center(draw,(105,1268,W-105,1310),f"KURS ŁĄCZNY: {combined:.2f}",font(37),GREEN)
-    footer=f"STAWKA {stake:.0f} PLN  •  MOŻLIWA WYGRANA {payout:.2f} PLN"
-    center(draw,(105,1310,W-105,1355),footer,fit(draw,footer,900,24,17),WHITE)
-    output=BytesIO()
-    im.save(output,format="PNG",optimize=True)
+    combined, payout = calculate_coupon_totals([rows[0][4], rows[1][4]], stake)
+    center(draw, scaled((235, 505, 425, 558)), f"{combined:.2f}",
+           fit(draw, f"{combined:.2f}", 270, 37, 22), (190, 255, 0))
+    center(draw, scaled((430, 505, 700, 558)), f"{payout:.2f} PLN",
+           fit(draw, f"{payout:.2f} PLN", 390, 32, 18), (255, 235, 0))
+
+    output = BytesIO()
+    im.save(output, format="PNG", optimize=True)
     output.seek(0)
     return output
