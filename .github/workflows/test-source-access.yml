@@ -1,0 +1,28 @@
+name: Test dostępu do źródeł wyników
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/test_source_access.py"
+      - ".github/workflows/test-source-access.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-access:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+      - name: Przygotuj Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Zainstaluj curl_cffi
+        run: python -m pip install --disable-pip-version-check curl_cffi
+      - name: Sprawdź dostęp z runnera GitHub Actions
+        run: python scripts/test_source_access.py
