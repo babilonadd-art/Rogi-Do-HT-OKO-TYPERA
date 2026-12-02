@@ -131,6 +131,11 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
     # Nie rysujemy nowych ramek, prostokątów, separatorów ani flag.
     # Wymiary pól są podane w układzie oryginalnego pliku 720x735.
     match_rows = (300, 387)
+    # Wspólny rozmiar nazw drużyn na obu wierszach — bez przypadkowych różnic wielkości.
+    matchup_font_size = min(
+        fit(draw, f"{row[0]}  vs  {row[1]}", 485, 32, 15).size for row in rows
+    )
+    matchup_font = font(matchup_font_size)
     for (home, away, league, line, odds, kickoff), row_top in zip(rows, match_rows):
         # Lewe pole: liga i godzina w pierwszym wierszu, mecz w drugim.
         league_time = f"{league}  |  {kickoff.strftime('%H:%M')}"
@@ -142,7 +147,7 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
         matchup = f"{home}  vs  {away}"
         center(
             draw, scaled((25, row_top + 34, 350, row_top + 73)),
-            matchup, fit(draw, matchup, 485, 32, 15),
+            matchup, matchup_font,
             (255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0),
         )
 
