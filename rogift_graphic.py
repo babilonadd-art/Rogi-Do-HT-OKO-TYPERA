@@ -90,36 +90,38 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
     im = _bull_artwork().resize((W, H), Image.Resampling.LANCZOS)
     draw = ImageDraw.Draw(im)
 
-    for index, (home, away, league, line, odds, kickoff) in enumerate(rows):
-        y = 300 + index * 90
-        # Write only inside the template's original text fields.
-        # No panels, borders, background fills, or extra decoration.
+    # Layout matched to the user's reference poster (2 Dec 2026):
+    # league banner above each match; home | kickoff | away on one line;
+    # over-corners line below, odds in the existing right-hand field.
+    # All text stays inside the template's original reserved fields.
+    match_rows = (315, 437)
+    for (home, away, league, line, odds, kickoff), y in zip(rows, match_rows):
         team_style = {"stroke_width": 2, "stroke_fill": (0, 0, 0)}
-        center(draw, scaled((18, y+2, 355, y+25)), home,
-               fit(draw, home, 495, 25, 15), (255, 255, 255), **team_style)
-        center(draw, scaled((18, y+24, 355, y+48)), away,
-               fit(draw, away, 495, 25, 15), (255, 255, 255), **team_style)
 
-        # League/date row: lift the text away from the lower green frame so
-        # the league name remains fully visible in the template's original field.
-        # League gets the full original league field on its own. Keeping the
-        # date out of this narrow field prevents long league names shrinking
-        # to unreadable text. Team-name sizing and all other template fields
-        # remain unchanged.
+        # League name: centered in the original green banner, above the teams.
         league_text = league.upper()
-        center(draw, scaled((18, y+49, 235, y+76)), league_text,
-               fit(draw, league_text, 320, 32, 18), (255, 235, 0),
-               stroke_width=2, stroke_fill=(0, 0, 0))
-        kickoff_text = kickoff.strftime("%H:%M")
-        center(draw, scaled((235, y+42, 355, y+69)), kickoff_text,
-               fit(draw, kickoff_text, 180, 22, 17), (255, 230, 0),
+        center(draw, scaled((170, y-55, 535, y-20)), league_text,
+               fit(draw, league_text, 545, 38, 22), (255, 245, 35),
                stroke_width=2, stroke_fill=(0, 0, 0))
 
+        # One horizontal row: home team, kickoff time, away team.
+        center(draw, scaled((28, y-3, 300, y+32)), home,
+               fit(draw, home, 408, 40, 22), (255, 255, 255), **team_style)
+        kickoff_text = kickoff.strftime("%H:%M")
+        center(draw, scaled((300, y-3, 400, y+32)), kickoff_text,
+               fit(draw, kickoff_text, 150, 40, 25), (255, 255, 255),
+               **team_style)
+        center(draw, scaled((400, y-3, 695, y+32)), away,
+               fit(draw, away, 442, 40, 20), (255, 255, 255), **team_style)
+
+        # Existing lower strip: market line and odds, without adding graphics.
         line_text = f"OVER {line:.1f} ROGÓW"
-        center(draw, scaled((365, y+8, 530, y+72)), line_text,
-               fit(draw, line_text, 240, 20, 13), (255, 255, 255))
-        center(draw, scaled((535, y+3, 700, y+76)), f"{odds:.2f}",
-               fit(draw, f"{odds:.2f}", 235, 43, 26), (0, 0, 0))
+        center(draw, scaled((125, y+35, 560, y+70)), line_text,
+               fit(draw, line_text, 652, 34, 22), (255, 255, 255),
+               stroke_width=2, stroke_fill=(0, 0, 0))
+        odds_text = f"{odds:.2f}"
+        center(draw, scaled((565, y+34, 700, y+72)), odds_text,
+               fit(draw, odds_text, 202, 52, 30), (0, 0, 0))
 
     combined, payout = calculate_coupon_totals([rows[0][4], rows[1][4]], stake)
     center(draw, scaled((235, 505, 425, 558)), f"{combined:.2f}",
