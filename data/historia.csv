@@ -1,1 +1,956 @@
 date,league,home,away,home_corners,away_corners,total_corners,source
+2026-08-03,,Platense,Talleres Cordoba,2,3,5,Cornerflick
+2026-08-03,,Velez Sarsfield,Independiente,4,4,8,Cornerflick
+2026-08-04,,Huracan,Atletico Tucuman,4,6,10,Cornerflick
+2026-08-04,,Shamrock Rovers,Egnatia Rrogozhinë,5,5,10,Cornerflick
+2026-08-05,,Aarhus,Sabah FA,6,5,11,Cornerflick
+2026-08-05,,Boca Juniors,Estudiantes L.P.,5,2,7,Cornerflick
+2026-08-05,,Brann,Apollon Limassol,6,4,10,Cornerflick
+2026-08-05,,Fenerbahçe,Sturm Graz,4,2,6,Cornerflick
+2026-08-06,,Benfica,Heart Of Midlothian,6,2,8,Cornerflick
+2026-08-06,,Bohemians,FC Midtjylland,3,8,11,Cornerflick
+2026-08-06,,Borac Banja Luka,ML Vitebsk,8,1,9,Cornerflick
+2026-08-06,,FC Lugano,NSI Runavik,15,3,18,Cornerflick
+2026-08-06,,FC Thun,Vikingur Reykjavik,6,4,10,Cornerflick
+2026-08-06,,FK Jablonec,Rīgas FS,2,6,8,Cornerflick
+2026-08-06,,Hradec Králové,Beşiktaş,8,5,13,Cornerflick
+2026-08-06,,Jagiellonia,Rangers,1,5,6,Cornerflick
+2026-08-06,,KuPS,Universitatea Craiova,6,2,8,Cornerflick
+2026-08-06,,Lech Poznan,KI Klaksvik,5,4,9,Cornerflick
+2026-08-06,,Lincoln Red Imps FC,Omonia Nicosia,7,2,9,Cornerflick
+2026-08-06,,Red Bull Salzburg,Pafos,8,0,8,Cornerflick
+2026-08-06,,Riga,Gyori ETO FC,7,1,8,Cornerflick
+2026-08-06,,Union Santa Fe,Lanus,4,2,6,Cornerflick
+2026-08-07,,Cambuur,Excelsior,5,8,13,Cornerflick
+2026-08-08,,Atletico Tucuman,Sarmiento Junin,12,4,16,Cornerflick
+2026-08-08,,Deportivo Riestra,Estudiantes L.P.,2,0,2,Cornerflick
+2026-08-08,,NEC Nijmegen,Telstar,13,3,16,Cornerflick
+2026-08-08,,PSV Eindhoven,Fortuna Sittard,9,0,9,Cornerflick
+2026-08-08,,Remo,Atletico-MG,5,2,7,Cornerflick
+2026-08-08,,Tigre,River Plate,1,4,5,Cornerflick
+2026-08-09,,FC Porto,Alverca,7,9,16,Cornerflick
+2026-08-09,,Heerenveen,Twente,4,8,12,Cornerflick
+2026-08-09,,Independiente,Platense,13,1,14,Cornerflick
+2026-08-09,,RB Bragantino,Corinthians,3,2,5,Cornerflick
+2026-08-09,,Santos,Atletico Paranaense,8,2,10,Cornerflick
+2026-08-09,,Sparta Rotterdam,Feyenoord,5,10,15,Cornerflick
+2026-08-10,,Banfield,Belgrano Cordoba,4,1,5,Cornerflick
+2026-08-10,,Santa Clara,Nacional,4,4,8,Cornerflick
+2026-08-11,,Apollon Limassol,Brann,9,1,10,Cornerflick
+2026-08-11,,Bodo/Glimt,Union St. Gilloise,9,1,10,Cornerflick
+2026-08-11,,Kairat Almaty,Levski Sofia,9,4,13,Cornerflick
+2026-08-11,,Kauno Žalgiris,Dinamo Zagreb,8,1,9,Cornerflick
+2026-08-11,,Sabah FA,Aarhus,7,4,11,Cornerflick
+2026-08-11,,Saburtalo,Larne,11,1,12,Cornerflick
+2026-08-11,,Slovan Bratislava,Mjallby AIF,1,4,5,Cornerflick
+2026-08-11,,Sturm Graz,Fenerbahçe,7,6,13,Cornerflick
+2026-08-12,,Estudiantes L.P.,U. Catolica,11,1,12,Cornerflick
+2026-08-12,,Palmeiras,Cerro Porteno,7,2,9,Cornerflick
+2026-08-12,,Talleres Cordoba,Lanus,2,5,7,Cornerflick
+2026-08-13,,Abha,Al-Hazm,5,1,6,Cornerflick
+2026-08-13,,Al Shabab,Al-Qadisiyah FC,6,9,15,Cornerflick
+2026-08-13,,FC Midtjylland,Bohemians,6,3,9,Cornerflick
+2026-08-13,,Gyori ETO FC,Riga,2,11,13,Cornerflick
+2026-08-13,,ML Vitebsk,Borac Banja Luka,4,4,8,Cornerflick
+2026-08-13,,NSI Runavik,FC Lugano,4,3,7,Cornerflick
+2026-08-13,,Rīgas FS,FK Jablonec,4,5,9,Cornerflick
+2026-08-14,,Al-Hilal Saudi FC,Al-Faisaly FC,7,1,8,Cornerflick
+2026-08-14,,Galatasaray,Çorum FK,7,1,8,Cornerflick
+2026-08-14,,KI Klaksvik,Lech Poznan,4,9,13,Cornerflick
+2026-08-14,,Racing Club,Banfield,6,1,7,Cornerflick
+2026-08-14,,Rosario Central,Corinthians,12,0,12,Cornerflick
+2026-08-14,,Telstar,Sparta Rotterdam,7,5,12,Cornerflick
+2026-08-15,,Al Taawon,Al Khaleej Saihat,6,4,10,Cornerflick
+2026-08-15,,Al-Nassr,Al-Fateh,6,4,10,Cornerflick
+2026-08-15,,Alaves,Getafe,5,3,8,Cornerflick
+2026-08-15,,Estudiantes L.P.,Gimnasia L.P.,7,2,9,Cornerflick
+2026-08-15,,Excelsior,PSV Eindhoven,1,7,8,Cornerflick
+2026-08-15,,Gençlerbirliği S.K.,Fenerbahçe,1,12,13,Cornerflick
+2026-08-15,,Rio Ave,FC Porto,6,6,12,Cornerflick
+2026-08-15,,Willem II,NEC Nijmegen,1,1,2,Cornerflick
+2026-08-16,,Atletico-MG,Gremio,8,6,14,Cornerflick
+2026-08-16,,Corinthians,Cruzeiro,3,8,11,Cornerflick
+2026-08-16,,Feyenoord,GO Ahead Eagles,6,6,12,Cornerflick
+2026-08-16,,Nacional,Estoril,7,4,11,Cornerflick
+2026-08-16,,Racing Santander,Villarreal,6,10,16,Cornerflick
+2026-08-16,,River Plate,Argentinos JRS,2,4,6,Cornerflick
+2026-08-16,,Twente,PEC Zwolle,6,3,9,Cornerflick
+2026-08-16,,Vasco DA Gama,Santos,3,2,5,Cornerflick
+2026-08-17,,Deportivo La Coruna,Elche,2,6,8,Cornerflick
+2026-08-17,,Estudiantes de Rio Cuarto,Atletico Tucuman,3,6,9,Cornerflick
+2026-08-17,,Lanus,Independiente,9,5,14,Cornerflick
+2026-08-18,,Dinamo Zagreb,Viking,8,3,11,Cornerflick
+2026-08-18,,Fenerbahçe,Lyon,3,0,3,Cornerflick
+2026-08-18,,Gimnasia M.,Talleres Cordoba,7,3,10,Cornerflick
+2026-08-18,,Levski Sofia,AEK Athens FC,1,2,3,Cornerflick
+2026-08-19,,Atletico Madrid,Malaga,6,1,7,Cornerflick
+2026-08-19,,Celtic,Lask Linz,5,3,8,Cornerflick
+2026-08-19,,Cerro Porteno,Palmeiras,6,6,12,Cornerflick
+2026-08-19,,FC Cincinnati,New York City FC,2,4,6,Cornerflick
+2026-08-19,,Hapoel Beer Sheva,Sabah FA,2,2,4,Cornerflick
+2026-08-19,,NEC Nijmegen,Bodo/Glimt,7,2,9,Cornerflick
+2026-08-19,,Slovan Bratislava,Celje,4,0,4,Cornerflick
+2026-08-20,,Angola,San Jose Earthquakes,2,5,7,Cornerflick
+2026-08-20,,Benfica,Aarhus,10,1,11,Cornerflick
+2026-08-20,,Beşiktaş,Kauno Žalgiris,10,2,12,Cornerflick
+2026-08-20,,Colorado Rapids,Los Angeles FC,4,4,8,Cornerflick
+2026-08-20,,Dinamo Tirana,Pafos,3,1,4,Cornerflick
+2026-08-20,,Egnatia Rrogozhinë,Lillestrom,4,3,7,Cornerflick
+2026-08-20,,FC Lugano,Maccabi Tel Aviv,0,1,1,Cornerflick
+2026-08-20,,FK Crvena Zvezda,Plzen,0,1,1,Cornerflick
+2026-08-20,,Getafe,FK Partizan,1,2,3,Cornerflick
+2026-08-20,,Gornik Zabrze,Monaco,6,3,9,Cornerflick
+2026-08-20,,KI Klaksvik,Riga,7,5,12,Cornerflick
+2026-08-20,,Lech Poznan,FC Thun,3,2,5,Cornerflick
+2026-08-20,,PAOK,Brann,3,1,4,Cornerflick
+2026-08-20,,Rangers,FK Jablonec,2,2,4,Cornerflick
+2026-08-20,,Sporting Kansas City,St. Louis City,9,2,11,Cornerflick
+2026-08-20,,Universitatea Craiova,Ararat-Armenia,5,3,8,Cornerflick
+2026-08-20,,Vancouver Whitecaps,Houston Dynamo,7,2,9,Cornerflick
+2026-08-21,,Al Riyadh,Al-Nassr,2,9,11,Cornerflick
+2026-08-21,,Al-Faisaly FC,NEOM,1,1,2,Cornerflick
+2026-08-21,,Al-Hazm,Al Diriyah,4,1,5,Cornerflick
+2026-08-21,,Arsenal,Coventry,8,2,10,Cornerflick
+2026-08-21,,Corinthians,Rosario Central,3,5,8,Cornerflick
+2026-08-21,,Erzurumspor FK,Galatasaray,2,2,4,Cornerflick
+2026-08-22,,Al Khaleej Saihat,Al Shabab,3,5,8,Cornerflick
+2026-08-22,,Al Kholood,Al Taawon,3,4,7,Cornerflick
+2026-08-22,,Al-Ahli Jeddah,Abha,2,4,6,Cornerflick
+2026-08-22,,Atletico Tucuman,Instituto Cordoba,3,1,4,Cornerflick
+2026-08-22,,Everton,Crystal Palace,4,0,4,Cornerflick
+2026-08-22,,Fenerbahçe,Konyaspor,5,3,8,Cornerflick
+2026-08-22,,Hull City,Manchester United,1,4,5,Cornerflick
+2026-08-22,,Inter,Monza,2,1,3,Cornerflick
+2026-08-22,,Udinese,Como,1,5,6,Cornerflick
+2026-08-22,,Valencia,Celta Vigo,1,2,3,Cornerflick
+2026-08-23,,Angers,Lille,5,3,8,Cornerflick
+2026-08-23,,Atletico Madrid,Villarreal,5,3,8,Cornerflick
+2026-08-23,,Brighton,Aston Villa,5,2,7,Cornerflick
+2026-08-23,,Cambuur,Feyenoord,2,3,5,Cornerflick
+2026-08-23,,Coritiba,Corinthians,4,14,18,Cornerflick
+2026-08-23,,Elche,Barcelona,3,1,4,Cornerflick
+2026-08-23,,FC Porto,Arouca,12,2,14,Cornerflick
+2026-08-23,,Getafe,Racing Santander,8,5,13,Cornerflick
+2026-08-23,,Guimaraes,Nacional,3,3,6,Cornerflick
+2026-08-23,,Le Havre,Monaco,5,4,9,Cornerflick
+2026-08-23,,Manchester City,Bournemouth,8,3,11,Cornerflick
+2026-08-23,,New England Revolution,New York City FC,6,4,10,Cornerflick
+2026-08-23,,Newcastle,Liverpool,2,6,8,Cornerflick
+2026-08-23,,PSV Eindhoven,Groningen,5,3,8,Cornerflick
+2026-08-23,,Rennes,Paris Saint Germain,0,10,10,Cornerflick
+2026-08-23,,River Plate,Velez Sarsfield,3,4,7,Cornerflick
+2026-08-23,,Santos,Mirassol,10,2,12,Cornerflick
+2026-08-23,,Sarmiento Junin,Estudiantes L.P.,2,5,7,Cornerflick
+2026-08-23,,Torino,AC Milan,1,4,5,Cornerflick
+2026-08-24,,AS Roma,Fiorentina,2,3,5,Cornerflick
+2026-08-24,,Fulham,Chelsea,6,4,10,Cornerflick
+2026-08-24,,Malaga,Deportivo La Coruna,6,4,10,Cornerflick
+2026-08-24,,NEOM,Al-Qadisiyah FC,2,2,4,Cornerflick
+2026-08-25,,Abha,Al Khaleej Saihat,5,2,7,Cornerflick
+2026-08-25,,Al Shabab,Al Riyadh,7,4,11,Cornerflick
+2026-08-25,,Al Taawon,Al-Fayha,10,3,13,Cornerflick
+2026-08-25,,Al-Ettifaq,Al-Nassr,2,6,8,Cornerflick
+2026-08-25,,Bodo/Glimt,NEC Nijmegen,4,2,6,Cornerflick
+2026-08-25,,Lanus,Argentinos JRS,4,2,6,Cornerflick
+2026-08-25,,Lask Linz,Celtic,10,5,15,Cornerflick
+2026-08-25,,Sabah FA,Hapoel Beer Sheva,11,3,14,Cornerflick
+2026-08-25,,Talleres Cordoba,Rosario Central,1,9,10,Cornerflick
+2026-08-26,,AEK Athens FC,Levski Sofia,6,3,9,Cornerflick
+2026-08-26,,Al Diriyah,Al Kholood,7,1,8,Cornerflick
+2026-08-26,,Al-Faisaly FC,Al-Fateh,2,3,5,Cornerflick
+2026-08-26,,Celje,Slovan Bratislava,5,8,13,Cornerflick
+2026-08-26,,Independiente del Valle,Deportes Tolima,3,2,5,Cornerflick
+2026-08-26,,Lyon,Fenerbahçe,5,7,12,Cornerflick
+2026-08-26,,Real Madrid,Real Sociedad,4,7,11,Cornerflick
+2026-08-26,,Viking,Dinamo Zagreb,3,5,8,Cornerflick
+2026-08-27,,Anderlecht,Kairat Almaty,7,3,10,Cornerflick
+2026-08-27,,Ararat-Armenia,Universitatea Craiova,0,3,3,Cornerflick
+2026-08-27,,Barcelona,Athletic Club,12,4,16,Cornerflick
+2026-08-27,,Brann,PAOK,12,1,13,Cornerflick
+2026-08-27,,Brighton,Tromso,7,0,7,Cornerflick
+2026-08-27,,Celta Vigo,Osasuna,2,3,5,Cornerflick
+2026-08-27,,FK Jablonec,Rangers,5,3,8,Cornerflick
+2026-08-27,,FK Partizan,Getafe,4,7,11,Cornerflick
+2026-08-27,,HNK Rijeka,FC Midtjylland,2,7,9,Cornerflick
+2026-08-27,,Larne,Lincoln Red Imps FC,7,7,14,Cornerflick
+2026-08-27,,Maccabi Tel Aviv,FC Lugano,5,2,7,Cornerflick
+2026-08-27,,Monaco,Gornik Zabrze,4,2,6,Cornerflick
+2026-08-27,,Pafos,Dinamo Tirana,5,2,7,Cornerflick
+2026-08-27,,Riga,KI Klaksvik,8,0,8,Cornerflick
+2026-08-28,,AC Milan,Venezia,2,2,4,Cornerflick
+2026-08-28,,Al-Fayha,Abha,5,3,8,Cornerflick
+2026-08-28,,Al-Nassr,Al Taawon,10,4,14,Cornerflick
+2026-08-28,,Alaves,Villarreal,5,9,14,Cornerflick
+2026-08-28,,Bayern München,VfB Stuttgart,9,3,12,Cornerflick
+2026-08-28,,Lille,Paris Saint Germain,0,5,5,Cornerflick
+2026-08-29,,Academico Viseu,FC Porto,1,1,2,Cornerflick
+2026-08-29,,Al-Ettifaq,Al Diriyah,6,6,12,Cornerflick
+2026-08-29,,Atletico-MG,Vitoria,4,4,8,Cornerflick
+2026-08-29,,Auxerre,Angers,6,10,16,Cornerflick
+2026-08-29,,Boca Juniors,Lanus,5,1,6,Cornerflick
+2026-08-29,,Borussia Dortmund,Hamburger SV,3,1,4,Cornerflick
+2026-08-29,,Bournemouth,Everton,10,7,17,Cornerflick
+2026-08-29,,DC United,Los Angeles FC,5,8,13,Cornerflick
+2026-08-29,,Deportivo Riestra,Velez Sarsfield,2,6,8,Cornerflick
+2026-08-29,,Excelsior,Sparta Rotterdam,6,4,10,Cornerflick
+2026-08-29,,Galatasaray,Göztepe,6,2,8,Cornerflick
+2026-08-29,,Liverpool,Nottingham Forest,3,5,8,Cornerflick
+2026-08-29,,PEC Zwolle,NEC Nijmegen,6,7,13,Cornerflick
+2026-08-29,,SV Elversberg,Bayer Leverkusen,4,3,7,Cornerflick
+2026-08-29,,Sevilla,Atletico Madrid,2,2,4,Cornerflick
+2026-08-29,,Toronto FC,New York City FC,6,2,8,Cornerflick
+2026-08-29,,Tottenham,Newcastle,9,7,16,Cornerflick
+2026-08-30,,Al-Hazm,Al Shabab,3,8,11,Cornerflick
+2026-08-30,,Al-Qadisiyah FC,Al-Faisaly FC,4,2,6,Cornerflick
+2026-08-30,,Atletico Tucuman,Belgrano Cordoba,6,3,9,Cornerflick
+2026-08-30,,Banfield,River Plate,4,2,6,Cornerflick
+2026-08-30,,Cagliari,Inter,8,6,14,Cornerflick
+2026-08-30,,Cambuur,Twente,2,9,11,Cornerflick
+2026-08-30,,Celta Vigo,Athletic Club,4,7,11,Cornerflick
+2026-08-30,,Chelsea,Brighton,4,7,11,Cornerflick
+2026-08-30,,Corinthians,Santos,8,1,9,Cornerflick
+2026-08-30,,Deportivo La Coruna,Valencia,5,5,10,Cornerflick
+2026-08-30,,Feyenoord,ADO Den Haag,10,3,13,Cornerflick
+2026-08-30,,Houston Dynamo,San Jose Earthquakes,6,4,10,Cornerflick
+2026-08-30,,Independiente,Gimnasia M.,0,1,1,Cornerflick
+2026-08-30,,Manchester United,Ipswich,8,4,12,Cornerflick
+2026-08-30,,Minnesota United FC,Orlando City SC,7,0,7,Cornerflick
+2026-08-30,,Monaco,Marseille,5,6,11,Cornerflick
+2026-08-30,,Nacional,Estrela,4,3,7,Cornerflick
+2026-08-30,,Napoli,Como,2,7,9,Cornerflick
+2026-08-30,,Real Madrid,Malaga,8,5,13,Cornerflick
+2026-08-30,,Samsunspor,Fenerbahçe,1,6,7,Cornerflick
+2026-08-30,,St. Louis City,FC Dallas,2,0,2,Cornerflick
+2026-08-30,,Talleres Cordoba,Central Cordoba de Santiago,6,6,12,Cornerflick
+2026-08-30,,Telstar,Ajax,4,4,8,Cornerflick
+2026-08-30,,Utrecht,PSV Eindhoven,0,13,13,Cornerflick
+2026-08-31,,Aston Villa,Arsenal,2,4,6,Cornerflick
+2026-08-31,,Barcelona,Rayo Vallecano,9,5,14,Cornerflick
+2026-08-31,,Estudiantes L.P.,Newells Old Boys,6,0,6,Cornerflick
+2026-08-31,,Lecce,AS Roma,2,1,3,Cornerflick
+2026-08-31,,Osasuna,Getafe,1,3,4,Cornerflick
+2026-09-03,,Al Diriyah,Al-Qadisiyah FC,3,5,8,Cornerflick
+2026-09-03,,Real Sociedad,Celta Vigo,11,3,14,Cornerflick
+2026-09-03,,Toulouse,Lille,6,2,8,Cornerflick
+2026-09-04,,Abha,Al-Ettifaq,1,8,9,Cornerflick
+2026-09-04,,Al Shabab,Al-Hilal Saudi FC,4,14,18,Cornerflick
+2026-09-04,,Başakşehir,Galatasaray,6,5,11,Cornerflick
+2026-09-04,,FC Porto,Moreirense,9,1,10,Cornerflick
+2026-09-04,,Genoa,Como,5,4,9,Cornerflick
+2026-09-04,,Ipswich,Liverpool,4,3,7,Cornerflick
+2026-09-04,,New York City FC,Nashville SC,3,3,6,Cornerflick
+2026-09-04,,Paris Saint Germain,Monaco,6,0,6,Cornerflick
+2026-09-04,,Platense,Deportivo Riestra,3,3,6,Cornerflick
+2026-09-04,,Real Betis,Real Madrid,6,10,16,Cornerflick
+2026-09-04,,VfB Stuttgart,1. FC Köln,10,8,18,Cornerflick
+2026-09-05,,1899 Hoffenheim,Borussia Dortmund,10,3,13,Cornerflick
+2026-09-05,,AS Roma,Atalanta,14,1,15,Cornerflick
+2026-09-05,,Ajax,PSV Eindhoven,1,1,2,Cornerflick
+2026-09-05,,Al Taawon,Al-Fateh,10,6,16,Cornerflick
+2026-09-05,,Al-Faisaly FC,Al-Hazm,3,7,10,Cornerflick
+2026-09-05,,Al-Ittihad FC,Al-Nassr,3,14,17,Cornerflick
+2026-09-05,,Aldosivi,Banfield,8,4,12,Cornerflick
+2026-09-05,,Athletic Club,Atletico Madrid,3,8,11,Cornerflick
+2026-09-05,,Bayer Leverkusen,Union Berlin,11,1,12,Cornerflick
+2026-09-05,,Brighton,Leeds,7,6,13,Cornerflick
+2026-09-05,,Charlotte,Houston Dynamo,8,5,13,Cornerflick
+2026-09-05,,Fenerbahçe,Beşiktaş,2,7,9,Cornerflick
+2026-09-05,,Hull City,Aston Villa,3,4,7,Cornerflick
+2026-09-05,,Inter,Napoli,10,5,15,Cornerflick
+2026-09-05,,NEC Nijmegen,Feyenoord,1,1,2,Cornerflick
+2026-09-05,,Newcastle,Bournemouth,4,3,7,Cornerflick
+2026-09-05,,Orlando City SC,San Diego,6,4,10,Cornerflick
+2026-09-05,,San Lorenzo,Talleres Cordoba,6,4,10,Cornerflick
+2026-09-05,,Sao Paulo,Atletico-MG,15,2,17,Cornerflick
+2026-09-05,,Sporting CP,Nacional,12,0,12,Cornerflick
+2026-09-05,,Villarreal,Deportivo La Coruna,7,1,8,Cornerflick
+2026-09-05,,Willem II,Excelsior,7,6,13,Cornerflick
+2026-09-06,,Angers,Rennes,12,6,18,Cornerflick
+2026-09-06,,Arsenal,Chelsea,5,3,8,Cornerflick
+2026-09-06,,Austin,San Jose Earthquakes,7,7,14,Cornerflick
+2026-09-06,,Central Cordoba de Santiago,Independiente,11,3,14,Cornerflick
+2026-09-06,,Corinthians,Chapecoense-sc,5,2,7,Cornerflick
+2026-09-06,,Everton,Manchester United,4,3,7,Cornerflick
+2026-09-06,,Groningen,Twente,8,2,10,Cornerflick
+2026-09-06,,Internacional,Santos,7,2,9,Cornerflick
+2026-09-06,,Juventus,AC Milan,7,1,8,Cornerflick
+2026-09-06,,Lanus,Defensa Y Justicia,7,4,11,Cornerflick
+2026-09-06,,Real Salt Lake,Los Angeles FC,5,8,13,Cornerflick
+2026-09-06,,River Plate,Independ. Rivadavia,2,0,2,Cornerflick
+2026-09-06,,Telstar,Cambuur,4,2,6,Cornerflick
+2026-09-06,,Valencia,Barcelona,1,4,5,Cornerflick
+2026-09-06,,Vancouver Whitecaps,St. Louis City,6,2,8,Cornerflick
+2026-09-06,,Velez Sarsfield,Estudiantes L.P.,5,1,6,Cornerflick
+2026-09-07,,Getafe,Celta Vigo,3,5,8,Cornerflick
+2026-09-07,,Racing Club,Atletico Tucuman,3,3,6,Cornerflick
+2026-09-08,,AEK Athens FC,Lask Linz,7,3,10,Cornerflick
+2026-09-08,,Al-Ettifaq,Al-Faisaly FC,5,2,7,Cornerflick
+2026-09-08,,Al-Hazm,Al Taawon,4,9,13,Cornerflick
+2026-09-08,,Al-Qadisiyah FC,Al-Ahli Jeddah,5,5,10,Cornerflick
+2026-09-08,,Borussia Dortmund,Villarreal,9,7,16,Cornerflick
+2026-09-08,,Club Brugge KV,Aston Villa,4,5,9,Cornerflick
+2026-09-08,,FC Porto,Manchester City,2,5,7,Cornerflick
+2026-09-08,,Lille,Real Betis,5,5,10,Cornerflick
+2026-09-08,,NEC Nijmegen,Excelsior,2,4,6,Cornerflick
+2026-09-08,,Real Madrid,Inter,4,11,15,Cornerflick
+2026-09-09,,Al Kholood,Al Shabab,6,5,11,Cornerflick
+2026-09-09,,Al-Fateh,Al Diriyah,5,4,9,Cornerflick
+2026-09-09,,Al-Nassr,Abha,4,1,5,Cornerflick
+2026-09-09,,Atlanta United FC,Orlando City SC,7,5,12,Cornerflick
+2026-09-09,,Barcelona,Feyenoord,4,1,5,Cornerflick
+2026-09-09,,Liverpool,Atletico Madrid,7,5,12,Cornerflick
+2026-09-09,,Napoli,Arsenal,0,6,6,Cornerflick
+2026-09-09,,Paris Saint Germain,Slovan Bratislava,7,2,9,Cornerflick
+2026-09-09,,Sporting CP,Galatasaray,1,4,5,Cornerflick
+2026-09-09,,Twente,Telstar,9,2,11,Cornerflick
+2026-09-09,,VfB Stuttgart,Viking,4,5,9,Cornerflick
+2026-09-10,,Bayern München,Bodo/Glimt,6,3,9,Cornerflick
+2026-09-10,,Como,RB Leipzig,1,5,6,Cornerflick
+2026-09-10,,Estudiantes L.P.,Corinthians,5,1,6,Cornerflick
+2026-09-10,,Fenerbahçe,AS Roma,1,3,4,Cornerflick
+2026-09-10,,Houston Dynamo,Real Salt Lake,1,4,5,Cornerflick
+2026-09-10,,Los Angeles FC,New York Red Bulls,9,3,12,Cornerflick
+2026-09-10,,Manchester United,Sabah FA,7,2,9,Cornerflick
+2026-09-10,,New York City FC,New England Revolution,12,5,17,Cornerflick
+2026-09-10,,PSV Eindhoven,Shakhtar Donetsk,3,3,6,Cornerflick
+2026-09-10,,Portland Timbers,St. Louis City,9,2,11,Cornerflick
+2026-09-10,,San Diego,San Jose Earthquakes,1,3,4,Cornerflick
+2026-09-10,,Slavia Praha,Lens,6,9,15,Cornerflick
+2026-09-11,,Al-Faisaly FC,Al-Ittihad FC,4,3,7,Cornerflick
+2026-09-11,,Al-Qadisiyah FC,Al-Ettifaq,3,0,3,Cornerflick
+2026-09-11,,Independiente del Valle,Flamengo,10,3,13,Cornerflick
+2026-09-12,,1899 Hoffenheim,VfB Stuttgart,5,7,12,Cornerflick
+2026-09-12,,Al Khaleej Saihat,Al-Nassr,5,9,14,Cornerflick
+2026-09-12,,Al Shabab,Al-Fayha,8,1,9,Cornerflick
+2026-09-12,,Al Taawon,Al-Hilal Saudi FC,5,2,7,Cornerflick
+2026-09-12,,Aston Villa,Nottingham Forest,6,1,7,Cornerflick
+2026-09-12,,Atletico Tucuman,River Plate,1,5,6,Cornerflick
+2026-09-12,,Atletico-MG,Fluminense,5,1,6,Cornerflick
+2026-09-12,,Borussia Dortmund,SC Paderborn 07,7,3,10,Cornerflick
+2026-09-12,,Bournemouth,Brentford,2,1,3,Cornerflick
+2026-09-12,,Cambuur,NEC Nijmegen,4,5,9,Cornerflick
+2026-09-12,,Casa Pia,FC Porto,5,10,15,Cornerflick
+2026-09-12,,Chelsea,Hull City,11,4,15,Cornerflick
+2026-09-12,,Estudiantes L.P.,Platense,2,2,4,Cornerflick
+2026-09-12,,FC Augsburg,Bayer Leverkusen,2,14,16,Cornerflick
+2026-09-12,,Lazio,AC Milan,2,5,7,Cornerflick
+2026-09-12,,Le Havre,Angers,4,6,10,Cornerflick
+2026-09-12,,Liverpool,Fulham,5,8,13,Cornerflick
+2026-09-12,,Nacional,Alverca,2,0,2,Cornerflick
+2026-09-12,,Orlando City SC,Toronto FC,4,3,7,Cornerflick
+2026-09-12,,Real Madrid,Rayo Vallecano,11,5,16,Cornerflick
+2026-09-12,,Strasbourg,Monaco,2,7,9,Cornerflick
+2026-09-12,,Sunderland,Arsenal,4,3,7,Cornerflick
+2026-09-12,,Talleres Cordoba,Union Santa Fe,12,4,16,Cornerflick
+2026-09-12,,Tottenham,Everton,5,6,11,Cornerflick
+2026-09-12,,Twente,ADO Den Haag,12,2,14,Cornerflick
+2026-09-13,,Al Diriyah,Abha,7,1,8,Cornerflick
+2026-09-13,,Celta Vigo,Malaga,1,5,6,Cornerflick
+2026-09-13,,Coventry,Brighton,5,3,8,Cornerflick
+2026-09-13,,Excelsior,Utrecht,5,2,7,Cornerflick
+2026-09-13,,Flamengo,Corinthians,20,0,20,Cornerflick
+2026-09-13,,Galatasaray,Kocaelispor,16,3,19,Cornerflick
+2026-09-13,,Getafe,Deportivo La Coruna,3,7,10,Cornerflick
+2026-09-13,,Heerenveen,Telstar,8,6,14,Cornerflick
+2026-09-13,,Independiente,San Lorenzo,8,6,14,Cornerflick
+2026-09-13,,Le Mans,Lens,3,9,12,Cornerflick
+2026-09-13,,Levante,Barcelona,3,5,8,Cornerflick
+2026-09-13,,Lille,Estac Troyes,2,5,7,Cornerflick
+2026-09-13,,Manchester United,Manchester City,6,7,13,Cornerflick
+2026-09-13,,PEC Zwolle,Feyenoord,5,6,11,Cornerflick
+2026-09-13,,PSV Eindhoven,Sparta Rotterdam,9,5,14,Cornerflick
+2026-09-13,,Real Salt Lake,New York City FC,10,1,11,Cornerflick
+2026-09-13,,Real Sociedad,Atletico Madrid,9,3,12,Cornerflick
+2026-09-13,,San Jose Earthquakes,Houston Dynamo,1,3,4,Cornerflick
+2026-09-13,,Santos,Cruzeiro,13,3,16,Cornerflick
+2026-09-13,,Sporting Kansas City,Los Angeles FC,6,12,18,Cornerflick
+2026-09-13,,St. Louis City,Minnesota United FC,6,5,11,Cornerflick
+2026-09-13,,Stade Brestois 29,Paris Saint Germain,3,2,5,Cornerflick
+2026-09-14,,Banfield,Barracas Central,1,5,6,Cornerflick
+2026-09-14,,Como,Parma,11,4,15,Cornerflick
+2026-09-14,,Deportivo Riestra,Lanus,4,4,8,Cornerflick
+2026-09-14,,Inter,Udinese,10,1,11,Cornerflick
+2026-09-14,,Leeds,Newcastle,5,5,10,Cornerflick
+2026-09-14,,Torino,AS Roma,1,8,9,Cornerflick
+2026-09-14,,Villarreal,Real Betis,7,4,11,Cornerflick
+2026-09-15,,Al Ain,Al-Nassr,2,10,12,Cornerflick
+2026-09-15,,Al-Hilal Saudi FC,Al-Gharafa,14,2,16,Cornerflick
+2026-09-15,,Beijing Guoan,Pohang Steelers,2,3,5,Cornerflick
+2026-09-15,,Daejeon Citizen,Kyoto Sanga,4,2,6,Cornerflick
+2026-09-15,,Elche,Real Madrid,2,5,7,Cornerflick
+2026-09-15,,Gamba Osaka,Công An Nhân Dân,1,3,4,Cornerflick
+2026-09-15,,Johor Darul Takzim FC,Buriram United,4,1,5,Cornerflick
+2026-09-15,,Kashima,Newcastle Jets,3,4,7,Cornerflick
+2026-09-15,,Ratchaburi,SHANGHAI SIPG,9,2,11,Cornerflick
+2026-09-16,,AC Milan,Benfica,9,1,10,Cornerflick
+2026-09-16,,Ararat-Armenia,Sparta Praha,2,13,15,Cornerflick
+2026-09-16,,Atletico Madrid,Osasuna,8,0,8,Cornerflick
+2026-09-16,,Barcelona,Racing Santander,18,0,18,Cornerflick
+2026-09-16,,Bayer Leverkusen,Celje,6,2,8,Cornerflick
+2026-09-16,,Deportivo La Coruna,Sevilla,4,4,8,Cornerflick
+2026-09-16,,Hapoel Beer Sheva,Dinamo Zagreb,6,2,8,Cornerflick
+2026-09-16,,Jeonbuk Motors,Kashiwa Reysol,0,6,6,Cornerflick
+2026-09-16,,Omonia Nicosia,Celta Vigo,3,9,12,Cornerflick
+2026-09-16,,Port FC,Vissel Kobe,4,4,8,Cornerflick
+2026-09-17,,Beşiktaş,Marseille,3,4,7,Cornerflick
+2026-09-17,,Corinthians,Estudiantes L.P.,3,4,7,Cornerflick
+2026-09-17,,Crystal Palace,Lech Poznan,6,5,11,Cornerflick
+2026-09-17,,Levski Sofia,Red Bull Salzburg,5,4,9,Cornerflick
+2026-09-17,,Lillestrom,Torreense,11,2,13,Cornerflick
+2026-09-17,,Malaga,Villarreal,4,8,12,Cornerflick
+2026-09-17,,Plzen,Union St. Gilloise,5,1,6,Cornerflick
+2026-09-17,,Real Betis,Getafe,4,3,7,Cornerflick
+2026-09-17,,Real Sociedad,Bournemouth,10,3,13,Cornerflick
+2026-09-18,,Brentford,Chelsea,4,12,16,Cornerflick
+2026-09-18,,Flamengo,Independiente del Valle,5,3,8,Cornerflick
+2026-09-18,,Monaco,Lens,2,8,10,Cornerflick
+2026-09-18,,New York City FC,New York Red Bulls,6,7,13,Cornerflick
+2026-09-19,,AS Roma,Inter,4,2,6,Cornerflick
+2026-09-19,,Ajax,Excelsior,9,0,9,Cornerflick
+2026-09-19,,Angers,Estac Troyes,2,11,13,Cornerflick
+2026-09-19,,Atletico-MG,Chapecoense-sc,11,2,13,Cornerflick
+2026-09-19,,Brighton,Arsenal,5,6,11,Cornerflick
+2026-09-19,,Celta Vigo,Racing Santander,3,3,6,Cornerflick
+2026-09-19,,Everton,Ipswich,4,4,8,Cornerflick
+2026-09-19,,Gimnasia L.P.,Banfield,5,2,7,Cornerflick
+2026-09-19,,Gimnasia M.,Deportivo Riestra,4,2,6,Cornerflick
+2026-09-19,,Le Mans,Lorient,1,3,4,Cornerflick
+2026-09-19,,Nacional,Famalicao,7,3,10,Cornerflick
+2026-09-19,,New England Revolution,Orlando City SC,10,3,13,Cornerflick
+2026-09-19,,Newcastle,Hull City,4,7,11,Cornerflick
+2026-09-19,,Remo,Santos,5,4,9,Cornerflick
+2026-09-19,,River Plate,Huracan,4,0,4,Cornerflick
+2026-09-19,,San Jose Earthquakes,Los Angeles FC,15,3,18,Cornerflick
+2026-09-19,,Sevilla,Barcelona,1,3,4,Cornerflick
+2026-09-19,,Tottenham,Aston Villa,11,1,12,Cornerflick
+2026-09-19,,Trabzonspor,Galatasaray,1,5,6,Cornerflick
+2026-09-19,,Union Santa Fe,Independiente,6,1,7,Cornerflick
+2026-09-19,,VfB Stuttgart,Borussia Dortmund,6,2,8,Cornerflick
+2026-09-20,,AC Milan,Lecce,2,3,5,Cornerflick
+2026-09-20,,AZ Alkmaar,Telstar,5,2,7,Cornerflick
+2026-09-20,,Atletico Madrid,Real Madrid,3,1,4,Cornerflick
+2026-09-20,,Bayer Leverkusen,RB Leipzig,9,6,15,Cornerflick
+2026-09-20,,Bournemouth,Liverpool,3,3,6,Cornerflick
+2026-09-20,,Corinthians,Fluminense,11,1,12,Cornerflick
+2026-09-20,,Deportivo La Coruna,Real Betis,11,5,16,Cornerflick
+2026-09-20,,FC Porto,Benfica,3,3,6,Cornerflick
+2026-09-20,,Fenerbahçe,Eyüpspor,8,5,13,Cornerflick
+2026-09-20,,Feyenoord,Utrecht,5,3,8,Cornerflick
+2026-09-20,,Frosinone,Como,7,8,15,Cornerflick
+2026-09-20,,Fulham,Manchester United,3,13,16,Cornerflick
+2026-09-20,,Getafe,Malaga,5,9,14,Cornerflick
+2026-09-20,,Houston Dynamo,FC Cincinnati,3,7,10,Cornerflick
+2026-09-20,,Instituto Cordoba,Talleres Cordoba,4,2,6,Cornerflick
+2026-09-20,,Manchester City,Sunderland,6,5,11,Cornerflick
+2026-09-20,,Marseille,Paris Saint Germain,3,7,10,Cornerflick
+2026-09-20,,NEC Nijmegen,GO Ahead Eagles,5,7,12,Cornerflick
+2026-09-20,,Nice,Lille,3,7,10,Cornerflick
+2026-09-20,,St. Louis City,Toronto FC,8,4,12,Cornerflick
+2026-09-20,,Twente,PSV Eindhoven,7,5,12,Cornerflick
+2026-09-20,,Villarreal,Levante,7,1,8,Cornerflick
+2026-09-21,,Aldosivi,Atletico Tucuman,3,6,9,Cornerflick
+2026-09-22,,Lanus,Estudiantes L.P.,1,8,9,Cornerflick
+2026-09-26,,Atlanta United FC,New York City FC,4,3,7,Cornerflick
+2026-09-26,,Philadelphia Union,Orlando City SC,7,7,14,Cornerflick
+2026-09-27,,FC Dallas,Los Angeles FC,2,2,4,Cornerflick
+2026-09-27,,Houston Dynamo,Sporting Kansas City,8,2,10,Cornerflick
+2026-09-27,,San Jose Earthquakes,Portland Timbers,5,9,14,Cornerflick
+2026-09-30,,New York Red Bulls,St. Louis City,4,3,7,Cornerflick
+2026-10-02,,Independiente,Instituto Cordoba,3,7,10,Cornerflick
+2026-10-02,,Sao Paulo,Santos,14,1,15,Cornerflick
+2026-10-03,,Atletico Tucuman,Barracas Central,4,4,8,Cornerflick
+2026-10-03,,Atletico-MG,RB Bragantino,5,10,15,Cornerflick
+2026-10-03,,Newells Old Boys,Lanus,3,5,8,Cornerflick
+2026-10-04,,Talleres Cordoba,Belgrano Cordoba,4,5,9,Cornerflick
+2026-10-05,,Deportivo Riestra,Central Cordoba de Santiago,3,3,6,Cornerflick
+2026-10-05,,Estudiantes L.P.,Gimnasia M.,4,5,9,Cornerflick
+2026-10-06,,Banfield,Rosario Central,7,3,10,Cornerflick
+2026-10-07,,Internacional,Corinthians,3,12,15,Cornerflick
+2026-10-08,,Atletico Paranaense,Atletico-MG,10,4,14,Cornerflick
+2026-10-08,,Santos,Flamengo,5,5,10,Cornerflick
+2026-10-09,,Al Kholood,Al-Qadisiyah FC,10,6,16,Cornerflick
+2026-10-09,,Al-Nassr,Al Diriyah,10,8,18,Cornerflick
+2026-10-09,,Borussia Dortmund,Werder Bremen,8,3,11,Cornerflick
+2026-10-09,,Galatasaray,Kasımpaşa,8,1,9,Cornerflick
+2026-10-09,,Gimnasia L.P.,Atletico Tucuman,10,4,14,Cornerflick
+2026-10-09,,Lens,Lyon,7,4,11,Cornerflick
+2026-10-09,,PSV Eindhoven,Heerenveen,4,6,10,Cornerflick
+2026-10-10,,Ajax,NEC Nijmegen,4,4,8,Cornerflick
+2026-10-10,,Alaves,Atletico Madrid,0,10,10,Cornerflick
+2026-10-10,,Arsenal,Leeds,2,4,6,Cornerflick
+2026-10-10,,Aston Villa,Brentford,2,2,4,Cornerflick
+2026-10-10,,Barcelona,Getafe,9,3,12,Cornerflick
+2026-10-10,,Central Cordoba de Santiago,Estudiantes L.P.,8,2,10,Cornerflick
+2026-10-10,,Chelsea,Bournemouth,1,7,8,Cornerflick
+2026-10-10,,Chicago Fire,New York City FC,4,4,8,Cornerflick
+2026-10-10,,FSV Mainz 05,Bayer Leverkusen,4,3,7,Cornerflick
+2026-10-10,,Feyenoord,AZ Alkmaar,7,6,13,Cornerflick
+2026-10-10,,Fortuna Sittard,Twente,5,7,12,Cornerflick
+2026-10-10,,Inter,Parma,3,1,4,Cornerflick
+2026-10-10,,Lille,Le Havre,4,5,9,Cornerflick
+2026-10-10,,Manchester United,Tottenham,4,4,8,Cornerflick
+2026-10-10,,Maritimo,FC Porto,2,6,8,Cornerflick
+2026-10-10,,Monaco,Toulouse,4,4,8,Cornerflick
+2026-10-10,,Orlando City SC,Columbus Crew,2,11,13,Cornerflick
+2026-10-10,,Paris Saint Germain,Le Mans,4,4,8,Cornerflick
+2026-10-10,,Real Madrid,Villarreal,9,3,12,Cornerflick
+2026-10-10,,Rizespor,Fenerbahçe,2,5,7,Cornerflick
+2026-10-10,,SC Paderborn 07,VfB Stuttgart,7,5,12,Cornerflick
+2026-10-10,,Stade Brestois 29,Angers,4,5,9,Cornerflick
+2026-10-10,,Sunderland,Brighton,7,5,12,Cornerflick
+2026-10-10,,Tigre,Banfield,9,3,12,Cornerflick
+2026-10-11,,Al Shabab,Al Taawon,1,4,5,Cornerflick
+2026-10-11,,Atletico-MG,Santos,12,3,15,Cornerflick
+2026-10-11,,Colorado Rapids,San Jose Earthquakes,6,3,9,Cornerflick
+2026-10-11,,Como,AS Roma,6,2,8,Cornerflick
+2026-10-11,,Elche,Celta Vigo,5,2,7,Cornerflick
+2026-10-11,,Excelsior,Groningen,3,6,9,Cornerflick
+2026-10-11,,Hull City,Everton,7,6,13,Cornerflick
+2026-10-11,,Liverpool,Manchester City,5,6,11,Cornerflick
+2026-10-11,,Los Angeles FC,Vancouver Whitecaps,3,2,5,Cornerflick
+2026-10-11,,Minnesota United FC,Houston Dynamo,2,5,7,Cornerflick
+2026-10-11,,Palmeiras,Corinthians,7,3,10,Cornerflick
+2026-10-11,,Real Sociedad,Deportivo La Coruna,7,10,17,Cornerflick
+2026-10-11,,Rio Ave,Nacional,8,8,16,Cornerflick
+2026-10-11,,River Plate,Estudiantes de Rio Cuarto,12,2,14,Cornerflick
+2026-10-11,,San Lorenzo,Deportivo Riestra,3,1,4,Cornerflick
+2026-10-11,,Sassuolo,AC Milan,3,5,8,Cornerflick
+2026-10-11,,St. Louis City,Angola,2,3,5,Cornerflick
+2026-10-11,,Telstar,ADO Den Haag,8,0,8,Cornerflick
+2026-10-12,,Al-Gharafa,Esteghlal FC,9,5,14,Cornerflick
+2026-10-12,,Al-Nassr,Neftchi,5,5,10,Cornerflick
+2026-10-12,,Coventry,Newcastle,2,6,8,Cornerflick
+2026-10-12,,Lanus,Velez Sarsfield,5,6,11,Cornerflick
+2026-10-12,,Pakhtakor,Al-Qadisiyah FC,4,7,11,Cornerflick
+2026-10-12,,Talleres Cordoba,Independiente,3,2,5,Cornerflick
+2026-10-13,,Al Sadd,Al-Hilal Saudi FC,6,6,12,Cornerflick
+2026-10-13,,Al-Ittihad FC,Shabab Al Ahli Dubai,5,0,5,Cornerflick
+2026-10-13,,Arsenal,Lille,7,0,7,Cornerflick
+2026-10-13,,Atletico Madrid,Manchester United,2,3,5,Cornerflick
+2026-10-13,,Buriram United,Beijing Guoan,2,7,9,Cornerflick
+2026-10-13,,Công An Nhân Dân,Kashima,4,1,5,Cornerflick
+2026-10-13,,Galatasaray,Barcelona,1,6,7,Cornerflick
+2026-10-13,,Inter,Club Brugge KV,4,3,7,Cornerflick
+2026-10-13,,Kyoto Sanga,Ratchaburi,7,4,11,Cornerflick
+2026-10-13,,Lens,Sporting CP,6,3,9,Cornerflick
+2026-10-13,,Newcastle Jets,Gamba Osaka,5,6,11,Cornerflick
+2026-10-13,,Pohang Steelers,Johor Darul Takzim FC,8,3,11,Cornerflick
+2026-10-13,,RB Leipzig,PSV Eindhoven,5,9,14,Cornerflick
+2026-10-13,,SHANGHAI SIPG,Daejeon Citizen,2,5,7,Cornerflick
+2026-10-13,,Sabah FA,Slavia Praha,3,6,9,Cornerflick
+2026-10-13,,Viking,Bayern München,4,15,19,Cornerflick
+2026-10-13,,Villarreal,Napoli,4,4,8,Cornerflick
+2026-10-14,,AS Roma,Real Madrid,5,9,14,Cornerflick
+2026-10-14,,Aston Villa,Fenerbahçe,9,7,16,Cornerflick
+2026-10-14,,Bodo/Glimt,Borussia Dortmund,4,9,13,Cornerflick
+2026-10-14,,Feyenoord,Como,5,1,6,Cornerflick
+2026-10-14,,Inter Miami,New York City FC,3,5,8,Cornerflick
+2026-10-14,,Kashiwa Reysol,Port FC,4,3,7,Cornerflick
+2026-10-14,,Lask Linz,Liverpool,3,11,14,Cornerflick
+2026-10-14,,Manchester City,Paris Saint Germain,11,2,13,Cornerflick
+2026-10-14,,Real Betis,FC Porto,5,1,6,Cornerflick
+2026-10-14,,Sarmiento Junin,River Plate,5,9,14,Cornerflick
+2026-10-14,,Slovan Bratislava,VfB Stuttgart,1,8,9,Cornerflick
+2026-10-14,,Toronto FC,Orlando City SC,5,5,10,Cornerflick
+2026-10-14,,Vissel Kobe,Jeonbuk Motors,3,6,9,Cornerflick
+2026-10-15,,1899 Hoffenheim,Beşiktaş,7,5,12,Cornerflick
+2026-10-15,,AZ Alkmaar,Hapoel Beer Sheva,5,1,6,Cornerflick
+2026-10-15,,Al-Faisaly FC,Al Kholood,4,2,6,Cornerflick
+2026-10-15,,Atalanta,Pafos,4,2,6,Cornerflick
+2026-10-15,,Benfica,Celtic,8,6,14,Cornerflick
+2026-10-15,,Bournemouth,Sturm Graz,7,3,10,Cornerflick
+2026-10-15,,Brann,Lincoln Red Imps FC,15,0,15,Cornerflick
+2026-10-15,,Brighton,Kauno Žalgiris,13,0,13,Cornerflick
+2026-10-15,,CSKA Sofia,Monaco,10,1,11,Cornerflick
+2026-10-15,,Celta Vigo,Juventus,2,7,9,Cornerflick
+2026-10-15,,Dinamo Zagreb,Anderlecht,6,2,8,Cornerflick
+2026-10-15,,Egnatia Rrogozhinë,FC Midtjylland,2,6,8,Cornerflick
+2026-10-15,,FC Lugano,FK Crvena Zvezda,4,2,6,Cornerflick
+2026-10-15,,Ferencvarosi TC,Plzen,7,3,10,Cornerflick
+2026-10-15,,Gent,Aarhus,11,2,13,Cornerflick
+2026-10-15,,Jagiellonia,Ararat-Armenia,2,3,5,Cornerflick
+2026-10-15,,Lech Poznan,Bayer Leverkusen,4,5,9,Cornerflick
+2026-10-15,,Los Angeles FC,Austin,7,5,12,Cornerflick
+2026-10-15,,Mjallby AIF,Inter Club d'Escaldes,6,2,8,Cornerflick
+2026-10-15,,NEC Nijmegen,Levski Sofia,6,1,7,Cornerflick
+2026-10-15,,Real Salt Lake,San Jose Earthquakes,5,5,10,Cornerflick
+2026-10-15,,Red Bull Salzburg,AC Milan,3,2,5,Cornerflick
+2026-10-15,,Riga,Kairat Almaty,2,3,5,Cornerflick
+2026-10-15,,SC Freiburg,FK Jablonec,5,1,6,Cornerflick
+2026-10-15,,San Diego,Houston Dynamo,10,3,13,Cornerflick
+2026-10-15,,Sparta Praha,Lillestrom,6,1,7,Cornerflick
+2026-10-15,,St. Louis City,Vancouver Whitecaps,6,10,16,Cornerflick
+2026-10-15,,Twente,FC Thun,6,1,7,Cornerflick
+2026-10-15,,Universitatea Craiova,Getafe,4,4,8,Cornerflick
+2026-10-16,,Deportivo La Coruna,Levante,3,5,8,Cornerflick
+2026-10-16,,Estudiantes L.P.,Flamengo,6,4,10,Cornerflick
+2026-10-16,,Heerenveen,Excelsior,4,1,5,Cornerflick
+2026-10-16,,Le Mans,Toulouse,2,2,4,Cornerflick
+2026-10-17,,ADO Den Haag,PSV Eindhoven,3,2,5,Cornerflick
+2026-10-17,,AS Roma,Genoa,5,3,8,Cornerflick
+2026-10-17,,Al Diriyah,Al Taawon,4,2,6,Cornerflick
+2026-10-17,,Atletico Tucuman,Rosario Central,5,6,11,Cornerflick
+2026-10-17,,Atletico-MG,Coritiba,10,5,15,Cornerflick
+2026-10-17,,Banfield,Argentinos JRS,3,6,9,Cornerflick
+2026-10-17,,Boca Juniors,Talleres Cordoba,5,3,8,Cornerflick
+2026-10-17,,Bologna,Inter,2,7,9,Cornerflick
+2026-10-17,,Brentford,Liverpool,3,9,12,Cornerflick
+2026-10-17,,Espanyol,Atletico Madrid,4,12,16,Cornerflick
+2026-10-17,,Estac Troyes,Lens,6,4,10,Cornerflick
+2026-10-17,,Everton,Chelsea,5,7,12,Cornerflick
+2026-10-17,,Fenerbahçe,Alanyaspor,4,3,7,Cornerflick
+2026-10-17,,Gençlerbirliği S.K.,Galatasaray,9,9,18,Cornerflick
+2026-10-17,,Hamburger SV,VfB Stuttgart,5,9,14,Cornerflick
+2026-10-17,,Lille,Stade Brestois 29,5,2,7,Cornerflick
+2026-10-17,,Manchester City,Ipswich,2,3,5,Cornerflick
+2026-10-17,,Minnesota United FC,St. Louis City,6,7,13,Cornerflick
+2026-10-17,,New York City FC,Los Angeles FC,10,4,14,Cornerflick
+2026-10-17,,Newcastle,Aston Villa,4,5,9,Cornerflick
+2026-10-17,,Orlando City SC,DC United,1,8,9,Cornerflick
+2026-10-17,,Platense,Lanus,12,5,17,Cornerflick
+2026-10-17,,Real Betis,Barcelona,2,5,7,Cornerflick
+2026-10-17,,Strasbourg,Paris Saint Germain,3,6,9,Cornerflick
+2026-10-17,,Telstar,Feyenoord,7,8,15,Cornerflick
+2026-10-17,,Union Berlin,Borussia Dortmund,5,5,10,Cornerflick
+2026-10-17,,Villarreal,Elche,10,5,15,Cornerflick
+2026-10-18,,AC Milan,Atalanta,2,2,4,Cornerflick
+2026-10-18,,Angers,Marseille,2,5,7,Cornerflick
+2026-10-18,,Bayer Leverkusen,SC Freiburg,4,3,7,Cornerflick
+2026-10-18,,Belgrano Cordoba,River Plate,4,7,11,Cornerflick
+2026-10-18,,Bournemouth,Sunderland,5,3,8,Cornerflick
+2026-10-18,,Brighton,Crystal Palace,8,5,13,Cornerflick
+2026-10-18,,Celta Vigo,Alaves,0,5,5,Cornerflick
+2026-10-18,,Estudiantes L.P.,San Lorenzo,6,5,11,Cornerflick
+2026-10-18,,Fiorentina,Como,11,5,16,Cornerflick
+2026-10-18,,Fluminense,Santos,4,5,9,Cornerflick
+2026-10-18,,Houston Dynamo,FC Dallas,5,5,10,Cornerflick
+2026-10-18,,Leeds,Manchester United,2,3,5,Cornerflick
+2026-10-18,,Lorient,Monaco,3,4,7,Cornerflick
+2026-10-18,,NEC Nijmegen,Fortuna Sittard,13,0,13,Cornerflick
+2026-10-18,,Nottingham Forest,Arsenal,8,6,14,Cornerflick
+2026-10-18,,Racing Club,Independiente,8,4,12,Cornerflick
+2026-10-18,,Real Madrid,Sevilla,1,2,3,Cornerflick
+2026-10-18,,San Jose Earthquakes,Nashville SC,4,0,4,Cornerflick
+2026-10-18,,Twente,Utrecht,5,4,9,Cornerflick
+2026-10-19,,Al Shabab,Al-Faisaly FC,6,3,9,Cornerflick
+2026-10-19,,Corinthians,Vitoria,9,1,10,Cornerflick
+2026-10-19,,Getafe,Rayo Vallecano,8,8,16,Cornerflick
+2026-10-20,,AS Roma,Slovan Bratislava,8,1,9,Cornerflick
+2026-10-20,,Al Diriyah,Al Riyadh,2,9,11,Cornerflick
+2026-10-20,,Al Taawon,Al-Qadisiyah FC,3,15,18,Cornerflick
+2026-10-20,,Al-Nassr,NEOM,3,1,4,Cornerflick
+2026-10-20,,Deportivo Riestra,Union Santa Fe,3,4,7,Cornerflick
+2026-10-20,,FC Porto,PSV Eindhoven,2,3,5,Cornerflick
+2026-10-20,,Fenerbahçe,Slavia Praha,3,5,8,Cornerflick
+2026-10-20,,Liverpool,Villarreal,7,2,9,Cornerflick
+2026-10-20,,Manchester City,AEK Athens FC,8,3,11,Cornerflick
+2026-10-20,,Napoli,Bodo/Glimt,2,5,7,Cornerflick
+2026-10-20,,Paris Saint Germain,Barcelona,2,3,5,Cornerflick
+2026-10-20,,Sabah FA,Borussia Dortmund,4,9,13,Cornerflick
+2026-10-20,,VfB Stuttgart,Atletico Madrid,9,4,13,Cornerflick
+2026-10-21,,Aston Villa,Viking,8,6,14,Cornerflick
+2026-10-21,,Bayern München,Arsenal,3,5,8,Cornerflick
+2026-10-21,,Club Brugge KV,Lens,1,5,6,Cornerflick
+2026-10-21,,Como,Manchester United,1,4,5,Cornerflick
+2026-10-21,,Inter,Shakhtar Donetsk,5,4,9,Cornerflick
+2026-10-21,,Lille,Galatasaray,3,3,6,Cornerflick
+2026-10-21,,Real Betis,Feyenoord,4,4,8,Cornerflick
+2026-10-21,,Real Madrid,RB Leipzig,7,1,8,Cornerflick
+2026-10-21,,Sporting CP,Lask Linz,6,4,10,Cornerflick
+2026-10-22,,Aarhus,Egnatia Rrogozhinë,5,3,8,Cornerflick
+2026-10-22,,Al-Fateh,Al Shabab,8,7,15,Cornerflick
+2026-10-22,,Ararat-Armenia,AZ Alkmaar,5,6,11,Cornerflick
+2026-10-22,,Beşiktaş,Crystal Palace,1,3,4,Cornerflick
+2026-10-22,,Bournemouth,AC Milan,6,4,10,Cornerflick
+2026-10-22,,Celje,Red Bull Salzburg,2,3,5,Cornerflick
+2026-10-22,,Celtic,Celta Vigo,2,6,8,Cornerflick
+2026-10-22,,Dinamo Zagreb,NEC Nijmegen,5,2,7,Cornerflick
+2026-10-22,,FC Midtjylland,St. Truiden,6,5,11,Cornerflick
+2026-10-22,,FC Thun,HNK Hajduk Split,2,3,5,Cornerflick
+2026-10-22,,FK Jablonec,Brighton,2,6,8,Cornerflick
+2026-10-22,,Getafe,FC Lugano,12,2,14,Cornerflick
+2026-10-22,,Inter Club d'Escaldes,Universitatea Craiova,3,5,8,Cornerflick
+2026-10-22,,Kairat Almaty,Panathinaikos,4,3,7,Cornerflick
+2026-10-22,,Kauno Žalgiris,Brann,1,4,5,Cornerflick
+2026-10-22,,Lech Poznan,Sunderland,3,6,9,Cornerflick
+2026-10-22,,Lillestrom,Real Sociedad,3,4,7,Cornerflick
+2026-10-22,,Lincoln Red Imps FC,Twente,1,6,7,Cornerflick
+2026-10-22,,Monaco,SC Freiburg,6,11,17,Cornerflick
+2026-10-22,,OFI,Bayer Leverkusen,5,10,15,Cornerflick
+2026-10-22,,Omonia Nicosia,Benfica,4,5,9,Cornerflick
+2026-10-22,,Pafos,Riga,10,4,14,Cornerflick
+2026-10-22,,Plzen,Levski Sofia,4,1,5,Cornerflick
+2026-10-22,,Saburtalo,Mjallby AIF,2,7,9,Cornerflick
+2026-10-22,,Union St. Gilloise,Hapoel Beer Sheva,4,0,4,Cornerflick
+2026-10-23,,Al-Faisaly FC,Al-Nassr,4,6,10,Cornerflick
+2026-10-23,,Al-Ittihad FC,Al Diriyah,8,7,15,Cornerflick
+2026-10-23,,Al-Qadisiyah FC,Al-Hilal Saudi FC,6,4,10,Cornerflick
+2026-10-23,,Flamengo,Estudiantes L.P.,6,5,11,Cornerflick
+2026-10-23,,GO Ahead Eagles,Telstar,4,2,6,Cornerflick
+2026-10-23,,VfB Stuttgart,Borussia Mönchengladbach,6,5,11,Cornerflick
+2026-10-24,,Al Riyadh,Al Taawon,2,10,12,Cornerflick
+2026-10-24,,Arsenal,Everton,12,3,15,Cornerflick
+2026-10-24,,Aston Villa,Manchester City,4,7,11,Cornerflick
+2026-10-24,,Atletico Madrid,Deportivo La Coruna,3,3,6,Cornerflick
+2026-10-24,,Banfield,Lanus,6,6,12,Cornerflick
+2026-10-24,,Borussia Dortmund,Eintracht Frankfurt,13,1,14,Cornerflick
+2026-10-24,,Chelsea,Tottenham,4,6,10,Cornerflick
+2026-10-24,,Como,Sassuolo,6,4,10,Cornerflick
+2026-10-24,,GIL Vicente,FC Porto,3,8,11,Cornerflick
+2026-10-24,,Lens,Paris FC,6,1,7,Cornerflick
+2026-10-24,,NEOM,Abha,5,4,9,Cornerflick
+2026-10-24,,Napoli,AS Roma,2,11,13,Cornerflick
+2026-10-24,,Orlando City SC,New York City FC,3,9,12,Cornerflick
+2026-10-24,,Talleres Cordoba,Defensa Y Justicia,8,3,11,Cornerflick
+2026-10-24,,Tigre,Atletico Tucuman,9,4,13,Cornerflick
+2026-10-24,,Valencia,Villarreal,6,9,15,Cornerflick
+2026-10-24,,Vasco DA Gama,Corinthians,3,3,6,Cornerflick
+2026-10-25,,1899 Hoffenheim,Bayer Leverkusen,5,3,8,Cornerflick
+2026-10-25,,AZ Alkmaar,Twente,3,6,9,Cornerflick
+2026-10-25,,Angers,Lorient,6,7,13,Cornerflick
+2026-10-25,,Athletic Club,Getafe,2,4,6,Cornerflick
+2026-10-25,,Auxerre,Le Mans,7,1,8,Cornerflick
+2026-10-25,,Barcelona,Real Madrid,6,6,12,Cornerflick
+2026-10-25,,Celta Vigo,Real Betis,3,4,7,Cornerflick
+2026-10-25,,Crystal Palace,Newcastle,6,4,10,Cornerflick
+2026-10-25,,FC Dallas,San Jose Earthquakes,6,1,7,Cornerflick
+2026-10-25,,Fortuna Sittard,Excelsior,7,4,11,Cornerflick
+2026-10-25,,Houston Dynamo,Minnesota United FC,4,7,11,Cornerflick
+2026-10-25,,Independiente,Boca Juniors,4,3,7,Cornerflick
+2026-10-25,,Inter,Fiorentina,6,1,7,Cornerflick
+2026-10-25,,Liverpool,Brighton,4,2,6,Cornerflick
+2026-10-25,,Manchester United,Bournemouth,5,4,9,Cornerflick
+2026-10-25,,Monaco,Lille,6,1,7,Cornerflick
+2026-10-25,,NEC Nijmegen,Groningen,11,2,13,Cornerflick
+2026-10-25,,Nacional,SC Braga,4,7,11,Cornerflick
+2026-10-25,,PSV Eindhoven,Feyenoord,6,5,11,Cornerflick
+2026-10-25,,Real Salt Lake,St. Louis City,7,0,7,Cornerflick
+2026-10-25,,River Plate,Racing Club,5,5,10,Cornerflick
+2026-10-25,,Santos,Bahia,14,8,22,Cornerflick
+2026-10-25,,Udinese,AC Milan,5,4,9,Cornerflick
+2026-10-26,,Al-Ahli Jeddah,Al-Gharafa,3,3,6,Cornerflick
+2026-10-26,,Al-Qadisiyah FC,Al Sadd,9,4,13,Cornerflick
+2026-10-26,,Flamengo,Atletico-MG,14,0,14,Cornerflick
+2026-10-26,,Galatasaray,Fenerbahçe,9,4,13,Cornerflick
+2026-10-26,,Los Angeles FC,Angola,12,1,13,Cornerflick
+2026-10-26,,Paris Saint Germain,Lyon,7,4,11,Cornerflick
+2026-10-26,,Union Santa Fe,Estudiantes L.P.,6,6,12,Cornerflick
+2026-10-27,,AS Roma,Cagliari,7,8,15,Cornerflick
+2026-10-27,,Abha,Al-Faisaly FC,11,4,15,Cornerflick
+2026-10-27,,Beijing Guoan,Jeonbuk Motors,5,7,12,Cornerflick
+2026-10-27,,Daejeon Citizen,Vissel Kobe,7,2,9,Cornerflick
+2026-10-27,,Instituto Cordoba,Deportivo Riestra,13,1,14,Cornerflick
+2026-10-27,,Johor Darul Takzim FC,Port FC,7,1,8,Cornerflick
+2026-10-27,,Kyoto Sanga,Newcastle Jets,11,2,13,Cornerflick
+2026-10-27,,Ratchaburi,Kashiwa Reysol,3,8,11,Cornerflick
+2026-10-27,,SHANGHAI SIPG,Công An Nhân Dân,5,4,9,Cornerflick
+2026-10-27,,Shabab Al Ahli Dubai,Esteghlal FC,2,1,3,Cornerflick
+2026-10-27,,Torino,Como,5,6,11,Cornerflick
+2026-10-28,,AC Milan,Bologna,2,3,5,Cornerflick
+2026-10-28,,Gamba Osaka,Buriram United,11,2,13,Cornerflick
+2026-10-28,,Kashima,Pohang Steelers,4,3,7,Cornerflick
+2026-10-28,,New York City FC,Atlanta United FC,3,3,6,Cornerflick
+2026-10-28,,Santos,Palmeiras,1,3,4,Cornerflick
+2026-10-28,,Venezia,Inter,3,6,9,Cornerflick
+2026-10-29,,Al Riyadh,Al-Qadisiyah FC,3,3,6,Cornerflick
+2026-10-29,,Al-Nassr,Al Kholood,6,0,6,Cornerflick
+2026-10-29,,Atletico-MG,Cruzeiro,7,2,9,Cornerflick
+2026-10-29,,Chicago Fire,Orlando City SC,8,3,11,Cornerflick
+2026-10-29,,San Jose Earthquakes,Colorado Rapids,11,5,16,Cornerflick
+2026-10-29,,Seattle Sounders,Houston Dynamo,10,1,11,Cornerflick
+2026-10-29,,St. Louis City,Portland Timbers,5,4,9,Cornerflick
+2026-10-30,,Abha,Al-Ittihad FC,4,7,11,Cornerflick
+2026-10-30,,Al Diriyah,NEOM,2,5,7,Cornerflick
+2026-10-30,,Al Shabab,Al-Ahli Jeddah,4,3,7,Cornerflick
+2026-10-30,,Corinthians,Mirassol,3,2,5,Cornerflick
+2026-10-30,,Konyaspor,Galatasaray,3,8,11,Cornerflick
+2026-10-30,,Le Havre,Paris Saint Germain,5,3,8,Cornerflick
+2026-10-30,,Lille,Lens,10,2,12,Cornerflick
+2026-10-30,,Villarreal,Espanyol,7,3,10,Cornerflick
+2026-10-31,,AC Milan,Inter,3,11,14,Cornerflick
+2026-10-31,,Al Taawon,Al-Ettifaq,1,10,11,Cornerflick
+2026-10-31,,Al-Fayha,Al-Faisaly FC,4,2,6,Cornerflick
+2026-10-31,,Aston Villa,Fulham,7,7,14,Cornerflick
+2026-10-31,,Barcelona,Alaves,4,3,7,Cornerflick
+2026-10-31,,Bayer Leverkusen,VfB Stuttgart,12,3,15,Cornerflick
+2026-10-31,,Bayern München,Borussia Dortmund,5,2,7,Cornerflick
+2026-10-31,,Bournemouth,Leeds,4,4,8,Cornerflick
+2026-10-31,,Charlotte,Orlando City SC,4,4,8,Cornerflick
+2026-10-31,,Chelsea,Manchester United,8,7,15,Cornerflick
+2026-10-31,,Deportivo Riestra,Talleres Cordoba,8,4,12,Cornerflick
+2026-10-31,,Estac Troyes,Le Mans,4,2,6,Cornerflick
+2026-10-31,,FC Porto,Estoril,8,0,8,Cornerflick
+2026-10-31,,Fenerbahçe,Göztepe,4,7,11,Cornerflick
+2026-10-31,,Feyenoord,Fortuna Sittard,6,1,7,Cornerflick
+2026-10-31,,Heerenveen,NEC Nijmegen,5,7,12,Cornerflick
+2026-10-31,,Levante,Atletico Madrid,5,3,8,Cornerflick
+2026-10-31,,Manchester City,Brighton,7,2,9,Cornerflick
+2026-10-31,,New York City FC,CF Montreal,2,4,6,Cornerflick
+2026-10-31,,PSV Eindhoven,Willem II,11,1,12,Cornerflick
+2026-10-31,,Rayo Vallecano,Celta Vigo,4,3,7,Cornerflick
+2026-10-31,,San Jose Earthquakes,Real Salt Lake,5,5,10,Cornerflick
+2026-10-31,,St. Louis City,San Diego,3,3,6,Cornerflick
+2026-10-31,,Udinese,AS Roma,7,4,11,Cornerflick
+2026-11-01,,Arouca,Nacional,8,2,10,Cornerflick
+2026-11-01,,Boca Juniors,River Plate,10,2,12,Cornerflick
+2026-11-01,,Como,Venezia,8,1,9,Cornerflick
+2026-11-01,,Estudiantes L.P.,Instituto Cordoba,6,2,8,Cornerflick
+2026-11-01,,Excelsior,Twente,0,8,8,Cornerflick
+2026-11-01,,Getafe,Sevilla,2,2,4,Cornerflick
+2026-11-01,,Lanus,Gimnasia M.,4,6,10,Cornerflick
+2026-11-01,,Liverpool,Arsenal,7,4,11,Cornerflick
+2026-11-01,,Lyon,Angers,4,3,7,Cornerflick
+2026-11-01,,Paris FC,Monaco,3,2,5,Cornerflick
+2026-11-01,,Racing Santander,Real Madrid,3,6,9,Cornerflick
+2026-11-01,,Telstar,Utrecht,3,9,12,Cornerflick
+2026-11-02,,Al Sadd,Al-Ahli Jeddah,2,5,7,Cornerflick
+2026-11-02,,Al-Gharafa,Al-Qadisiyah FC,1,7,8,Cornerflick
+2026-11-02,,Defensa Y Justicia,Independiente,5,7,12,Cornerflick
+2026-11-02,,Deportivo La Coruna,Osasuna,8,2,10,Cornerflick
+2026-11-02,,Los Angeles FC,Minnesota United FC,8,1,9,Cornerflick
+2026-11-02,,Newcastle,Everton,4,5,9,Cornerflick
+2026-11-02,,Pakhtakor,Al-Nassr,7,5,12,Cornerflick
+2026-11-02,,Portland Timbers,Houston Dynamo,6,6,12,Cornerflick
+2026-11-02,,RB Bragantino,Santos,7,4,11,Cornerflick
+2026-11-03,,Al-Hilal Saudi FC,Shabab Al Ahli Dubai,3,1,4,Cornerflick
+2026-11-03,,Atletico Madrid,Bayern München,4,4,8,Cornerflick
+2026-11-03,,Atletico Tucuman,Argentinos JRS,6,3,9,Cornerflick
+2026-11-03,,Barcelona,Aston Villa,4,8,12,Cornerflick
+2026-11-03,,Bodo/Glimt,Lille,3,4,7,Cornerflick
+2026-11-03,,Công An Nhân Dân,Kyoto Sanga,3,3,6,Cornerflick
+2026-11-03,,Feyenoord,Inter,5,4,9,Cornerflick
+2026-11-03,,Galatasaray,VfB Stuttgart,6,4,10,Cornerflick
+2026-11-03,,Independ. Rivadavia,Banfield,6,4,10,Cornerflick
+2026-11-03,,Jeonbuk Motors,Johor Darul Takzim FC,2,5,7,Cornerflick
+2026-11-03,,Kashiwa Reysol,Daejeon Citizen,11,4,15,Cornerflick
+2026-11-03,,Lask Linz,Slovan Bratislava,8,2,10,Cornerflick
+2026-11-03,,Manchester United,AS Roma,3,1,4,Cornerflick
+2026-11-03,,Newcastle Jets,SHANGHAI SIPG,6,5,11,Cornerflick
+2026-11-03,,Port FC,Beijing Guoan,6,0,6,Cornerflick
+2026-11-03,,Villarreal,Paris Saint Germain,4,8,12,Cornerflick
+2026-11-03,,Vissel Kobe,Ratchaburi,7,2,9,Cornerflick
+2026-11-04,,AEK Athens FC,Real Madrid,0,7,7,Cornerflick
+2026-11-04,,Borussia Dortmund,Real Betis,2,5,7,Cornerflick
+2026-11-04,,Buriram United,Kashima,2,11,13,Cornerflick
+2026-11-04,,FC Porto,Napoli,6,5,11,Cornerflick
+2026-11-04,,Fenerbahçe,Liverpool,4,12,16,Cornerflick
+2026-11-04,,Lens,Como,5,5,10,Cornerflick
+2026-11-04,,PSV Eindhoven,Club Brugge KV,8,5,13,Cornerflick
+2026-11-04,,Pohang Steelers,Gamba Osaka,1,4,5,Cornerflick
+2026-11-04,,RB Leipzig,Manchester City,5,3,8,Cornerflick
+2026-11-04,,Slavia Praha,Arsenal,4,2,6,Cornerflick
+2026-11-04,,Viking,Sabah FA,10,6,16,Cornerflick
+2026-11-05,,AC Milan,Ferencvarosi TC,2,4,6,Cornerflick
+2026-11-05,,Aarhus,SC Braga,2,7,9,Cornerflick
+2026-11-05,,Aldosivi,River Plate,1,8,9,Cornerflick
+2026-11-05,,Anderlecht,Red Bull Salzburg,5,4,9,Cornerflick
+2026-11-05,,Atalanta,Kairat Almaty,9,2,11,Cornerflick
+2026-11-05,,Bayer Leverkusen,Marseille,6,2,8,Cornerflick
+2026-11-05,,Benfica,Lech Poznan,6,3,9,Cornerflick
+2026-11-05,,Botafogo,Atletico-MG,4,4,8,Cornerflick
+2026-11-05,,Celta Vigo,Union St. Gilloise,11,1,12,Cornerflick
+2026-11-05,,Celtic,Beşiktaş,5,7,12,Cornerflick
+2026-11-05,,FC Lugano,Kauno Žalgiris,4,2,6,Cornerflick
+2026-11-05,,FC Midtjylland,Ajax,1,8,9,Cornerflick
+2026-11-05,,FC Thun,Heart Of Midlothian,4,4,8,Cornerflick
+2026-11-05,,Getafe,Brighton,5,5,10,Cornerflick
+2026-11-05,,Hapoel Beer Sheva,OFI,4,2,6,Cornerflick
+2026-11-05,,Levski Sofia,Jagiellonia,4,5,9,Cornerflick
+2026-11-05,,Lillestrom,Plzen,3,6,9,Cornerflick
+2026-11-05,,Lincoln Red Imps FC,HNK Hajduk Split,0,7,7,Cornerflick
+2026-11-05,,Mjallby AIF,Borac Banja Luka,4,6,10,Cornerflick
+2026-11-05,,Monaco,FC Nordsjaelland,3,3,6,Cornerflick
+2026-11-05,,Riga,FK Jablonec,4,5,9,Cornerflick
+2026-11-05,,Sao Paulo,Corinthians,6,8,14,Cornerflick
+2026-11-05,,Sparta Praha,Bournemouth,3,10,13,Cornerflick
+2026-11-05,,St. Truiden,Brann,2,7,9,Cornerflick
+2026-11-05,,Sunderland,Dinamo Zagreb,5,3,8,Cornerflick
+2026-11-05,,Torreense,Ararat-Armenia,4,6,10,Cornerflick
+2026-11-05,,Twente,Pafos,11,0,11,Cornerflick
+2026-11-05,,Universitatea Craiova,Egnatia Rrogozhinë,3,6,9,Cornerflick
+2026-11-06,,Everton,Coventry,2,2,4,Cornerflick
+2026-11-06,,Independiente,Deportivo Riestra,7,5,12,Cornerflick
+2026-11-07,,AS Roma,Sassuolo,11,1,12,Cornerflick
+2026-11-07,,Arsenal,Hull City,7,4,11,Cornerflick
+2026-11-07,,Banfield,Atletico Tucuman,6,4,10,Cornerflick
+2026-11-07,,Borussia Dortmund,SV Elversberg,6,6,12,Cornerflick
+2026-11-07,,DC United,New York City FC,5,3,8,Cornerflick
+2026-11-07,,Espanyol,Deportivo La Coruna,9,5,14,Cornerflick
+2026-11-07,,Excelsior,GO Ahead Eagles,7,0,7,Cornerflick
+2026-11-07,,Fortuna Sittard,Telstar,4,4,8,Cornerflick
+2026-11-07,,Fulham,Newcastle,3,3,6,Cornerflick
+2026-11-07,,Galatasaray,Amed,3,6,9,Cornerflick
+2026-11-07,,Nottingham Forest,Manchester City,3,7,10,Cornerflick
+2026-11-07,,Orlando City SC,New England Revolution,5,8,13,Cornerflick
+2026-11-07,,Paris Saint Germain,Estac Troyes,6,1,7,Cornerflick
+2026-11-07,,Talleres Cordoba,Estudiantes L.P.,2,5,7,Cornerflick
+2026-11-07,,Valencia,Real Madrid,2,5,7,Cornerflick
+2026-11-07,,VfB Stuttgart,Werder Bremen,4,4,8,Cornerflick
+2026-11-08,,1. FC Köln,Bayer Leverkusen,2,6,8,Cornerflick
+2026-11-08,,Angers,Nice,6,4,10,Cornerflick
+2026-11-08,,Atletico Madrid,Barcelona,4,2,6,Cornerflick
+2026-11-08,,Brighton,Brentford,7,3,10,Cornerflick
+2026-11-08,,Cambuur,PSV Eindhoven,1,1,2,Cornerflick
+2026-11-08,,Celta Vigo,Levante,6,1,7,Cornerflick
+2026-11-08,,Central Cordoba de Santiago,Lanus,3,8,11,Cornerflick
+2026-11-08,,Crystal Palace,Liverpool,4,7,11,Cornerflick
+2026-11-08,,Genoa,AC Milan,3,0,3,Cornerflick
+2026-11-08,,Guimaraes,FC Porto,4,5,9,Cornerflick
+2026-11-08,,Heerenveen,Feyenoord,4,1,5,Cornerflick
+2026-11-08,,Houston Dynamo,St. Louis City,9,3,12,Cornerflick
+2026-11-08,,Inter,Como,4,2,6,Cornerflick
+2026-11-08,,Ipswich,Bournemouth,2,7,9,Cornerflick
+2026-11-08,,Le Mans,Monaco,7,7,14,Cornerflick
+2026-11-08,,Lens,Marseille,4,6,10,Cornerflick
+2026-11-08,,Manchester United,Aston Villa,8,1,9,Cornerflick
+2026-11-08,,Minnesota United FC,San Jose Earthquakes,8,2,10,Cornerflick
+2026-11-08,,Nacional,Academico Viseu,6,4,10,Cornerflick
+2026-11-08,,Rennes,Lille,7,2,9,Cornerflick
+2026-11-08,,Seattle Sounders,Los Angeles FC,2,12,14,Cornerflick
+2026-11-08,,Sunderland,Chelsea,2,2,4,Cornerflick
+2026-11-08,,Twente,Ajax,9,2,11,Cornerflick
+2026-11-08,,Utrecht,NEC Nijmegen,3,8,11,Cornerflick
+2026-11-08,,Villarreal,Getafe,9,4,13,Cornerflick
+2026-11-08,,Çorum FK,Fenerbahçe,7,1,8,Cornerflick
+2026-11-14,,Mirassol,Atletico-MG,4,2,6,Cornerflick
+2026-11-18,,Coritiba,Santos,4,3,7,Cornerflick
+2026-11-19,,Corinthians,Botafogo,1,0,1,Cornerflick
+2026-11-20,,Al-Ahli Jeddah,Al-Nassr,7,6,13,Cornerflick
+2026-11-20,,Orlando City SC,FC Cincinnati,3,5,8,Cornerflick
+2026-11-21,,Alaves,Deportivo La Coruna,8,2,10,Cornerflick
+2026-11-21,,Argentinos JRS,Independiente,7,5,12,Cornerflick
+2026-11-21,,Aston Villa,Sunderland,7,2,9,Cornerflick
+2026-11-21,,Bayer Leverkusen,SC Paderborn 07,8,3,11,Cornerflick
+2026-11-21,,Borussia Mönchengladbach,Borussia Dortmund,7,7,14,Cornerflick
+2026-11-21,,Bournemouth,Nottingham Forest,6,4,10,Cornerflick
+2026-11-21,,Chelsea,Leeds,3,2,5,Cornerflick
+2026-11-21,,Como,Cagliari,3,3,6,Cornerflick
+2026-11-21,,FC Schalke 04,VfB Stuttgart,4,5,9,Cornerflick
+2026-11-21,,Feyenoord,Excelsior,8,4,12,Cornerflick
+2026-11-21,,Galatasaray,Samsunspor,5,6,11,Cornerflick
+2026-11-21,,Kocaelispor,Fenerbahçe,4,4,8,Cornerflick
+2026-11-21,,Lens,Toulouse,9,5,14,Cornerflick
+2026-11-21,,Lille,Lyon,7,7,14,Cornerflick
+2026-11-21,,Manchester City,Fulham,8,6,14,Cornerflick
+2026-11-21,,Monaco,Auxerre,3,0,3,Cornerflick
+2026-11-21,,NEC Nijmegen,PSV Eindhoven,5,3,8,Cornerflick
+2026-11-21,,Newcastle,Arsenal,6,3,9,Cornerflick
+2026-11-21,,Nice,Paris Saint Germain,1,5,6,Cornerflick
+2026-11-21,,Parma,AS Roma,3,8,11,Cornerflick
+2026-11-21,,Real Madrid,Celta Vigo,8,3,11,Cornerflick
+2026-11-21,,Telstar,PEC Zwolle,11,7,18,Cornerflick
+2026-11-22,,AC Milan,Frosinone,2,9,11,Cornerflick
+2026-11-22,,Atalanta,Inter,5,6,11,Cornerflick
+2026-11-22,,Barcelona,Villarreal,10,0,10,Cornerflick
+2026-11-22,,Getafe,Atletico Madrid,2,7,9,Cornerflick
+2026-11-22,,Hull City,Brighton,3,5,8,Cornerflick
+2026-11-22,,Liverpool,Manchester United,15,5,20,Cornerflick
+2026-11-22,,Marseille,Le Mans,2,5,7,Cornerflick
+2026-11-22,,Paris FC,Angers,10,2,12,Cornerflick
+2026-11-22,,River Plate,Lanus,5,4,9,Cornerflick
+2026-11-22,,Twente,Willem II,6,0,6,Cornerflick
+2026-11-23,,Al Quwa Al Jawiya,Al-Gharafa,4,5,9,Cornerflick
+2026-11-23,,Brentford,Everton,6,3,9,Cornerflick
+2026-11-24,,Arsenal,Borussia Dortmund,6,5,11,Cornerflick
+2026-11-24,,Santos,Gremio,9,2,11,Cornerflick
+2026-11-25,,Sporting CP,Manchester United,3,2,5,Cornerflick
