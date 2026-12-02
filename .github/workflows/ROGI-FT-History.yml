@@ -34,6 +34,8 @@ jobs:
           python-version: "3.12"
       - name: Zainstaluj zależności
         run: pip install -r requirements.txt
+      - name: Test lokalnej bazy danych
+        run: python tests/test_rogi_ft_corner_database.py
       - name: Zbierz potwierdzone wyniki FT i rożne
         run: python scripts/collect_corner_history.py
       - name: Zapisz lokalną bazę w repozytorium
