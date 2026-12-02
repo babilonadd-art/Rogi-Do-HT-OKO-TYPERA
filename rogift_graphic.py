@@ -92,9 +92,26 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
 
     for index, (home, away, league, line, odds, kickoff) in enumerate(rows):
         y = 300 + index * 90
-        fixture = f"{home} – {away}"
-        center(draw, scaled((18, y+4, 355, y+49)), fixture,
-               fit(draw, fixture, 495, 27, 15), (248, 248, 248))
+        # Give team names their own high-contrast panel and independent
+        # widths. A single combined fixture string could shrink too far or
+        # blend into the bright original artwork.
+        panel = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        panel_draw = ImageDraw.Draw(panel)
+        panel_draw.rounded_rectangle(
+            scaled((12, y+1, 358, y+49)), radius=12,
+            fill=(0, 0, 0, 205), outline=(190, 255, 0, 255), width=3
+        )
+        im = Image.alpha_composite(im.convert("RGBA"), panel).convert("RGB")
+        draw = ImageDraw.Draw(im)
+        center(draw, scaled((18, y+4, 164, y+47)), home,
+               fit(draw, home, 210, 24, 13), (255, 255, 255),
+               stroke_width=3, stroke_fill=(0, 0, 0))
+        center(draw, scaled((164, y+4, 207, y+47)), "VS",
+               fit(draw, "VS", 58, 18, 14), (190, 255, 0),
+               stroke_width=2, stroke_fill=(0, 0, 0))
+        center(draw, scaled((207, y+4, 352, y+47)), away,
+               fit(draw, away, 210, 24, 13), (255, 255, 255),
+               stroke_width=3, stroke_fill=(0, 0, 0))
         # League/date and kickoff are deliberately separated: long league names
         # must never shrink or push the match time out of view.
         details = f"{league}  •  {kickoff.strftime('%d.%m')}"
