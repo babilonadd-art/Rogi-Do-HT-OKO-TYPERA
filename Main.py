@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import requests
 import cornerflick_source
+import corner_database
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 SUPERBET_API="https://production-superbet-offer-pl.freetls.fastly.net"
@@ -656,14 +657,17 @@ def load_all_matchday_results():
         results=list(pool.map(load_matchday_folder_results,folders))
     combined=[]
     seen=set()
-    for rows in results:
+    for folder, rows in zip(folders, results):
         for row in rows or []:
-            key=(str(row.get("date") or ""),normalized_team(row.get("home")),
-                 normalized_team(row.get("away")))
+            record=dict(row)
+            record.setdefault("league", folder)
+            record.setdefault("source", "Open Matchday")
+            key=(str(record.get("date") or ""),normalized_team(record.get("home")),
+                 normalized_team(record.get("away")))
             if key in seen:
                 continue
             seen.add(key)
-            combined.append(row)
+            combined.append(record)
     logging.info("Open Matchday: globalna historia %s/%s rozgrywek, %s unikalnych meczów",
                  sum(1 for rows in results if rows),len(folders),len(combined))
     return combined
@@ -792,35 +796,33 @@ def league_ft_corner_profile(rows,fixture_date,limit=80):
 
 
 def ft_matchday_candidate_profile(league,home,away,start_ts):
-    """Build one FT-corner profile from Open Matchday plus Cornerflick real match records."""
+    """Build an FT-corner profile from the repo-local history and live public sources."""
     fixture_date=datetime.fromtimestamp(start_ts,timezone.utc).date().isoformat()
+    local_rows=corner_database.load_history()
     open_rows=load_matchday_results(league) or []
     cornerflick_rows=cornerflick_source.load_team_history(league,home,away,fixture_date)
-    # Keep one record per fixture; Cornerflick wins duplicates because its match
-    # JSON contains the direct, provenance-labelled corner statistic.
+    # Merge one row per fixture. Priority: Cornerflick match JSON, fresh Open
+    # Matchday CSV, then the persistent local copy. The local file keeps useful
+    # history available when a public source is temporarily unavailable.
     merged={}
-    for row in open_rows:
-        try:
-            hc=float(row.get("home_corners"))
-            ac=float(row.get("away_corners"))
-            if hc < 0 or ac < 0:
+    for source_rows in (local_rows, open_rows, cornerflick_rows):
+        for row in source_rows:
+            try:
+                hc=float(row.get("home_corners"))
+                ac=float(row.get("away_corners"))
+                if hc < 0 or ac < 0:
+                    continue
+            except (TypeError,ValueError):
                 continue
-        except (TypeError,ValueError):
-            continue
-        key=(str(row.get("date") or ""),normalized_team(row.get("home")),
-             normalized_team(row.get("away")))
-        if key[0] and key[1] and key[2]:
-            merged[key]=row
-    for row in cornerflick_rows:
-        key=(str(row.get("date") or ""),normalized_team(row.get("home")),
-             normalized_team(row.get("away")))
-        if key[0] and key[1] and key[2]:
-            merged[key]=row
+            key=(str(row.get("date") or ""),normalized_team(row.get("home")),
+                 normalized_team(row.get("away")))
+            if key[0] and key[1] and key[2]:
+                merged[key]=row
     rows=list(merged.values())
     if not rows:
-        return None,"brak rzeczywistych danych rożnych Open Matchday i Cornerflick"
-    logging.info("ROGI FT: połączone źródła — Open Matchday %s wierszy, Cornerflick %s, razem %s",
-                 len(open_rows),len(cornerflick_rows),len(rows))
+        return None,"brak danych rożnych w lokalnej bazie, Open Matchday i Cornerflick"
+    logging.info("ROGI FT: baza lokalna %s, Open Matchday %s, Cornerflick %s, razem %s",
+                 len(local_rows),len(open_rows),len(cornerflick_rows),len(rows))
     hh=recent_team_ft_corner_history(home,rows,fixture_date)
     ah=recent_team_ft_corner_history(away,rows,fixture_date)
     home_home=recent_team_ft_corner_history(home,rows,fixture_date,venue="home")
