@@ -1,6 +1,12 @@
 name: ROGI FT — budowanie lokalnej historii rożnych
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "corner_database.py"
+      - "scripts/collect_corner_history.py"
+      - ".github/workflows/ROGI-FT-History.yml"
   schedule:
     # 20:30 zimą / 21:30 latem czasu polskiego
     - cron: "30 19 * * *"
