@@ -9,7 +9,7 @@ from Main import superbet_event_is_prematch
 
 class StrategyRulesTests(unittest.TestCase):
     def test_rules_are_ft_over_only_and_minimum_odds(self):
-        self.assertEqual(MIN_LEG_ODDS, 1.65)
+        self.assertEqual(MIN_LEG_ODDS, 1.60)
         self.assertEqual(MAX_LEG_ODDS, 2.60)
         self.assertEqual(LEGS_PER_DOUBLE, 2)
         self.assertEqual(MAX_DOUBLES_PER_DAY, 2)
@@ -53,6 +53,13 @@ class StrategyRulesTests(unittest.TestCase):
         }
         profile.return_value = (None, "brak wystarczających danych")
         self.assertIsNone(_candidate_ft_corner_stats(item))
+
+    def test_all_named_senior_competitions_can_be_scanned(self):
+        for league in ("Premier League", "LaLiga", "Serie A", "Brasileirão", "MLS",
+                       "AFC Champions League", "Ekstraklasa", "Eredivisie"):
+            self.assertTrue(rogi.is_allowed_ft_league(league), league)
+        for league in ("Liga niepodana", "", "Unknown"):
+            self.assertFalse(rogi.is_allowed_ft_league(league), league)
 
     def test_top_six_league_detection(self):
         self.assertTrue(_is_top_six_league("Premier League"))
