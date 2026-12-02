@@ -877,11 +877,12 @@ def replace_today_pending_graphics(c, now):
     """Edit existing Telegram photo posts in place to add local kickoff times."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
     chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    today = now.astimezone(TZ).date().isoformat()
     rows = c.execute("""SELECT d.coupon_id,d.total_odds,p.telegram_message_id
         FROM ft_doubles d
         JOIN ft_publication_proofs p ON p.coupon_id=d.coupon_id
-        WHERE d.status='PENDING'
-        ORDER BY d.sent_at DESC LIMIT 2""").fetchall()
+        WHERE d.status='PENDING' AND d.day=?
+        ORDER BY d.sent_at DESC LIMIT 2""", (today,)).fetchall()
     rows.reverse()
     logging.info("Ostatnie nierozliczone grafiki do podmiany w miejscu: %s", len(rows))
     replaced = 0
@@ -909,7 +910,12 @@ def replace_today_pending_graphics(c, now):
                 files={"photo": ("rogi-ft-dubel.png", graphic, "image/png")},
                 timeout=45,
             )
-            response.raise_for_status()
+            if not response.ok:
+                logging.error(
+                    "Telegram editMessageMedia odrzucił dzisiejszy dubel %s: HTTP %s | %s",
+                    coupon_id, response.status_code, response.text[:2000],
+                )
+                continue
             result = response.json()
             if not result.get("ok"):
                 logging.error("Telegram editMessageMedia dla %s: %s", coupon_id, result)
