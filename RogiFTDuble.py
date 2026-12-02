@@ -1000,6 +1000,98 @@ def clear_today_history_and_scan(c, now):
     send_new_doubles(c, now)
 
 
+
+def republish_corrected_today_coupon(c, now):
+    """Publish the corrected poster as a fresh post for one exact Dec 2 coupon."""
+    coupon_id = "2026-12-02-night-1796199021-1"
+    today = now.astimezone(TZ).date().isoformat()
+    if today != "2026-12-02":
+        raise RuntimeError("Ponowna publikacja jest ograniczona do 2 grudnia 2026.")
+    row = c.execute(
+        """SELECT total_odds,status,bucket FROM ft_doubles
+           WHERE coupon_id=? AND day=?""",
+        (coupon_id, today),
+    ).fetchone()
+    if not row:
+        raise RuntimeError(f"Nie znaleziono dzisiejszego dubla {coupon_id}; nic nie usuwam.")
+    total_odds, status, bucket = row
+    if status != "PENDING":
+        raise RuntimeError(f"Dubel {coupon_id} nie jest już oczekujący; nic nie usuwam.")
+    legs = c.execute(
+        """SELECT event_id,league,home,away,start_ts,line,odds
+           FROM ft_double_legs WHERE coupon_id=? ORDER BY start_ts""",
+        (coupon_id,),
+    ).fetchall()
+    if len(legs) != 2:
+        raise RuntimeError(f"Dubel {coupon_id} nie ma dokładnie dwóch nóg; nic nie usuwam.")
+    graphic_legs = [
+        {"event_id": event_id, "league": league, "home": home, "away": away,
+         "start_ts": int(start_ts), "line": float(line), "odds": float(odds)}
+        for event_id, league, home, away, start_ts, line, odds in legs
+    ]
+    proof_row = c.execute(
+        "SELECT telegram_message_id FROM ft_publication_proofs WHERE coupon_id=?",
+        (coupon_id,),
+    ).fetchone()
+    if not proof_row or not proof_row[0]:
+        raise RuntimeError(f"Brak oryginalnego posta Telegram dla {coupon_id}; nic nie usuwam.")
+    old_ids = {int(proof_row[0])}
+    repost_rows = c.execute(
+        "SELECT message_id FROM ft_double_reposts WHERE coupon_id=?",
+        (coupon_id,),
+    ).fetchall()
+    old_ids.update(int(x[0]) for x in repost_rows if x[0])
+
+    coupon_no = c.execute(
+        "SELECT COUNT(*) FROM ft_doubles WHERE day=? AND sent_at<=?",
+        (today, now.isoformat()),
+    ).fetchone()[0]
+    proof = send_coupon_graphic(
+        graphic_legs, float(total_odds), max(1, coupon_no), coupon_id,
+        night=(bucket == "night"),
+    )
+    if not proof:
+        raise RuntimeError("Telegram nie przyjął nowego poprawionego plakatu; stary post pozostaje.")
+
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    deleted_ids = []
+    for message_id in sorted(old_ids):
+        response = requests.post(
+            f"https://api.telegram.org/bot{token}/deleteMessage",
+            data={"chat_id": chat_id, "message_id": message_id},
+            timeout=20,
+        )
+        try:
+            payload = response.json()
+        except ValueError:
+            payload = {}
+        description = str(payload.get("description") or response.text or "")
+        if response.ok and payload.get("ok"):
+            deleted_ids.append(message_id)
+        elif payload.get("error_code") == 400 and "message to delete not found" in description.lower():
+            deleted_ids.append(message_id)
+        else:
+            logging.error(
+                "Nie udało się usunąć starego posta %s (%s); zachowuję nowy poprawiony post %s.",
+                message_id, description[:500], proof["message_id"],
+            )
+
+    save_publication_proof(c, coupon_id, proof)
+    c.execute("DELETE FROM ft_double_reposts WHERE coupon_id=?", (coupon_id,))
+    c.execute(
+        """INSERT OR REPLACE INTO ft_double_reposts
+           (coupon_id,sent_at,message_id,graphic_version) VALUES(?,?,?,?)""",
+        (coupon_id, now.astimezone(TZ).isoformat(), int(proof["message_id"]), GRAPHIC_VERSION),
+    )
+    c.commit()
+    logging.info(
+        "POPRAWIONY DUBEL OPUBLIKOWANY: coupon=%s new_message_id=%s; "
+        "usunięte stare posty=%s/%s; rekord dubla i rozliczenie zachowane.",
+        coupon_id, proof["message_id"], len(deleted_ids), len(old_ids),
+    )
+
+
 def reset_today_pending_and_scan(c, now):
     """Remove today's unsettled coupons only, then build fresh picks."""
     day = now.date().isoformat()
@@ -1312,6 +1404,8 @@ def main():
             repost_pending_doubles(c, now)
         elif mode == "replace-graphics":
             replace_today_pending_graphics(c, now)
+        elif mode == "republish-corrected-today":
+            republish_corrected_today_coupon(c, now)
         elif mode == "reset-limit":
             reset_daily_quota(c, now)
         elif mode == "reset-today-and-scan":
