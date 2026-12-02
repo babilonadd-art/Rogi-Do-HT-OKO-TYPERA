@@ -127,54 +127,57 @@ def render_coupon_image(legs, total_odds, stake, coupon_no=1, tax_rate=.12,
     im = _bull_artwork().resize((W, H), Image.Resampling.LANCZOS)
     draw = ImageDraw.Draw(im)
 
-    # Layout matched to the user's reference poster (2 Dec 2026):
-    # league banner above each match; home | kickoff | away on one line;
-    # over-corners line below, odds in the existing right-hand field.
-    # All text stays inside the template's original reserved fields.
-    match_rows = (315, 437)
-    for (home, away, league, line, odds, kickoff), y in zip(rows, match_rows):
-        team_style = {"stroke_width": 2, "stroke_fill": (0, 0, 0)}
+    # Wpisujemy wyłącznie tekst w istniejące pola oryginalnego plakatu.
+    # Nie rysujemy nowych ramek, prostokątów, separatorów ani flag.
+    # Wymiary pól są podane w układzie oryginalnego pliku 720x735.
+    match_rows = (300, 387)
+    for (home, away, league, line, odds, kickoff), row_top in zip(rows, match_rows):
+        # Lewe pole: liga i godzina w pierwszym wierszu, mecz w drugim.
+        league_time = f"{league}  |  {kickoff.strftime('%H:%M')}"
+        center(
+            draw, scaled((27, row_top + 5, 350, row_top + 34)),
+            league_time, fit(draw, league_time, 480, 26, 13),
+            (255, 255, 255), stroke_width=1, stroke_fill=(0, 0, 0),
+        )
+        matchup = f"{home}  vs  {away}"
+        center(
+            draw, scaled((25, row_top + 34, 350, row_top + 73)),
+            matchup, fit(draw, matchup, 485, 32, 15),
+            (255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0),
+        )
 
-        # League name in the pill-shaped strip from the user's reference poster.
-        league_text = league.upper()
-        pill = scaled((170, y-58, 535, y-20))
-        draw.rounded_rectangle(pill, radius=scaled((18,))[0],
-                               fill=(3, 12, 4), outline=(125, 255, 0),
-                               width=scaled((4,))[0])
-        draw_league_flag(draw, league, 287, y-49)
-        center(draw, scaled((310, y-55, 515, y-22)), league_text,
-               fit(draw, league_text, 300, 34, 18), (255, 255, 255),
-               stroke_width=2, stroke_fill=(0, 0, 0))
+        # Środkowe pole: rynek FT. Zielone pole po prawej zostaje bez zmian.
+        market_top = f"OVER {line:.1f}"
+        market_bottom = "ROGÓW FT"
+        center(
+            draw, scaled((365, row_top + 8, 525, row_top + 38)),
+            market_top, fit(draw, market_top, 240, 26, 15),
+            (255, 255, 255), stroke_width=1, stroke_fill=(0, 0, 0),
+        )
+        center(
+            draw, scaled((365, row_top + 38, 525, row_top + 69)),
+            market_bottom, fit(draw, market_bottom, 240, 22, 14),
+            (255, 255, 255), stroke_width=1, stroke_fill=(0, 0, 0),
+        )
 
-        # Home | kickoff | away on one horizontal line, matching the reference.
-        draw.rectangle(scaled((298, y-3, 402, y+32)), fill=(2, 8, 3))
-        for separator_x in (300, 400):
-            draw.line((round(separator_x*SCALE), round((y-3)*SCALE),
-                       round(separator_x*SCALE), round((y+32)*SCALE)),
-                      fill=(125, 255, 0), width=scaled((3,))[0])
-        center(draw, scaled((28, y-3, 300, y+32)), home,
-               fit(draw, home, 408, 40, 22), (255, 255, 255), **team_style)
-        kickoff_text = kickoff.strftime("%H:%M")
-        center(draw, scaled((300, y-3, 400, y+32)), kickoff_text,
-               fit(draw, kickoff_text, 150, 40, 25), (255, 255, 255),
-               **team_style)
-        center(draw, scaled((400, y-3, 695, y+32)), away,
-               fit(draw, away, 442, 40, 20), (255, 255, 255), **team_style)
-
-        # Existing lower strip: market line and odds, without adding graphics.
-        line_text = f"OVER {line:.1f} ROGÓW"
-        center(draw, scaled((125, y+35, 560, y+70)), line_text,
-               fit(draw, line_text, 652, 34, 22), (255, 255, 255),
-               stroke_width=2, stroke_fill=(0, 0, 0))
+        # Kurs meczu wpisany w istniejące jasnozielone pole po prawej.
         odds_text = f"{odds:.2f}"
-        center(draw, scaled((565, y+34, 700, y+72)), odds_text,
-               fit(draw, odds_text, 202, 52, 30), (0, 0, 0))
+        center(
+            draw, scaled((535, row_top + 7, 695, row_top + 72)),
+            odds_text, fit(draw, odds_text, 240, 42, 25),
+            (0, 0, 0),
+        )
 
     combined, payout = calculate_coupon_totals([rows[0][4], rows[1][4]], stake)
-    center(draw, scaled((235, 505, 425, 558)), f"{combined:.2f}",
-           fit(draw, f"{combined:.2f}", 270, 37, 22), (190, 255, 0))
-    center(draw, scaled((430, 505, 700, 558)), f"{payout:.2f} PLN",
-           fit(draw, f"{payout:.2f} PLN", 390, 32, 18), (255, 235, 0))
+    # Wartości pod oryginalnymi etykietami „Łączny kurs” i „Potencjalna wygrana”.
+    center(
+        draw, scaled((305, 520, 425, 558)), f"{combined:.2f}",
+        fit(draw, f"{combined:.2f}", 180, 34, 20), (190, 255, 0),
+    )
+    center(
+        draw, scaled((520, 520, 695, 558)), f"{payout:.2f} PLN",
+        fit(draw, f"{payout:.2f} PLN", 260, 30, 17), (255, 235, 0),
+    )
 
     output = BytesIO()
     im.save(output, format="PNG", optimize=True)
