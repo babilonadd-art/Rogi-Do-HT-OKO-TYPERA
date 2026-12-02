@@ -1,36 +1,63 @@
 #!/usr/bin/env python3
-"""Nightly collector: append confirmed FT corner results to the repo-local CSV."""
+"""Build the CSV from Cornerflick match JSON already cached by the bot.
+
+This job makes no HTTP requests. The five-minute ROGI FT scan populates the
+Cornerflick cache; this scheduled job materializes those confirmed records.
+"""
+import json
+import sqlite3
+import sys
 from datetime import datetime
 from pathlib import Path
-import sys
 from zoneinfo import ZoneInfo
 
-# A script launched from scripts/ has that folder as sys.path[0]; add repo root.
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import Main
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+import cornerflick_source
 from corner_database import merge_history
 
+CACHE_DB = Path(cornerflick_source.CACHE_DB)
 TZ = ZoneInfo("Europe/Warsaw")
 
 
 def main():
+    if not CACHE_DB.exists():
+        print(f"Brak cache Cornerflick ({CACHE_DB}); baza CSV pozostaje bez zmian.")
+        return
+    conn = sqlite3.connect(str(CACHE_DB), timeout=30)
+    try:
+        rows = conn.execute(
+            "SELECT payload FROM cornerflick_cache "
+            "WHERE cache_key LIKE 'cornerflick:match:%'"
+        ).fetchall()
+    except sqlite3.Error as exc:
+        raise SystemExit(f"Nie można odczytać cache Cornerflick: {exc}")
+    finally:
+        conn.close()
+
     today = datetime.now(TZ).date().isoformat()
-    print("ROGI FT history collector —", today)
-    rows = Main.load_all_matchday_results()
-    if not rows:
-        raise SystemExit("Źródło nie zwróciło żadnych rekordów; baza nie została nadpisana.")
-    result = merge_history(rows, today=today)
+    confirmed = []
+    for (raw_payload,) in rows:
+        try:
+            payload = json.loads(raw_payload)
+        except (TypeError, ValueError):
+            continue
+        row = cornerflick_source._extract_corner_row(payload)
+        if row:
+            row["source"] = "Cornerflick"
+            confirmed.append(row)
+
+    result = merge_history(confirmed, today=today)
     print(
-        "Historia FT:",
-        f"pobrano={len(rows)}",
+        "ROGI FT lokalna historia:",
+        f"cache={len(rows)}",
+        f"potwierdzone={len(confirmed)}",
         f"dodano={result['added']}",
         f"zaktualizowano={result['updated']}",
         f"odrzucono={result['rejected']}",
         f"łącznie={result['total']}",
-        f"plik={result['path']}",
     )
-    if result["total"] == 0:
-        raise SystemExit("Brak potwierdzonych wyników z liczbą rożnych; sprawdź źródło.")
 
 
 if __name__ == "__main__":
