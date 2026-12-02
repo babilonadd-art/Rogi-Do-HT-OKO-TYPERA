@@ -801,6 +801,15 @@ def ft_matchday_candidate_profile(league,home,away,start_ts):
     local_rows=corner_database.load_history()
     open_rows=load_matchday_results(league) or []
     cornerflick_rows=cornerflick_source.load_team_history(league,home,away,fixture_date)
+    # Persist only finished-match rows with both real corner counts. This reuses
+    # the same Cornerflick data already fetched for analysis; no extra requests.
+    if cornerflick_rows:
+        corner_database.merge_history(
+            [{**row, "source":"Cornerflick"} for row in cornerflick_rows],
+            today=datetime.now(TZ).date().isoformat(),
+        )
+    if open_rows:
+        corner_database.merge_history(open_rows, today=datetime.now(TZ).date().isoformat())
     # Merge one row per fixture. Priority: Cornerflick match JSON, fresh Open
     # Matchday CSV, then the persistent local copy. The local file keeps useful
     # history available when a public source is temporarily unavailable.
