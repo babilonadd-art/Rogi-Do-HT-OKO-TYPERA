@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T06:30:36.239417+00:00",
+  "generated_utc": "2026-12-09T04:12:21.515425+00:00",
   "source": "Cornerflick",
   "source_license": "CC BY 4.0",
   "method": "Pełny audyt wszystkich zakończonych meczów z każdego pobranego indeksu sezonu; weryfikacja szczegółowego JSON i wartości corners home/away. Cache SQLite ogranicza ponowne pobieranie.",
@@ -8,12 +8,12 @@
     "season_indexes_loaded": 19,
     "leagues_with_finished_matches": 17,
     "leagues_with_corner_stats": 17,
-    "finished_matches_in_indexes": 2736,
-    "unique_finished_matches_checked": 2736,
-    "matches_with_corner_stats": 2288,
+    "finished_matches_in_indexes": 2747,
+    "unique_finished_matches_checked": 2747,
+    "matches_with_corner_stats": 2299,
     "matches_without_corner_stats": 448,
     "match_data_errors": 0,
-    "corner_stats_coverage_percent": 83.6
+    "corner_stats_coverage_percent": 83.7
   },
   "leagues": [
     {
@@ -85,14 +85,14 @@
       "slug": "champions-league",
       "name": "Champions League Europe",
       "index_ok": true,
-      "matches_in_index": 180,
-      "finished_matches_in_index": 180,
-      "checked_matches": 180,
-      "matches_with_corners": 118,
+      "matches_in_index": 189,
+      "finished_matches_in_index": 189,
+      "checked_matches": 189,
+      "matches_with_corners": 127,
       "missing_corner_stats": 62,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 65.6
+      "corner_stats_rate_percent": 67.2
     },
     {
       "slug": "europa-league",
@@ -176,14 +176,14 @@
       "slug": "afc-champions-league",
       "name": "AFC Champions League Asia",
       "index_ok": true,
-      "matches_in_index": 97,
-      "finished_matches_in_index": 97,
-      "checked_matches": 97,
-      "matches_with_corners": 87,
+      "matches_in_index": 99,
+      "finished_matches_in_index": 99,
+      "checked_matches": 99,
+      "matches_with_corners": 89,
       "missing_corner_stats": 10,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 89.7
+      "corner_stats_rate_percent": 89.9
     },
     {
       "slug": "africa-cup-of-nations",
