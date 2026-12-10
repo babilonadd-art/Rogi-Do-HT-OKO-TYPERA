@@ -89,7 +89,7 @@ class StrategyRulesTests(unittest.TestCase):
     @patch("RogiFTDuble.db_open")
     @patch("RogiFTDuble.os.getenv")
     def test_scan_mode_settles_before_scanning_new_doubles(self, getenv, db_open, settle, send_new):
-        env = {"TELEGRAM_BOT_TOKEN": "test-token", "TELEGRAM_CHAT_ID": "test-chat", "BOT_MODE": "scan"}
+        env = {"TELEGRAM_BOT_TOKEN": "test-token", "TELEGRAM_VIP_CHAT_ID": "test-vip-chat", "BOT_MODE": "scan"}
         getenv.side_effect = lambda key, default=None: env.get(key, default)
         db = Mock()
         db_open.return_value = db
