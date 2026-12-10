@@ -145,8 +145,37 @@ def db_open():
     return c
 
 
+def vip_chat_id():
+    """Return the dedicated VIP destination; never fall back to the public chat."""
+    value = os.getenv("TELEGRAM_VIP_CHAT_ID", "").strip()
+    if not value:
+        raise RuntimeError("Brak TELEGRAM_VIP_CHAT_ID — publikacja Rogi FT została zablokowana.")
+    return value
+
+
 def send(text):
-    return source.send(text)
+    """Send every Rogi FT text notification exclusively to the VIP channel."""
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat_id = vip_chat_id()
+    if not token:
+        logging.error("Brak TELEGRAM_BOT_TOKEN — nie wysyłam wiadomości Rogi FT")
+        return False
+    try:
+        response = requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            data={"chat_id": chat_id, "text": text,
+                  "disable_web_page_preview": True, "protect_content": True},
+            timeout=30,
+        )
+        response.raise_for_status()
+        payload = response.json()
+        if not payload.get("ok"):
+            logging.error("Telegram VIP sendMessage: %s", payload)
+            return False
+        return True
+    except Exception:
+        logging.exception("Nie udało się wysłać wiadomości Rogi FT do VIP")
+        return False
 
 
 def publication_code(coupon_id):
@@ -221,7 +250,7 @@ def telegram_message_link(token, chat_id, message_id):
 def send_coupon_graphic(legs, total_odds, coupon_no, coupon_id, existing_proof=None, existing_message_id=None, night=False):
     """Send the original PNG with event-specific Superbet corner-market buttons."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = vip_chat_id()
     proof_payload, signature = publication_proof(legs, total_odds, coupon_id)
     telegram_caption = ("🌙 NOCNE TYPY • ROŻNE FT\nDane statystyczne: Cornerflick.com" if night else "Dane statystyczne: Cornerflick.com")
 
@@ -313,7 +342,7 @@ def send_coupon_graphic(legs, total_odds, coupon_no, coupon_id, existing_proof=N
 def send_settled_coupon_graphic(c, legs, total_odds, coupon_id):
     """Send the same coupon poster with the settlement label, only after settlement."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = vip_chat_id()
     try:
         graphic = render_coupon_image(
             legs, total_odds, STAKE, coupon_no=1,
@@ -876,7 +905,7 @@ def repost_pending_doubles(c, now):
 def replace_today_pending_graphics(c, now):
     """Edit existing Telegram photo posts in place to add local kickoff times."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = vip_chat_id()
     today = now.astimezone(TZ).date().isoformat()
     rows = c.execute("""SELECT d.coupon_id,d.total_odds,p.telegram_message_id
         FROM ft_doubles d
@@ -955,7 +984,7 @@ def clear_today_history_and_scan(c, now):
             message_ids.add(int(repost[0]))
 
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = vip_chat_id()
     deleted = 0
     for message_id in sorted(message_ids):
         response = requests.post(
@@ -1054,7 +1083,7 @@ def republish_corrected_today_coupon(c, now):
         raise RuntimeError("Telegram nie przyjął nowego poprawionego plakatu; stary post pozostaje.")
 
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = vip_chat_id()
     deleted_ids = []
     for message_id in sorted(old_ids):
         response = requests.post(
@@ -1111,7 +1140,7 @@ def reset_today_pending_and_scan(c, now):
 def send_coupon_reply(c, coupon_id, message):
     """Reply directly under the original Telegram coupon photo."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
-    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    chat_id = vip_chat_id()
     row = c.execute(
         "SELECT telegram_message_id FROM ft_publication_proofs WHERE coupon_id=?",
         (coupon_id,),
@@ -1385,8 +1414,8 @@ def clear_all_history(c):
 
 
 def main():
-    if not os.getenv("TELEGRAM_BOT_TOKEN") or not os.getenv("TELEGRAM_CHAT_ID"):
-        raise RuntimeError("Brak TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID w GitHub Secrets")
+    if not os.getenv("TELEGRAM_BOT_TOKEN") or not os.getenv("TELEGRAM_VIP_CHAT_ID"):
+        raise RuntimeError("Brak TELEGRAM_BOT_TOKEN / TELEGRAM_VIP_CHAT_ID w GitHub Secrets — Rogi FT nie opublikuje nic w kanale publicznym")
     logging.info("ROGI FT: aktywny zakres kursów %.2f–%.2f; limit %s dubli/dzień.",
                  MIN_LEG_ODDS, MAX_LEG_ODDS, MAX_DOUBLES_PER_DAY)
     c = db_open()
