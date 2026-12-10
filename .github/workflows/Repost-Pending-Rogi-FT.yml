@@ -31,7 +31,7 @@ jobs:
       - name: Reset dzisiejszych nierozliczonych dubli i wysyłka nowych
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_VIP_CHAT_ID: ${{ secrets.TELEGRAM_VIP_CHAT_ID }}
           BOT_MODE: reset-today-and-scan
         run: python RogiFTDuble.py
       - name: Zapis zabezpieczenia przed ponownym wysłaniem
