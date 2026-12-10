@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T04:12:21.515425+00:00",
+  "generated_utc": "2026-12-10T08:26:41.160647+00:00",
   "source": "Cornerflick",
   "source_license": "CC BY 4.0",
   "method": "Pełny audyt wszystkich zakończonych meczów z każdego pobranego indeksu sezonu; weryfikacja szczegółowego JSON i wartości corners home/away. Cache SQLite ogranicza ponowne pobieranie.",
@@ -8,12 +8,12 @@
     "season_indexes_loaded": 19,
     "leagues_with_finished_matches": 17,
     "leagues_with_corner_stats": 17,
-    "finished_matches_in_indexes": 2747,
-    "unique_finished_matches_checked": 2747,
-    "matches_with_corner_stats": 2299,
+    "finished_matches_in_indexes": 2757,
+    "unique_finished_matches_checked": 2757,
+    "matches_with_corner_stats": 2309,
     "matches_without_corner_stats": 448,
     "match_data_errors": 0,
-    "corner_stats_coverage_percent": 83.7
+    "corner_stats_coverage_percent": 83.8
   },
   "leagues": [
     {
@@ -33,10 +33,10 @@
       "slug": "la-liga",
       "name": "La Liga Spain",
       "index_ok": true,
-      "matches_in_index": 151,
-      "finished_matches_in_index": 151,
-      "checked_matches": 151,
-      "matches_with_corners": 150,
+      "matches_in_index": 152,
+      "finished_matches_in_index": 152,
+      "checked_matches": 152,
+      "matches_with_corners": 151,
       "missing_corner_stats": 1,
       "match_data_errors": 0,
       "corner_stats_found": true,
@@ -85,14 +85,14 @@
       "slug": "champions-league",
       "name": "Champions League Europe",
       "index_ok": true,
-      "matches_in_index": 189,
-      "finished_matches_in_index": 189,
-      "checked_matches": 189,
-      "matches_with_corners": 127,
+      "matches_in_index": 198,
+      "finished_matches_in_index": 198,
+      "checked_matches": 198,
+      "matches_with_corners": 136,
       "missing_corner_stats": 62,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 67.2
+      "corner_stats_rate_percent": 68.7
     },
     {
       "slug": "europa-league",
