@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T08:26:41.160647+00:00",
+  "generated_utc": "2026-12-11T09:48:53.670322+00:00",
   "source": "Cornerflick",
   "source_license": "CC BY 4.0",
   "method": "Pełny audyt wszystkich zakończonych meczów z każdego pobranego indeksu sezonu; weryfikacja szczegółowego JSON i wartości corners home/away. Cache SQLite ogranicza ponowne pobieranie.",
@@ -8,12 +8,12 @@
     "season_indexes_loaded": 19,
     "leagues_with_finished_matches": 17,
     "leagues_with_corner_stats": 17,
-    "finished_matches_in_indexes": 2757,
-    "unique_finished_matches_checked": 2757,
-    "matches_with_corner_stats": 2309,
+    "finished_matches_in_indexes": 2796,
+    "unique_finished_matches_checked": 2796,
+    "matches_with_corner_stats": 2348,
     "matches_without_corner_stats": 448,
     "match_data_errors": 0,
-    "corner_stats_coverage_percent": 83.8
+    "corner_stats_coverage_percent": 84.0
   },
   "leagues": [
     {
@@ -98,27 +98,27 @@
       "slug": "europa-league",
       "name": "Europa League Europe",
       "index_ok": true,
-      "matches_in_index": 170,
-      "finished_matches_in_index": 170,
-      "checked_matches": 170,
-      "matches_with_corners": 117,
+      "matches_in_index": 188,
+      "finished_matches_in_index": 188,
+      "checked_matches": 188,
+      "matches_with_corners": 135,
       "missing_corner_stats": 53,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 68.8
+      "corner_stats_rate_percent": 71.8
     },
     {
       "slug": "conference-league",
       "name": "Conference League Europe",
       "index_ok": true,
-      "matches_in_index": 330,
-      "finished_matches_in_index": 330,
-      "checked_matches": 330,
-      "matches_with_corners": 174,
+      "matches_in_index": 348,
+      "finished_matches_in_index": 348,
+      "checked_matches": 348,
+      "matches_with_corners": 192,
       "missing_corner_stats": 156,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 52.7
+      "corner_stats_rate_percent": 55.2
     },
     {
       "slug": "eredivisie",
@@ -150,14 +150,14 @@
       "slug": "saudi-pro-league",
       "name": "Saudi Pro League Saudi Arabia",
       "index_ok": true,
-      "matches_in_index": 124,
-      "finished_matches_in_index": 124,
-      "checked_matches": 124,
-      "matches_with_corners": 119,
+      "matches_in_index": 127,
+      "finished_matches_in_index": 127,
+      "checked_matches": 127,
+      "matches_with_corners": 122,
       "missing_corner_stats": 5,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 96.0
+      "corner_stats_rate_percent": 96.1
     },
     {
       "slug": "j1-league",
