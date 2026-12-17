@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T08:59:36.869800+00:00",
+  "generated_utc": "2026-12-17T00:58:53.671360+00:00",
   "source": "Cornerflick",
   "source_license": "CC BY 4.0",
   "method": "Pełny audyt wszystkich zakończonych meczów z każdego pobranego indeksu sezonu; weryfikacja szczegółowego JSON i wartości corners home/away. Cache SQLite ogranicza ponowne pobieranie.",
@@ -8,12 +8,12 @@
     "season_indexes_loaded": 19,
     "leagues_with_finished_matches": 17,
     "leagues_with_corner_stats": 17,
-    "finished_matches_in_indexes": 2881,
-    "unique_finished_matches_checked": 2881,
-    "matches_with_corner_stats": 2433,
+    "finished_matches_in_indexes": 2884,
+    "unique_finished_matches_checked": 2884,
+    "matches_with_corner_stats": 2436,
     "matches_without_corner_stats": 448,
     "match_data_errors": 0,
-    "corner_stats_coverage_percent": 84.4
+    "corner_stats_coverage_percent": 84.5
   },
   "leagues": [
     {
@@ -150,14 +150,14 @@
       "slug": "saudi-pro-league",
       "name": "Saudi Pro League Saudi Arabia",
       "index_ok": true,
-      "matches_in_index": 135,
-      "finished_matches_in_index": 135,
-      "checked_matches": 135,
-      "matches_with_corners": 130,
+      "matches_in_index": 138,
+      "finished_matches_in_index": 138,
+      "checked_matches": 138,
+      "matches_with_corners": 133,
       "missing_corner_stats": 5,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 96.3
+      "corner_stats_rate_percent": 96.4
     },
     {
       "slug": "j1-league",
