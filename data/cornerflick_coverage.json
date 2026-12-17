@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T00:58:53.671360+00:00",
+  "generated_utc": "2026-12-17T22:56:20.070525+00:00",
   "source": "Cornerflick",
   "source_license": "CC BY 4.0",
   "method": "Pełny audyt wszystkich zakończonych meczów z każdego pobranego indeksu sezonu; weryfikacja szczegółowego JSON i wartości corners home/away. Cache SQLite ogranicza ponowne pobieranie.",
@@ -8,12 +8,12 @@
     "season_indexes_loaded": 19,
     "leagues_with_finished_matches": 17,
     "leagues_with_corner_stats": 17,
-    "finished_matches_in_indexes": 2884,
-    "unique_finished_matches_checked": 2884,
-    "matches_with_corner_stats": 2436,
+    "finished_matches_in_indexes": 2904,
+    "unique_finished_matches_checked": 2904,
+    "matches_with_corner_stats": 2456,
     "matches_without_corner_stats": 448,
     "match_data_errors": 0,
-    "corner_stats_coverage_percent": 84.5
+    "corner_stats_coverage_percent": 84.6
   },
   "leagues": [
     {
@@ -111,14 +111,14 @@
       "slug": "conference-league",
       "name": "Conference League Europe",
       "index_ok": true,
-      "matches_in_index": 348,
-      "finished_matches_in_index": 348,
-      "checked_matches": 348,
-      "matches_with_corners": 192,
+      "matches_in_index": 366,
+      "finished_matches_in_index": 366,
+      "checked_matches": 366,
+      "matches_with_corners": 210,
       "missing_corner_stats": 156,
       "match_data_errors": 0,
       "corner_stats_found": true,
-      "corner_stats_rate_percent": 55.2
+      "corner_stats_rate_percent": 57.4
     },
     {
       "slug": "eredivisie",
@@ -150,10 +150,10 @@
       "slug": "saudi-pro-league",
       "name": "Saudi Pro League Saudi Arabia",
       "index_ok": true,
-      "matches_in_index": 138,
-      "finished_matches_in_index": 138,
-      "checked_matches": 138,
-      "matches_with_corners": 133,
+      "matches_in_index": 140,
+      "finished_matches_in_index": 140,
+      "checked_matches": 140,
+      "matches_with_corners": 135,
       "missing_corner_stats": 5,
       "match_data_errors": 0,
       "corner_stats_found": true,
